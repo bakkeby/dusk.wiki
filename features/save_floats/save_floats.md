@@ -25,7 +25,7 @@ recorded:
 client window or
 * the size and position must be explicitly saved by the end user should they need it
 
-Which of the two is used depends on the `AutoSaveFloats` setting and can be enabled through the
+Which of the two is used depends on the `AutoSaveFloats` feature and can be enabled through the
 `functionality` setting in `config.h`.
 
 Saved float positions only apply when `togglefloating` is used manually and do not affect moving or
