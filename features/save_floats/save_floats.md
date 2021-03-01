@@ -1,5 +1,5 @@
 There is a relatively simple [save floats](https://dwm.suckless.org/patches/save_floats/) patch for
-**dwm** which hooks into the [togglefloating](features/togglefloating) function to save and restore
+**dwm** which hooks into the [togglefloating](togglefloating) function to save and restore
 the size and position of a client window when switching between tiled and floating mode.
 
 ---

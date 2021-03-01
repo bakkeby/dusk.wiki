@@ -1,8 +1,8 @@
-`togglefloating` is a function that switches between tiled and floating mode for a client.
+`togglefloating` is a function that switches between tiled and floating mode for a client:
 * if a client is tiled when this function is called then it will become floating and the remaining
-tiled clients will be arranged to cover the available gap that the now floating client left behind.
+tiled clients will be arranged to cover the available gap that the now floating client left behind
 * if a client is floating when this function is called then it will become tiled and all tiled
-clients will be arranged to give room for the new tiled client.
+clients will be arranged to give room for the new tiled client
 
 The tiled position of the client, respective to other tiled clients, remains intact when moving a
 client in and out of floating mode.
@@ -21,7 +21,7 @@ where it was when tiled while the size of the client will depend on the size hin
 
 In **dusk**/**dawn** when moving from tiling to floating mode the size and position depends on two
 things:
-* if a [saved](features/save_floats/) size and position exists for the client then those will be
+* if a [saved](save_floats/) size and position exists for the client then those will be
 restored
 * otherwise the window will be centered and take up 80% of the screen
 
