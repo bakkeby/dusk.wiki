@@ -6,6 +6,7 @@
       	<span>Features</span>
         <ul>
           <li><a href="save_floats">save floats</a></li>
+          <li><a href="shiftview">shiftview</a></li>
           <li><a href="togglefloating">togglefloating</a></li>
         </ul>
       </li>
