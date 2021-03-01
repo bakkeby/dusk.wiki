@@ -1,5 +1,6 @@
 <ul>
-  <li>dusk
+  <li>
+  	<a href="https://github.com/bakkeby/dusk/wiki">dusk</a>
     <ul>
       <li><a href="Concepts">Concepts</a></li>
       <li>
