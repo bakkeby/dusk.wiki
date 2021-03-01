@@ -44,9 +44,9 @@ the left and right of the current workspace on the current monitor. This is simi
 behaviour of the `shiftviewclients` function.
 
 The limitations for both of these is that they only apply
-* 1) to workspaces assigned to the current
+1) to workspaces assigned to the current
 monitor and
-* 2) to the currently selected workspace (regardless of whether multiple workspaces are
+2) to the currently selected workspace (regardless of whether multiple workspaces are
 being viewed)
 
 Both of these can be triggered externally using the dusk client (`duskc`).
