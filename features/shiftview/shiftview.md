@@ -39,9 +39,13 @@ The default keybindings of `Super+Ctrl+comma` and `Super+Ctrl+period` views the 
 immediate left and right of the current workspace on the current monitor. This is similar to the
 behaviour of the `shiftview` function.
 
+![shiftview.gif](features/shiftview/shiftview.gif)
+
 The default keybindings of `Super+comma` and `Super+period` views the next non-empty workspace on
 the left and right of the current workspace on the current monitor. This is similar to the
 behaviour of the `shiftviewclients` function.
+
+![shiftview.gif](features/shiftview/shiftviewclients.gif)
 
 The limitations for both of these is that they only apply
 1) to workspaces assigned to the current
