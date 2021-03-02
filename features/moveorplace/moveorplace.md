@@ -1,4 +1,4 @@
-The `moveorplace` function, credit to **jzbor**
+The `moveorplace` function, credit to [jzbor](https://github.com/jzbor)
 \[[ref](https://github.com/bakkeby/patches/issues/20)\], is a simple mechansim that:
 * uses the [movemouse](movemouse) feature when the client is _floating_ and
 * uses the [placemouse](placemouse) feature when the client is _tiled_
