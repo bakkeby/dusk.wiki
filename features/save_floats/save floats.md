@@ -19,7 +19,9 @@ to a floating layout.
 
 ---
 
-In **dusk**/**dawn** the floating size and position are stored automatically when:
+In **dusk**/**dawn** the saving of float positions are taken a step further.
+
+The floating size and position are stored automatically when:
 * when the client window is moved using the mouse ([movemouse](movemouse))
 * when the client window is resized using the mouse ([resizemouse](resizemouse))
 * the client is moved from one monitor to another
