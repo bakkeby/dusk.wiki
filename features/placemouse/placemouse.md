@@ -1,6 +1,6 @@
 This feature allows a user to change the tiled position of a window using the mouse.
 
-[placemouse.gif](https://github.com/bakkeby/patches/wiki/dwm/placemouse/placemouse.gif)
+![placemouse.gif](https://github.com/bakkeby/patches/wiki/dwm/placemouse/placemouse.gif)
 
 This is accessible through `Super+left click` then hold and drag to move the window into the
 position you want. Moving windows across workspaces / monitors is also supported.
