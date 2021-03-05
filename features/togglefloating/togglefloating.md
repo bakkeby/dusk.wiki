@@ -30,4 +30,5 @@ restored
 The latter makes for a "semi-fullscreen" feature which can be handy depending on the workflow. This
 is controlled by the `toggle_float_pos` setting in `config.h`. Refer to
 [floatpos](https://github.com/bakkeby/patches/wiki/floatpos) for further details on configuration
-options should you need it.
+options should you need it. This feature can also be explicitly triggered with the keybinding of
+`Super+Ctrl+g`.
