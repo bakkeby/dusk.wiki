@@ -18,10 +18,10 @@ will snap to that edge.
 
 ---
 
-In **dusk**/**dawn** the feature is accessible through the `Super+Ctrl+left click` keybinding.
+In **dusk**/**dawn** the feature is accessible through the `Super+Shift+left click` keybinding.
 
 Optionally the client being moved can have a different transparency level, controlled by the
-`moveresizeopacity` setting in `config.h`. This is based on the
+`moveopacity` setting in `config.h`. This is based on the
 [clientopacity](https://dwm.suckless.org/patches/clientopacity/) patch for dwm.
 
 ![opacity.gif](features/movemouse/opacity.gif)
