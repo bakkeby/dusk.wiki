@@ -4,7 +4,7 @@
     <ul>
       <li><a href="Concepts">Concepts</a></li>
       <li>
-      	<span>Features</span>
+      	<a href="Features">Features</a>
         <ul>
           <li>
             <span>Mouse Actions</span>
