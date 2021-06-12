@@ -483,7 +483,7 @@ Preliminary list of features, most of which are not documented in detail yet.
 
 #### &nbsp;&nbsp;&nbsp;&nbsp; **5. Features**
 
-##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **5.1 SortScreens**
+##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **5.1 [SortScreens](sortscreens)**
 
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **5.2 Xresources**
 
