@@ -7,8 +7,8 @@ The idea comes from that clients are arranged in a linked list and it is therefo
 implement.
 
 ## Features
-* rotate clients clockwise
-* rotate clients counter-clockwise
+* rotate all clients clockwise
+* rotate all clients counter-clockwise
 
 This feature is available through `Super+Shift+mouse scroll wheel` when the mouse pointer is on top
 of a client window.
