@@ -30,8 +30,8 @@ $ duskc run_command toggleflagex Floating
 
 Below is a list of flags used by dusk:
 
-| Flag | Description |
-|------|-------------|
+| Flag   | Description   |
+|--------|---------------|
 | AlwaysOnTop | client window is intended to always display on top (even above floating windows) |
 | Fixed | used when client has a fixed size where width equals height, fixed clients are always floating |
 | Floating | the client is floating (i.e. not tiled) |
@@ -66,8 +66,8 @@ Below is a list of flags used by dusk:
 | NoBorder | indicates that the client should not be drawn with a border around it |
 | SteamGame | indicates that this client is a Steam game |
 
-| Internal flags | Description |
-|----------------|-------------|
+| Internal flags   | Description   |
+|------------------|---------------|
 | Invisible | by default all clients are visible, used by scratchpads to hide clients |
 | MoveResize | used internally to indicate that the client is being moved or resized |
 | MovePlace | used internally to indicate that the client is being moved within stack |
