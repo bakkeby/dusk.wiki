@@ -38,7 +38,7 @@ Below is a list of flags used by dusk:
 | Urgent | indicates that the client urgently needs attention |
 | NeverFocus | indicates that the client should never receive focus |
 | [FullScreen](FullScreen) | indicates that the client is in fullscreen mode |
-| FakeFullScreen | indicates that the client is in fake fullscreen mode |
+| [FakeFullScreen](FakeFullScreen) | indicates that the client is in fake fullscreen mode |
 | Centered | indicates that the client, if floating, should be centered on the screen on launch |
 | Permanent | if a client is permanent, then the client can't be killed |
 | Hidden | indicates that the client is hidden |
