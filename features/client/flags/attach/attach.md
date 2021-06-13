@@ -20,7 +20,7 @@ Here are the available attach methods, refer to the individual pages for a visua
 
 The default attach method can be set in config.h via the `attachdefault` variable:
 ```c
-static unsigned int attachdefault        = AttachAside; // AttachMaster, AttachAbove, AttachSide, AttachBelow, AttachBottom
+static unsigned int attachdefault = AttachAside; // AttachMaster, AttachAbove, AttachSide, AttachBelow, AttachBottom
 
 ```
 
