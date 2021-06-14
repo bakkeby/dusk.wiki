@@ -34,12 +34,12 @@ Below is a list of flags used by dusk:
 |--------|---------------|
 | [AlwaysOnTop](AlwaysOnTop) | client window is intended to always display on top (even above floating windows) |
 | [Fixed](Fixed) | used when client has a fixed size where width equals height, fixed clients are always floating |
-| Floating | the client is floating (i.e. not tiled) |
+| [Floating](Floating) | the client is floating (i.e. not tiled) |
 | Urgent | indicates that the client urgently needs attention |
 | NeverFocus | indicates that the client should never receive focus |
 | [FullScreen](FullScreen) | indicates that the client is in fullscreen mode |
 | [FakeFullScreen](FakeFullScreen) | indicates that the client is in fake fullscreen mode |
-| Centered | indicates that the client, if floating, should be centered on the screen on launch |
+| [Centered](Centered) | indicates that the client, if floating, should be centered on the screen on launch |
 | Permanent | if a client is permanent, then the client can't be killed |
 | Hidden | indicates that the client is hidden |
 | Sticky | makes the client sticky (currently unused) |
