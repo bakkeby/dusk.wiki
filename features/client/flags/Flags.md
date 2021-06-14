@@ -36,7 +36,6 @@ Below is a list of flags used by dusk:
 | [Fixed](Fixed) | used when client has a fixed size where width equals height, fixed clients are always floating |
 | [Floating](Floating) | the client is floating (i.e. not tiled) |
 | Urgent | indicates that the client urgently needs attention |
-| NeverFocus | indicates that the client should never receive focus |
 | [FullScreen](FullScreen) | indicates that the client is in fullscreen mode |
 | [FakeFullScreen](FakeFullScreen) | indicates that the client is in fake fullscreen mode |
 | [Centered](Centered) | indicates that the client, if floating, should be centered on the screen on launch |
@@ -74,6 +73,7 @@ Below is a list of flags used by dusk:
 | NeedResize | internal flag indicating that the client needs to be resized later |
 | Ruled | indicates whether client was subject to client rules (used internally to determine default behaviour) |
 | Marked | indicates that the client has been marked for group action |
+| [NeverFocus](NeverFocus) | indicates that the client should never receive focus |
 | Unmanaged | indicates that the client is not to be managed by the window manager |
 | Locked | used by setfullscreen, prevents state change |
 | [RestoreFakeFullScreen](RestoreFakeFullScreen) | internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
