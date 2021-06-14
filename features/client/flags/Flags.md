@@ -24,7 +24,7 @@ Client flags can also be changed externally via the dusk client, e.g. here toggl
 flag for the currently selected client:
 
 ```bash
-$ duskc run_command toggleflagex Floating
+$ duskc run_command toggleflag Floating
 
 ```
 
@@ -32,8 +32,8 @@ Below is a list of flags used by dusk:
 
 | Flag   | Description   |
 |--------|---------------|
-| AlwaysOnTop | client window is intended to always display on top (even above floating windows) |
-| Fixed | used when client has a fixed size where width equals height, fixed clients are always floating |
+| [AlwaysOnTop](AlwaysOnTop) | client window is intended to always display on top (even above floating windows) |
+| [Fixed](Fixed) | used when client has a fixed size where width equals height, fixed clients are always floating |
 | Floating | the client is floating (i.e. not tiled) |
 | Urgent | indicates that the client urgently needs attention |
 | NeverFocus | indicates that the client should never receive focus |

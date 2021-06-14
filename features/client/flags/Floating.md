@@ -1,0 +1,26 @@
+`Floating` is a flag that indicates that the client window is floating, as in not tiled by the
+window manager.
+
+A client window can switch between floating and tiled mode via the [togglefloating](togglefloating)
+function unless the window is also [fixed](Fixed) (not resizeable).
+
+A floating window can be [moved](movemouse) or [resized](resizemouse) using the mouse.
+
+Floating windows can overlap. The `MOD+left mouse click` will bring a floating window on top.
+
+A floating window will always stay on top of tiled windows unless the [FocusedOnTop](FocusedOnTop)
+functionality is enabled, which allows for a tiled window to display on top of a floating window as
+long as it has focus.
+
+The flag is commonly used in client [rules](Client_Rules) to make a client window start as floating.
+
+The size and position of a window that starts out as floating depends on the size hints provided by
+the application. If there are no size hints or the size hints are outside of the window drawing area
+then the window will be placed in the top left corner of the window drawing area.
+
+The position of a floating window can be overridden by either the [Centered](Centered) flag, which
+positions the floating window in the center of the window drawing area, or by the
+[floatpos](floatpos) client rule option allowing more fine-grained control over the size and
+position of the window.
+
+Back to [flags](Flags).
