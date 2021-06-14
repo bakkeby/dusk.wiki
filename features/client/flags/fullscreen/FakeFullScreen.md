@@ -13,4 +13,4 @@ For standalone patches for dwm refer to:
    - [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
    - [selectivefakefullscreen](https://dwm.suckless.org/patches/selectivefakefullscreen/)
 
-Back to [flags](Flags).
+Back to [Features](Features) > [Flags](Flags).

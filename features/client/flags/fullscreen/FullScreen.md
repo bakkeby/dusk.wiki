@@ -14,4 +14,4 @@ For standalone patches for dwm in relation to fullscreen refer to:
 
 Also see [FakeFullScreen](FakeFullScreen).
 
-Back to [flags](Flags).
+Back to [Features](Features) > [Flags](Flags).

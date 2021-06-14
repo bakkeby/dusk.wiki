@@ -2,17 +2,19 @@
 window manager.
 
 A client window can switch between floating and tiled mode via the [togglefloating](togglefloating)
-function unless the window is also [fixed](Fixed) (not resizeable).
+function unless the window is also [fixed](Fixed) (i.e. not resizeable).
 
 A floating window can be [moved](movemouse) or [resized](resizemouse) using the mouse.
 
-Floating windows can overlap. The `MOD+left mouse click` will bring a floating window on top.
+Floating windows can overlap. The `MOD+left mouse click` keybinding will bring a floating window on
+top.
 
 A floating window will always stay on top of tiled windows unless the [FocusedOnTop](FocusedOnTop)
 functionality is enabled, which allows for a tiled window to display on top of a floating window as
 long as it has focus.
 
-The flag is commonly used in client [rules](Client_Rules) to make a client window start as floating.
+The `Floating` flag is commonly used in client [rules](Client_Rules) to make a client window start
+as floating.
 
 The size and position of a window that starts out as floating depends on the size hints provided by
 the application. If there are no size hints or the size hints are outside of the window drawing area
