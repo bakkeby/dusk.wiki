@@ -76,5 +76,5 @@ Below is a list of flags used by dusk:
 | Marked | indicates that the client has been marked for group action |
 | Unmanaged | indicates that the client is not to be managed by the window manager |
 | Locked | used by setfullscreen, prevents state change |
-| RestoreFakeFullScreen | internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
+| [RestoreFakeFullScreen](RestoreFakeFullScreen) | internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
 | Transient | whether the client has the transient for hint |
