@@ -4,4 +4,4 @@
 This flag may also be set if a `_NET_WM_STATE_STAYS_ON_TOP` client message is received for the
 window.
 
-Back to [flags](Flags).
+Back to [Features](Features) > [Flags](Flags).

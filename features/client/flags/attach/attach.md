@@ -43,4 +43,4 @@ static const Rule clientrules[] = {
 The attach methods mayb also be used internally within dusk. One example of this is how a client
 is explicitly added at the bottom of the stack when it it is being moved across workspaces.
 
-Back to [flags](Flags).
+Back to [Features](Features) > [Flags](Flags).

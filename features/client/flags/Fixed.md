@@ -8,4 +8,4 @@ and minimum size are the same.
 The flag can also be explicitly set via a client rule if the intention is that the window should
 always remain floating.
 
-Back to [flags](Flags).
+Back to [Features](Features) > [Flags](Flags).

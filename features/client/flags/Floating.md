@@ -23,4 +23,4 @@ positions the floating window in the center of the window drawing area, or by th
 [floatpos](floatpos) client rule option allowing more fine-grained control over the size and
 position of the window.
 
-Back to [flags](Flags).
+Back to [Features](Features) > [Flags](Flags).
