@@ -11,10 +11,8 @@ There are, however, two exceptions to this:
 This means that a "Save As" dialog window, for example, will often be placed within the main window
 itself rather than in the center of the monitor.
 
-A transient window will have the TRANSIENT_FOR X property set by the parent window and not all
-applications will set this. If this feature is not working for a specific application then a client
-[rule](Client_Rules) that sets the [Transient](Transient) flag can be set up for the launched
-window.
+A [transient](Transient) window will have the TRANSIENT_FOR window management hint set by the parent
+window but keep in mind that not all applications will set this.
 
 It should also be noted that transient windows automatically get the `Centered` flag set.
 
