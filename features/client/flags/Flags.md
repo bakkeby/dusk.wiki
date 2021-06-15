@@ -42,8 +42,8 @@ Below is a list of flags used by dusk:
 | Permanent | if a client is permanent, then the client can't be killed |
 | Hidden | indicates that the client is hidden |
 | Sticky | makes the client sticky (currently unused) |
-| Terminal | indicates that the client is a terminal, used by swallow |
-| NoSwallow | indicates that the client should never be swallowed if launched by a terminal |
+| [Terminal](Terminal) | indicates that the client is a terminal, used by swallow |
+| [NoSwallow](NoSwallow) | indicates that the client should never be swallowed if launched by a terminal |
 | OnlyModButtons | if enabled, allows buttons without modifiers to be used |
 | [AttachMaster](AttachMaster) | attach at the top of the master area |
 | [AttachAbove](AttachAbove)| attach the client before the currently selected client |

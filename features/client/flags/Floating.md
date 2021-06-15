@@ -2,7 +2,8 @@
 window manager.
 
 A client window can switch between floating and tiled mode via the [togglefloating](togglefloating)
-function unless the window is also [fixed](Fixed) (i.e. not resizeable).
+function unless the window is also [fixed](Fixed) (i.e. not resizeable). Optionally the floating
+size and position of the client can be [saved](save_floats).
 
 A floating window can be [moved](movemouse) or [resized](resizemouse) using the mouse.
 

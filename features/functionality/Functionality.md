@@ -8,7 +8,7 @@ Quotation forthcoming
 |--------|---------------|
 | SmartGaps | enables no gaps if there is only one visible window |
 | SmartGapsMonocle | enforces no (outer) gaps in monocle layout |
-| Swallow | enables swallowing of clients |
+| [Swallow](Swallow) | enables swallowing of clients |
 | SwallowFloating | means swallow floating windows by default |
 | CenteredWindowName | centers the window name in the bar |
 | BarActiveGroupBorderColor | use border color of active group, otherwise color for master group is used |
@@ -21,7 +21,7 @@ Quotation forthcoming
 | Warp | warp patch |
 | [FocusedOnTop](FocusedOnTop) | allows focused window to stay on top of other windows (regardless of floating state) |
 | DecorationHints | used by setfullscreen, prevents state change |
-| FocusOnNetActive | allow windows demanding attention to receive focus automatically |
+| [FocusOnNetActive](FocusOnNetActive) | allow windows demanding attention to receive focus automatically |
 | AllowNoModifierButtons | allow some window operations (like move and resize) to work without having to hold down a modifier key |
 | CenterSizeHintsClients | center tiled clients subject to size hints within their tiled area |
 | ResizeHints | if enabled then dusk will respect size hints in tiled resizals |
