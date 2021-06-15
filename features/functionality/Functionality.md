@@ -22,7 +22,7 @@ Quotation forthcoming
 | [FocusedOnTop](FocusedOnTop) | allows focused window to stay on top of other windows (regardless of floating state) |
 | DecorationHints | used by setfullscreen, prevents state change |
 | [FocusOnNetActive](FocusOnNetActive) | allow windows demanding attention to receive focus automatically |
-| AllowNoModifierButtons | allow some window operations (like move and resize) to work without having to hold down a modifier key |
+| [AllowNoModifierButtons](AllowNoModifierButtons) | allow some window operations (like move and resize) to work without having to hold down a modifier key |
 | CenterSizeHintsClients | center tiled clients subject to size hints within their tiled area |
 | ResizeHints | if enabled then dusk will respect size hints in tiled resizals |
 | [SortScreens](SortScreens) | only applies on startup |

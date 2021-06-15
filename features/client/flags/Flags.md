@@ -20,7 +20,7 @@ static const Rule clientrules[] = {
 
 ```
 
-Client flags can also be changed externally via the dusk client, e.g. here toggling the Floating
+Client flags can also be changed externally via the dusk client, e.g. here toggling the `Floating`
 flag for the currently selected client:
 
 ```bash
@@ -44,7 +44,7 @@ Below is a list of flags used by dusk:
 | [Sticky](Sticky) | Makes the client sticky (currently unused) |
 | [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow |
 | [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal |
-| OnlyModButtons | If enabled, allows buttons without modifiers to be used |
+| [OnlyModButtons](OnlyModButtons) | Restricts button keybindings to those that involve modifiers |
 | [AttachMaster](AttachMaster) | Attach at the top of the master area |
 | [AttachAbove](AttachAbove)| Attach the client before the currently selected client |
 | [AttachBelow](AttachBelow)| Attach the client after the currently selected client |
