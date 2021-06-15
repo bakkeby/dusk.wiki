@@ -40,7 +40,7 @@ Below is a list of flags used by dusk:
 | [FakeFullScreen](FakeFullScreen) | Indicates that the client is in fake fullscreen mode |
 | [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch |
 | [Permanent](Permanent) | If a client is permanent, then the client can't be killed |
-| Hidden | Indicates that the client is hidden |
+| [Hidden](Hidden) | Indicates that the client is hidden |
 | Sticky | Makes the client sticky (currently unused) |
 | [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow |
 | [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal |

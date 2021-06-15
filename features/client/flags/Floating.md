@@ -26,4 +26,14 @@ positions the floating window in the center of the window drawing area, or by th
 [floatpos](floatpos) client rule option allowing more fine-grained control over the size and
 position of the window.
 
+The window titles for floating clients are by default show separately in a secondary bar at the
+bottom of the screen. If you prefer to show hidden windows in the main bar along other windows then
+you can set the weight of floating windows to `1`.
+
+```c
+static int flexwintitle_floatweight      = 0;  // floating window title weight, set to 0 to not show floating windows
+```
+
+See [flexwintitle](flexwintitle) for more details.
+
 Back to [Features](Features) > [Flags](Flags).
