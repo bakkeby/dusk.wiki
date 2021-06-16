@@ -36,4 +36,24 @@ static int flexwintitle_floatweight      = 0;  // floating window title weight, 
 
 See [flexwintitle](flexwintitle) for more details.
 
+-----
+
+Floating windows will get the \_IS\_FLOATING window property set to 1 which a compositor can take
+advantage of.
+
+Here is an example configuration for picom which lets you have shadows for floating windows, but
+no shadow for tiled windows.
+
+```c
+shadow-exclude = [
+  "_IS_FLOATING@:32c = 0"
+];
+```
+
+In practice the above is saying to exclude shadows where the \_IS\_FLOATING property is explicitly
+set to 0. One could also use `"! _IS_FLOATING@:32c = 1"`, but the side effect of this is that it
+will remove shadows from context menus as well.
+
+-----
+
 Back to [Features](Features) > [Flags](Flags).

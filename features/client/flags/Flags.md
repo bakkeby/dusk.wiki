@@ -53,9 +53,9 @@ Below is a list of flags used by dusk:
 | SwitchWorkspace | Automatically moves you to the workspace of the newly opened application |
 | EnableWorkspace | Enables the workspace of the newly opened application in addition to your existing viewed workspaces |
 | RevertWorkspace | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously |
-| IgnoreCfgReq | Ignore all configure requests coming from the client |
-| IgnoreCfgReqPos | Ignore the x,y position details of configure requests coming from the client |
-| IgnoreCfgReqSize | Ignore the size details of configure requests coming from the client |
+| [IgnoreCfgReq](IgnoreCfgReq) | Ignore all configure requests coming from the client |
+| [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client |
+| [IgnoreCfgReqSize](IgnoreCfgReqSize) | Ignore the size details of configure requests coming from the client |
 | IgnorePropTransientFor | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) |
 | IgnoreSizeHints | Ignore size hints for clients (floating and tiled), see floatpos |
 | IgnoreMinimumSizeHints | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows |

@@ -2,6 +2,12 @@ Work in progress
 
 <!---
 
+Dependencies
+   - libxcb
+   - Xlib-libxcb
+   - xcb-res
+
+
 Concepts:
    - Clients
    - Workspaces
