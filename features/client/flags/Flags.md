@@ -50,30 +50,30 @@ Below is a list of flags used by dusk:
 | [AttachBelow](AttachBelow)| Attach the client after the currently selected client |
 | [AttachAside](AttachAside)| Attach at the top of the stack area |
 | [AttachBottom](AttachBottom) | Attach at the bottom of the stack area |
-| SwitchWorkspace | Automatically moves you to the workspace of the newly opened application |
-| EnableWorkspace | Enables the workspace of the newly opened application in addition to your existing viewed workspaces |
-| RevertWorkspace | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously |
+| [SwitchWorkspace](SwitchWorkspace) | Automatically moves you to the workspace of the newly opened application |
+| [EnableWorkspace](EnableWorkspace) | Enables the workspace of the newly opened application in addition to your existing viewed workspaces |
+| [RevertWorkspace](RevertWorkspace) | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously |
 | [IgnoreCfgReq](IgnoreCfgReq) | Ignore all configure requests coming from the client |
 | [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client |
 | [IgnoreCfgReqSize](IgnoreCfgReqSize) | Ignore the size details of configure requests coming from the client |
-| IgnorePropTransientFor | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) |
-| IgnoreSizeHints | Ignore size hints for clients (floating and tiled), see floatpos |
-| IgnoreMinimumSizeHints | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows |
-| IgnoreDecorationHints | Ignore decoration hints for client |
-| RespectSizeHints | Respect size hints for this client when ResizeHints is globally disabled |
-| RioDrawNoMatchPID | Do not match PID for this client when spawning via riospawn |
-| NoBorder | Indicates that the client should not be drawn with a border around it |
-| SteamGame | Indicates that this client is a Steam game |
+| [IgnorePropTransientFor](IgnorePropTransientFor) | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) |
+| [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled), see floatpos |
+| [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows |
+| [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client |
+| [RespectSizeHints](RespectSizeHints) | Respect) size hints for this client when ResizeHints is globally disabled |
+| [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn |
+| [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it |
+| [SteamGame](SteamGame) | Indicates that this client is a Steam game |
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager |
 
 | Internal flags   | Description   |
 |------------------|---------------|
-| Invisible | By default all clients are visible, used by scratchpads to hide clients |
-| MoveResize | Used internally to indicate that the client is being moved or resized |
-| MovePlace | Used internally to indicate that the client is being moved within stack |
-| NeedResize | Internal flag indicating that the client needs to be resized later |
+| [Invisible](Invisible) | By default all clients are visible, used by scratchpads to hide clients |
+| [MoveResize](MoveResize) | Used internally to indicate that the client is being moved or resized |
+| [MovePlace](MovePlace) | Used internally to indicate that the client is being moved within stack |
+| [NeedResize](NeedResize) | Internal flag indicating that the client needs to be resized later |
 | [Ruled](Ruled) | Indicates whether client was subject to client rules (used internally to determine default behaviour) |
-| Marked | Indicates that the client has been marked for group action |
+| [Marked](Marked) | Indicates that the client has been marked for group action |
 | [NeverFocus](NeverFocus) | Indicates that the client should never receive focus |
 | [Locked](Locked) | Used by setfullscreen, prevents state change |
 | [RestoreFakeFullScreen](RestoreFakeFullScreen) | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
