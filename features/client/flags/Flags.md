@@ -10,7 +10,7 @@ Instead of having multiple boolean values (`iscentered`, `isfloating`, `isfakefu
 one could instead have a single unsigned long value that could hold up to 64 flags (one flag per
 bit). This makes it both easier to maintain and to set up rules.
 
-Example rule combining Floating and SwitchWorkspace flags:
+Example rule combining `Floating` and `SwitchWorkspace` flags:
 
 ```c
 static const Rule clientrules[] = {
@@ -64,6 +64,7 @@ Below is a list of flags used by dusk:
 | RioDrawNoMatchPID | Do not match PID for this client when spawning via riospawn |
 | NoBorder | Indicates that the client should not be drawn with a border around it |
 | SteamGame | Indicates that this client is a Steam game |
+| [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager |
 
 | Internal flags   | Description   |
 |------------------|---------------|
@@ -74,7 +75,6 @@ Below is a list of flags used by dusk:
 | Ruled | Indicates whether client was subject to client rules (used internally to determine default behaviour) |
 | Marked | Indicates that the client has been marked for group action |
 | [NeverFocus](NeverFocus) | Indicates that the client should never receive focus |
-| Unmanaged | Indicates that the client is not to be managed by the window manager |
 | [Locked](Locked) | Used by setfullscreen, prevents state change |
 | [RestoreFakeFullScreen](RestoreFakeFullScreen) | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
 | [Transient](Transient) | Whether the client has the transient for hint |
