@@ -72,7 +72,7 @@ Below is a list of flags used by dusk:
 | MoveResize | Used internally to indicate that the client is being moved or resized |
 | MovePlace | Used internally to indicate that the client is being moved within stack |
 | NeedResize | Internal flag indicating that the client needs to be resized later |
-| Ruled | Indicates whether client was subject to client rules (used internally to determine default behaviour) |
+| [Ruled](Ruled) | Indicates whether client was subject to client rules (used internally to determine default behaviour) |
 | Marked | Indicates that the client has been marked for group action |
 | [NeverFocus](NeverFocus) | Indicates that the client should never receive focus |
 | [Locked](Locked) | Used by setfullscreen, prevents state change |

@@ -19,4 +19,8 @@ Note that these applications have a tendency of managing the
 background wallpaper as well, the exception being nemo-desktop
 where it appears to just be transparent if a compositor is used.
 
+Screenshot showing dusk running with nemo-desktop:
+
+![nemo_desktop.png](features/client/flags/nemo_desktop.png)
+
 Back to [Features](Features) > [Flags](Flags).
