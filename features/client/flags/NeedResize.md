@@ -7,6 +7,9 @@ window belongs to is shown).
 
 The idea stems from the [autoresize](https://dwm.suckless.org/patches/autoresize/) patch for dwm.
 
+The flag is also set automatically when the [placemouse](placemouse) feature is used (see
+[MovePlace](MovePlace)).
+
 Setting this flag via client [rules](Client_Rules) serves no purpose.
 
 Back to [Features](Features) > [Flags](Flags).
