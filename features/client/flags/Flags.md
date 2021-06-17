@@ -60,7 +60,7 @@ Below is a list of flags used by dusk:
 | [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled), see floatpos |
 | [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows |
 | [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client |
-| [RespectSizeHints](RespectSizeHints) | Respect) size hints for this client when ResizeHints is globally disabled |
+| [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled |
 | [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn |
 | [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it |
 | [SteamGame](SteamGame) | Indicates that this client is a Steam game |
