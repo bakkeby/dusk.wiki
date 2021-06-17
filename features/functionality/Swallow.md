@@ -40,4 +40,4 @@ OS-specific task.
 Only terminals created by local processes can swallow windows, and only windows created by local
 processes can be swallowed.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [Functionality](Functionality).

@@ -35,3 +35,7 @@ and is ref. [this](https://www.mail-archive.com/hackers@suckless.org/msg09400.ht
 
 NB: if this functionality is enabled during runtime then this can potentially cause undefined
 behaviour when new screens are added and removed.
+
+-----
+
+Back to [Functionality](Functionality).

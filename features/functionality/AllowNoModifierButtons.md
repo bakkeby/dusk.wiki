@@ -16,4 +16,4 @@ windows using the mouse only.
 The [OnlyModButtons](OnlyModButtons) flag explicitly disables this feature for individual clients
 as needed.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [Functionality](Functionality).

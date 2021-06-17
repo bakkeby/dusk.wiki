@@ -11,4 +11,4 @@ Given the limited ways a client window can end up being floating without being r
 will in practice only apply to clients that are [fixed](Fixed) - i.e. the size hints of the window
 suggests that the window can't be resized as the minimum and maximum size are the same.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [Functionality](Functionality).
