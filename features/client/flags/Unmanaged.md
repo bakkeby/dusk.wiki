@@ -6,7 +6,7 @@ of the program.
 
 Example programs would be external bars, a conky, or programs that run on the "desktop".
 
-Windows that indicate the window type of "desktop" are not managed by dusk / dwm as per the default
+Windows that indicate the window type of "desktop" or "dock" are not managed as per the default
 configuration.
 
 Example programs that this applies to:
