@@ -21,6 +21,6 @@ where it appears to just be transparent if a compositor is used.
 
 Screenshot showing dusk running with nemo-desktop:
 
-![nemo_desktop.png](features/client/flags/nemo_desktop.png)
+![nemo_desktop.png](features/client/flags/nemo_desktop.jpg)
 
 Back to [Features](Features) > [Flags](Flags).
