@@ -57,7 +57,7 @@ Below is a list of flags used by dusk:
 | [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client |
 | [IgnoreCfgReqSize](IgnoreCfgReqSize) | Ignore the size details of configure requests coming from the client |
 | [IgnorePropTransientFor](IgnorePropTransientFor) | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) |
-| [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled), see floatpos |
+| [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled) |
 | [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows |
 | [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client |
 | [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled |
