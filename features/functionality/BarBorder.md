@@ -3,10 +3,14 @@ the client windows.
 
 ![BarBorder.jpg](features/functionality/BarBorder.jpg)
 
-The colour of the bar border will be the same as that of the master area, which again depends on
-the layout.
+By default the colour of the bar border will be the same as that of the master area, which again
+depends on the layout.
 
-If the functionality is turned off then the bar is drawn without the border.
+If the [BarActiveGroupBorderColor](BarActiveGroupBorderColor) functionality is enabled then the
+colour of the bar border will be the same as that of the currently active area, which means that
+the color may change when focus moves between master and stack areas.
+
+If the `BarBorder` functionality is turned off then the bar is drawn without the border.
 
 ![BarBorder_off.jpg](features/functionality/BarBorder_off.jpg)
 
