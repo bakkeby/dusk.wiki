@@ -7,7 +7,7 @@ not respecting this property can lead to issues where applications draw their ow
 Example cases include Chromium (and most blink-based browsers for that matter) and VLC running in
 fullscreen mode.
 
-If `DecorationHints` is enabled then the feature can be disabled on a per-client basis by setting
+If `DecorationHints` is enabled then the feature can be disabled on a per client basis by setting
 the [IgnoreDecorationHints](IgnoreDecorationHints) flag via client [rules](Client_Rules).
 
 -----

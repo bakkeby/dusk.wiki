@@ -30,7 +30,7 @@ $ duskc run_command setattachdefault "AttachBottom"
 
 ```
 
-The attach method can also be set on a per-client basis for example to make sure that if, say,
+The attach method can also be set on a per client basis for example to make sure that if, say,
 firefox spawns as the new master instead of what the default attach method is set to.
 
 ```c
