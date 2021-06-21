@@ -14,7 +14,7 @@ If the `BarBorder` functionality is turned off then the bar is drawn without the
 
 ![BarBorder_off.jpg](features/functionality/BarBorder_off.jpg)
 
-If in the above case it in will generally look better to have `vertpad` and `sidepad` settings both
-set to 0 in config.h. These are the variables that control the outer padding of the bar.
+If in the above case it in will generally look better if the [BarPadding](BarPadding) functionality
+is disabled.
 
 Back to [Functionality](Functionality).
