@@ -6,7 +6,7 @@ windows, regardless of whether the window is tiled or not.
 ![FocusedOnTop.gif](features/functionality/FocusedOnTop/FocusedOnTop.gif)
 
 Clients that have the [AlwaysOnTop](AlwaysOnTop) flag set will stay on top of the currently focused
-window unless this too have the `AlwaysOnTop` flag set.
+window unless this too has the `AlwaysOnTop` flag set.
 
 It should be noted that this feature is generally meant for people that primarily rely on
 keybindings to focus on windows rather than using the mouse. The reason being that floating windows
