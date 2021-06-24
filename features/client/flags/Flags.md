@@ -64,6 +64,7 @@ Below is a list of flags used by dusk:
 | [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn |
 | [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it |
 | [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client |
+| [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled |
 | [SteamGame](SteamGame) | Indicates that this client is a Steam game |
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager |
 

@@ -17,6 +17,9 @@ used and the `SwitchWorkspace` flag has no effect.
 If the window was spawned via [riospawn](riospawn) then the current workspace is used and the
 `SwitchWorkspace` flag has no effect.
 
+If the workspace the client starts on is already visible then the `SwitchWorkspace` flag has no
+effect.
+
 Also see:
    - [EnableWorkspace](EnableWorkspace)
    - [RevertWorkspace](RevertWorkspace)

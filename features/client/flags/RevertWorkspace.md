@@ -17,6 +17,9 @@ on so that you can resume your work.
 If a client has the `RevertWorkspace` flag set then the workspace that was active when the window
 opened will be restored when said window closes.
 
+If the workspace the client starts on is already visible then the `RevertWorkspace` flag has no
+effect.
+
 Also see:
    - [SwitchWorkspace](SwitchWorkspace)
    - [EnableWorkspace](EnableWorkspace)
