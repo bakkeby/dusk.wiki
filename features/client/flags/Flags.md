@@ -1,4 +1,5 @@
-Client flags define the behaviour of certain windows and can be set via client [rules](Client_Rules).
+The term `Flag` in the context of dusk and dawn refers to features that can be enabled on a per
+window basis via client [rules](Client_Rules).
 
 The idea of flags stems from the many patches for that introduce new rule options, often storing a
 new value in the Client struct.
@@ -8,7 +9,7 @@ two new int values of `isterminal` and `noswallow` both to the rules list and th
 
 Instead of having multiple boolean values (`iscentered`, `isfloating`, `isfakefullscreen`, etc.)
 one could instead have a single unsigned long value that could hold up to 64 flags (one flag per
-bit). This makes it both easier to maintain and to set up rules.
+bit). That is exactly what flags do and this makes it easier to set up rules.
 
 Example rule combining `Floating` and `SwitchWorkspace` flags:
 
@@ -24,11 +25,12 @@ Client flags can also be changed externally via the dusk client, e.g. here toggl
 flag for the currently selected client:
 
 ```bash
-$ duskc run_command toggleflag Floating
+$ duskc run_command q
+l Floating
 
 ```
 
-Below is a list of flags used by dusk:
+Below is the list of available flags:
 
 | Flag   | Description   |
 |--------|---------------|
@@ -68,6 +70,10 @@ Below is a list of flags used by dusk:
 | [SteamGame](SteamGame) | Indicates that this client is a Steam game |
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager |
 
+Internal flags are flags that are set by the window manager when certain actions are performed.
+
+These are generally not intended to be manually set via client rules or otherwise.
+
 | Internal flags   | Description   |
 |------------------|---------------|
 | [Invisible](Invisible) | By default all clients are visible, used by scratchpads to hide clients |
@@ -80,3 +86,5 @@ Below is a list of flags used by dusk:
 | [Locked](Locked) | Used by setfullscreen, prevents state change |
 | [RestoreFakeFullScreen](RestoreFakeFullScreen) | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
 | [Transient](Transient) | Whether the client has the transient for hint |
+
+Back to [Features](Features).
