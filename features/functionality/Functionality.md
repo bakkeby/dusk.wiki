@@ -63,6 +63,6 @@ Here is the list of options:
 | [RioDrawSpawnAsync](RioDrawSpawnAsync) | Spawn the application alongside rather than after drawing area using slop |
 | [BarPadding](BarPadding) | Enables bar padding (adds space between the monitor edge and bar) |
 | [RestrictFocusstackToMonitor](RestrictFocusstackToMonitor) | Option to restrict focusstack to only operate within the monitor |
-| [AutoReduceNmaster](AutoReduceNmaster) | Automatically reduce nmaster if there are multiple master clients and one is closed |
+| [AutoReduceNmaster](AutoReduceNmaster) | Automatically reduce the number of master clients if one is closed |
 
 Back to [Features](Features).
