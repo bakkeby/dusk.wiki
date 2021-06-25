@@ -96,13 +96,13 @@ Quotation forthcoming
 | focusdir | [focusdir](focusdir) | |
 | layout > gaps | [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
 | layout > gaps | [incrgaps](incrgaps) | Increments or decrements all gaps |
-| layout > gaps | [incrigaps](incrigaps) | |
-| layout > gaps | [incrogaps](incrogaps) | |
-| layout > gaps | [incrohgaps](incrohgaps) | |
-| layout > gaps | [incrovgaps](incrovgaps) | |
-| layout > gaps | [incrihgaps](incrihgaps) | |
-| layout > gaps | [incrivgaps](incrivgaps) | |
-| layout > gaps | [togglegaps](togglegaps) | |
+| layout > gaps | [incrigaps](incrigaps) | Increments or decrements all inner gaps |
+| layout > gaps | [incrogaps](incrogaps) | Increments or decrements all outer gaps |
+| layout > gaps | [incrohgaps](incrohgaps) | Increments or decrements outer horizontal gaps |
+| layout > gaps | [incrovgaps](incrovgaps) | Increments or decrements outer vertical gaps |
+| layout > gaps | [incrihgaps](incrihgaps) | Increments or decrements inner horizontal gaps |
+| layout > gaps | [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
+| layout > gaps | [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
 | layout > gaps | [setgapsex](setgapsex) | |
 
 Back to [Features](Features).
