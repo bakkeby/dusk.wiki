@@ -59,13 +59,13 @@ Quotation forthcoming
 | bar | [togglebar](togglebar) | |
 | bar | [togglebarpadding](togglebarpadding) | |
 | sticky | [togglesticky](togglesticky) | |
-| layout_flextile-deluxe | [mirrorlayout](mirrorlayout) | |
-| layout_flextile-deluxe | [rotatelayoutaxis](rotatelayoutaxis) | |
-| layout_flextile-deluxe | [setlayoutaxisex](setlayoutaxisex) | |
-| layout_flextile-deluxe | [setlayoutex](setlayoutex) | |
-| layout_flextile-deluxe | [layoutconvert](layoutconvert) | |
-| bar_wintitleactions | [focuswin](focuswin) | |
-| bar_wintitleactions | [showhideclient](showhideclient) | |
+| layout | [mirrorlayout](mirrorlayout) | |
+| layout | [rotatelayoutaxis](rotatelayoutaxis) | |
+| layout | [setlayoutaxisex](setlayoutaxisex) | |
+| layout | [setlayoutex](setlayoutex) | |
+| layout | [layoutconvert](layoutconvert) | |
+| window title | [focuswin](focuswin) | |
+| window title | [showhideclient](showhideclient) | |
 | mark | [mark](mark) | |
 | mark | [markall](markall) | |
 | mark | [markmouse](markmouse) | |
@@ -94,15 +94,15 @@ Quotation forthcoming
 | cyclelayouts | [cyclelayout](cyclelayout) | |
 | togglefullscreen | [togglefullscreen](togglefullscreen) | |
 | focusdir | [focusdir](focusdir) | |
-| vanitygaps | [defaultgaps](defaultgaps) | |
-| vanitygaps | [incrgaps](incrgaps) | |
-| vanitygaps | [incrigaps](incrigaps) | |
-| vanitygaps | [incrogaps](incrogaps) | |
-| vanitygaps | [incrohgaps](incrohgaps) | |
-| vanitygaps | [incrovgaps](incrovgaps) | |
-| vanitygaps | [incrihgaps](incrihgaps) | |
-| vanitygaps | [incrivgaps](incrivgaps) | |
-| vanitygaps | [togglegaps](togglegaps) | |
-| vanitygaps | [setgapsex](setgapsex) | |
+| layout > gaps | [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
+| layout > gaps | [incrgaps](incrgaps) | Increments or decrements all gaps |
+| layout > gaps | [incrigaps](incrigaps) | |
+| layout > gaps | [incrogaps](incrogaps) | |
+| layout > gaps | [incrohgaps](incrohgaps) | |
+| layout > gaps | [incrovgaps](incrovgaps) | |
+| layout > gaps | [incrihgaps](incrihgaps) | |
+| layout > gaps | [incrivgaps](incrivgaps) | |
+| layout > gaps | [togglegaps](togglegaps) | |
+| layout > gaps | [setgapsex](setgapsex) | |
 
 Back to [Features](Features).
