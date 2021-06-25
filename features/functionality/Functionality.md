@@ -22,7 +22,7 @@ static unsigned long functionality = 0
 Most, but not all, functionalites can be enabled, disabled or toggled during runtime using the dusk
 client:
 
-```sh
+```perl
 $ duskc run_command enable SmartGaps  # enables functionality
 $ duskc run_command toggle SmartGaps  # toggles functionality on or off
 $ duskc run_command disable SmartGaps  # disables functionality

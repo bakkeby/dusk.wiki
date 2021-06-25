@@ -88,9 +88,9 @@ Quotation forthcoming
 | renamed_scratchpads | [togglescratch](togglescratch) | |
 | bar_status2d | [statusclick](statusclick) | |
 | attachx | [setattachdefault](setattachdefault) | |
-| functionality | [enable](enable) | |
-| functionality | [disable](disable) | |
-| functionality | [toggle](toggle) | |
+| [Functionality](Functionality) | [enable](enable) | Enables optional features |
+| [Functionality](Functionality) | [disable](disable) | Disables optional features |
+| [Functionality](Functionality) | [toggle](toggle) | Toggles optional features |
 | cyclelayouts | [cyclelayout](cyclelayout) | |
 | togglefullscreen | [togglefullscreen](togglefullscreen) | |
 | focusdir | [focusdir](focusdir) | |
