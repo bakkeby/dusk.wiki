@@ -45,4 +45,22 @@ External command:
 $ duskc run_command setgapsex 2155876111  # set inner gaps to 15 pixels, keep outer gaps as-is
 ```
 
+Example shell script generating the value:
+
+```sh
+#!/bin/sh
+
+if [ -z $1 ] || [ -z $2 ] || [ -z $3 ] || [ -z $4 ]; then
+    echo "Usage: setgaps oh ov ih iv"
+    exit
+fi
+
+[ $1 = -1 ] && oh=128 || oh=$1
+[ $2 = -1 ] && ov=128 || ov=$2
+[ $3 = -1 ] && ih=128 || ih=$3
+[ $4 = -1 ] && iv=128 || iv=$4
+
+duskc run_command setgapsex $(((oh << 24) + (ov << 16) + (ih << 8) + iv))
+```
+
 Back to [Functions](Functions).
