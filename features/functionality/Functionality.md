@@ -19,8 +19,8 @@ static unsigned long functionality = 0
 	...
 ```
 
-Most, but not all, functionalites can be enabled, disabled or toggled during runtime using the dusk
-client:
+Most, but not all, functionalites can be [enabled](enable), [disabled](disable) or [toggled](toggle)
+during runtime using the dusk client:
 
 ```perl
 $ duskc run_command enable SmartGaps  # enables functionality
