@@ -13,4 +13,11 @@ Gaps will never be become less than 0.
 
 There are no default keybindings for this function.
 
+External commands:
+
+```sh
+$ duskc run_command incrogaps 10  # increment outer gaps by 10 pixels
+$ duskc run_command incrogaps -5  # decrement outer gaps by 5 pixels
+```
+
 Back to [Functions](Functions).

@@ -13,4 +13,11 @@ All gaps in this context means:
 
 Gaps will never be become less than 0.
 
+External commands:
+
+```sh
+$ duskc run_command incrgaps 10  # increment all gaps by 10 pixels
+$ duskc run_command incrgaps -5  # decrement all gaps by 5 pixels
+```
+
 Back to [Functions](Functions).

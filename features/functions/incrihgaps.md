@@ -9,4 +9,11 @@ Gaps will never be become less than 0.
 
 There are no default keybindings for this function.
 
+External commands:
+
+```sh
+$ duskc run_command incrihgaps 10  # increment inner horizontal gaps by 10 pixels
+$ duskc run_command incrihgaps -5  # decrement inner horizontal gaps by 5 pixels
+```
+
 Back to [Functions](Functions).
