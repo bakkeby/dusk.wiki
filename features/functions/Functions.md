@@ -94,15 +94,15 @@ Quotation forthcoming
 | cyclelayouts | [cyclelayout](cyclelayout) | |
 | togglefullscreen | [togglefullscreen](togglefullscreen) | |
 | focusdir | [focusdir](focusdir) | |
-| layout > gaps | [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
-| layout > gaps | [incrgaps](incrgaps) | Increments or decrements all gaps |
-| layout > gaps | [incrigaps](incrigaps) | Increments or decrements all inner gaps |
-| layout > gaps | [incrogaps](incrogaps) | Increments or decrements all outer gaps |
-| layout > gaps | [incrohgaps](incrohgaps) | Increments or decrements outer horizontal gaps |
-| layout > gaps | [incrovgaps](incrovgaps) | Increments or decrements outer vertical gaps |
-| layout > gaps | [incrihgaps](incrihgaps) | Increments or decrements inner horizontal gaps |
-| layout > gaps | [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
-| layout > gaps | [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
-| layout > gaps | [setgapsex](setgapsex) | |
+| [Gaps](Gaps) | [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
+| [Gaps](Gaps) | [incrgaps](incrgaps) | Increments or decrements all gaps |
+| [Gaps](Gaps) | [incrigaps](incrigaps) | Increments or decrements all inner gaps |
+| [Gaps](Gaps) | [incrogaps](incrogaps) | Increments or decrements all outer gaps |
+| [Gaps](Gaps) | [incrohgaps](incrohgaps) | Increments or decrements outer horizontal gaps |
+| [Gaps](Gaps) | [incrovgaps](incrovgaps) | Increments or decrements outer vertical gaps |
+| [Gaps](Gaps) | [incrihgaps](incrihgaps) | Increments or decrements inner horizontal gaps |
+| [Gaps](Gaps) | [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
+| [Gaps](Gaps) | [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
+| [Gaps](Gaps) | [setgapsex](setgapsex) | External function that allows for all gaps to be specified in one call |
 
 Back to [Features](Features).

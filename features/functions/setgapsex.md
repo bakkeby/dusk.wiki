@@ -7,8 +7,8 @@ The `setgapsex` function is an external function that allow for all gaps to spec
 The value passed to this function consists of four bytes (one for each of the gaps) that are bit
 shifted to fit into an integer.
 
-A byte has 8 bits and the uppermost bit is used to indicate that the existing gaps is to be kept
-as-is.
+A byte has 8 bits and the uppermost bit is used to indicate that the existing gap value is to be
+kept as-is.
 
 The reason for this is two-fold:
    - there is no need to know what the existing gaps are set to and
@@ -63,4 +63,4 @@ fi
 duskc run_command setgapsex $(((oh << 24) + (ov << 16) + (ih << 8) + iv))
 ```
 
-Back to [Functions](Functions).
+Back to [Functions](Functions) > [Gaps](Gaps).

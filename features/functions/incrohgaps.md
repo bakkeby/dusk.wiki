@@ -16,4 +16,4 @@ $ duskc run_command incrohgaps 10  # increment outer horizontal gaps by 10 pixel
 $ duskc run_command incrohgaps -5  # decrement outer horizontal gaps by 5 pixels
 ```
 
-Back to [Functions](Functions).
+Back to [Functions](Functions) > [Gaps](Gaps).

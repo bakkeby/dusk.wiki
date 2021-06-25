@@ -20,4 +20,4 @@ $ duskc run_command incrogaps 10  # increment outer gaps by 10 pixels
 $ duskc run_command incrogaps -5  # decrement outer gaps by 5 pixels
 ```
 
-Back to [Functions](Functions).
+Back to [Functions](Functions) > [Gaps](Gaps).

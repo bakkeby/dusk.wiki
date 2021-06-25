@@ -16,4 +16,4 @@ $ duskc run_command incrovgaps 10  # increment outer vertical gaps by 10 pixels
 $ duskc run_command incrovgaps -5  # decrement outer vertical gaps by 5 pixels
 ```
 
-Back to [Functions](Functions).
+Back to [Functions](Functions) > [Gaps](Gaps).
