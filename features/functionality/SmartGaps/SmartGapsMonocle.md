@@ -1,5 +1,5 @@
-By default tiled windows in monocle layout are laid out with 5px outer gaps, controlled by the
-`gappoh` and `gappov` settings in config.h.
+By default tiled windows in monocle layout are laid out with 5px outer [gaps](Gaps), controlled by
+the `gappoh` and `gappov` settings in config.h.
 
 ![SmartGaps_normal.jpg](features/functionality/SmartGaps/SmartGaps_normal.jpg)
 
