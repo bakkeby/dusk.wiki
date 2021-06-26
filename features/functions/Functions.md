@@ -34,7 +34,6 @@ Quotation forthcoming
 | stacker | [stackpush](stackpush) | |
 | inplacerotate | [inplacerotate](inplacerotate) | |
 | focusurgent | [focusurgent](focusurgent) | |
-| ipc | [setlayoutsafe](setlayoutsafe) | |
 | workspace | [enablews](enablews) | |
 | workspace | [enablewsbyname](enablewsbyname) | |
 | workspace | [movews](movews) | |
@@ -62,8 +61,9 @@ Quotation forthcoming
 | [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
 | [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
 | [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
-| [Layout](Layout) | [setlayoutex](setlayoutex) | |
-| [Layout](Layout) | [layoutconvert](layoutconvert) | |
+| [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
+| [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
+| [Layout](Layout) | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
 | window title | [focuswin](focuswin) | |
 | window title | [showhideclient](showhideclient) | |
 | mark | [mark](mark) | |
