@@ -1,6 +1,6 @@
-| Function     | Expected argument |
-|--------------|-------------------|
-| incrgaps     | E.g. `5` or `-5`  |
+| Function     | Expected argument | Default keybinding |
+|--------------|-------------------|--------------------|
+| incrgaps     | E.g. `5` or `-5`  | N/A                |
 
 The `incrgaps` function increments all gaps with the given value.
 If the value is negative then all gaps are decremented.

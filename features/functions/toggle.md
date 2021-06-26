@@ -1,6 +1,6 @@
-| Function     | Expected argument        |
-|--------------|--------------------------|
-| toggle       | String, e.g. "SmartGaps" |
+| Function     | Expected argument        | Default keybinding |
+|--------------|--------------------------|--------------------|
+| toggle       | String, e.g. "SmartGaps" | N/A                |
 
 The `toggle` function toggles [functionality](Functionality) which are special features that can be
 turned on or off during runtime. If the functionality is enabled then it will be disabled, and vice
@@ -13,7 +13,5 @@ External command:
 ```sh
 $ duskc run_command disable Warp  # disables the Warp functionality
 ```
-
-There are no default keybindings for this function.
 
 Back to [Functions](Functions) > [Functionality](Functionality).

@@ -1,6 +1,6 @@
-| Function     | Expected argument |
-|--------------|-------------------|
-| setgapsex    | 2155876111        |
+| Function     | Expected argument | Default keybinding |
+|--------------|-------------------|--------------------|
+| setgapsex    | 2155876111        | N/A                |
 
 The `setgapsex` function is an external function that allow for all gaps to specified in one call.
 
@@ -36,8 +36,6 @@ Which combined gives a binary value of `10000000100000000000111100001111` which 
 
 If gaps are disabled for the current workspace when this function is called then they will be
 enabled automatically.
-
-There are no default keybindings for this function.
 
 External command:
 

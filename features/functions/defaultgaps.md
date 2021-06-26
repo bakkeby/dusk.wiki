@@ -1,6 +1,6 @@
-| Function     | Expected argument |
-|--------------|-------------------|
-| defaultgaps  | N/A               |
+| Function     | Expected argument | Default keybinding |
+|--------------|-------------------|--------------------|
+| defaultgaps  | N/A               | N/A                |
 
 The `defaultgaps` function resets the gaps for the current monitor back to the default
 configuration.

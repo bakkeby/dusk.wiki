@@ -1,6 +1,6 @@
-| Function     | Expected argument |
-|--------------|-------------------|
-| incrogaps    | E.g. `5` or `-5`  |
+| Function     | Expected argument | Default keybinding |
+|--------------|-------------------|--------------------|
+| incrogaps    | E.g. `5` or `-5`  | N/A                |
 
 The `incrogaps` function increments all outer gaps with the given value.
 If the value is negative then all outer gaps are decremented.
@@ -10,8 +10,6 @@ All outer gaps in this context means:
    - outer vertical gaps
 
 Gaps will never be become less than 0.
-
-There are no default keybindings for this function.
 
 External commands:
 

@@ -1,13 +1,11 @@
-| Function     | Expected argument |
-|--------------|-------------------|
-| incrovgaps   | E.g. `5` or `-5`  |
+| Function     | Expected argument | Default keybinding |
+|--------------|-------------------|--------------------|
+| incrovgaps   | E.g. `5` or `-5`  | N/A                |
 
 The `incrovgaps` function increments outer vertical gaps with the given value.
 If the value is negative then outer vertical gaps are decremented.
 
 Gaps will never be become less than 0.
-
-There are no default keybindings for this function.
 
 External commands:
 

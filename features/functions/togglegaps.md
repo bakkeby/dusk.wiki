@@ -1,10 +1,8 @@
-| Function     | Expected argument |
-|--------------|-------------------|
-| togglegaps   | N/A               |
+| Function     | Expected argument | Default keybinding |
+|--------------|-------------------|--------------------|
+| togglegaps   | N/A               | N/A                |
 
 The `togglegaps` function enables or disables gaps on the current workspace
-
-There are no default keybindings for this function.
 
 External command:
 
