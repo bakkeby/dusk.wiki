@@ -59,11 +59,11 @@ Quotation forthcoming
 | bar | [togglebar](togglebar) | |
 | bar | [togglebarpadding](togglebarpadding) | |
 | sticky | [togglesticky](togglesticky) | |
-| layout | [mirrorlayout](mirrorlayout) | |
-| layout | [rotatelayoutaxis](rotatelayoutaxis) | |
-| layout | [setlayoutaxisex](setlayoutaxisex) | |
-| layout | [setlayoutex](setlayoutex) | |
-| layout | [layoutconvert](layoutconvert) | |
+| [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
+| [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
+| [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
+| [Layout](Layout) | [setlayoutex](setlayoutex) | |
+| [Layout](Layout) | [layoutconvert](layoutconvert) | |
 | window title | [focuswin](focuswin) | |
 | window title | [showhideclient](showhideclient) | |
 | mark | [mark](mark) | |
