@@ -1,5 +1,5 @@
-One or more clients can be moved across workspaces using the [movetows](movetows) or
-[moveallclientstows](moveallclientstows) functions.
+One or more clients can be moved across workspaces using the [movews](movews) or
+[movealltowsbyname](movealltowsbyname) functions.
 
 By default, when moving clients like this, the view stays on the workspace you are currently on.
 

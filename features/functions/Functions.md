@@ -1,98 +1,37 @@
 Quotation forthcoming
 
 
-| Category   | Function  | Description  |
+| Topic      | Function  | Description  |
 |------------|-----------|--------------|
-| dusk | [clienttomon](clienttomon) | |
-| dusk | [clientstomon](clientstomon) | |
-| dusk | [focusmon](focusmon) | |
-| dusk | [focusstack](focusstack) | |
-| dusk | [grabkeys](grabkeys) | |
-| dusk | [incnmaster](incnmaster) | |
-| dusk | [incnstack](incnstack) | |
-| dusk | [killclient](killclient) | |
-| dusk | [movemouse](movemouse) | |
-| dusk | [moveorplace](moveorplace) | |
-| dusk | [placemouse](placemouse) | |
-| dusk | [restart](restart) | |
-| dusk | [quit](quit) | |
-| dusk | [resizemouse](resizemouse) | |
-| dusk | [resizeorcfacts](resizeorcfacts) | |
-| dusk | [setmfact](setmfact) | |
-| dusk | [spawn](spawn) | |
-| dusk | [togglefloating](togglefloating) | |
-| dusk | [zoom](zoom) | |
-| rotatestack | [rotatestack](rotatestack) | |
-| inplacerotate | [inplacerotate](inplacerotate) | |
-| setborderpx | [setborderpx](setborderpx) | |
-| nomodbuttons | [togglenomodbuttons](togglenomodbuttons) | |
-| transfer | [transfer](transfer) | |
-| switchcol | [switchcol](switchcol) | |
-| unfloatvisible | [unfloatvisible](unfloatvisible) | |
-| dragcfact | [dragcfact](dragcfact) | |
-| stacker | [stackfocus](stackfocus) | |
-| stacker | [stackpush](stackpush) | |
-| focusurgent | [focusurgent](focusurgent) | |
-| workspace | [enablews](enablews) | |
-| workspace | [enablewsbyname](enablewsbyname) | |
-| workspace | [movews](movews) | |
-| workspace | [movewsdir](movewsdir) | |
-| workspace | [movetowsbyname](movetowsbyname) | |
-| workspace | [movealltowsbyname](movealltowsbyname) | |
-| workspace | [swapws](swapws) | |
-| workspace | [swapwsbyname](swapwsbyname) | |
-| workspace | [togglepinnedws](togglepinnedws) | |
-| workspace | [viewallwsonmon](viewallwsonmon) | |
-| workspace | [viewalloccwsonmon](viewalloccwsonmon) | |
-| workspace | [viewselws](viewselws) | |
-| workspace | [viewws](viewws) | |
-| workspace | [viewwsbyname](viewwsbyname) | |
-| workspace | [viewwsdir](viewwsdir) | |
-| placedir | [placedir](placedir) | |
-| riodraw | [rioresize](rioresize) | |
-| riodraw | [riospawn](riospawn) | |
-| floatpos | [floatpos](floatpos) | |
-| bar | [showbar](showbar) | |
-| bar | [hidebar](hidebar) | |
-| bar | [togglebar](togglebar) | |
-| bar | [togglebarpadding](togglebarpadding) | |
-| sticky | [togglesticky](togglesticky) | |
-| [Layout](Layout) | [cyclelayout](cyclelayout) | |
-| [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
-| [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
-| [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
-| [Layout](Layout) | [setlayout](setlayout) | Internal function to set the layout via reference |
-| [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
-| [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
-| [Layout](Layout) | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
-| window title | [focuswin](focuswin) | |
-| window title | [showhideclient](showhideclient) | |
-| mark | [mark](mark) | |
-| mark | [markall](markall) | |
-| mark | [markmouse](markmouse) | |
-| mark | [togglemark](togglemark) | |
-| mark | [unmark](unmark) | |
-| mark | [unmarkall](unmarkall) | |
-| push | [pushup](pushup) | |
-| push | [pushdown](pushdown) | |
-| clientopacity | [changeopacity](changeopacity) | |
-| fakefullscreenclient | [togglefakefullscreen](togglefakefullscreen) | |
-| killunsel | [killunsel](killunsel) | |
-| dragmfact | [dragmfact](dragmfact) | |
-| cfacts | [setcfact](setcfact) | |
-| transferall | [transferall](transferall) | |
-| flags | [toggleflag](toggleflag) | |
-| focusmaster | [focusmaster](focusmaster) | |
-| renamed_scratchpads | [removescratch](removescratch) | |
-| renamed_scratchpads | [setscratch](setscratch) | |
-| renamed_scratchpads | [togglescratch](togglescratch) | |
-| bar_status2d | [statusclick](statusclick) | |
-| attachx | [setattachdefault](setattachdefault) | |
+| [Bar](Bar) | [focuswin](focuswin) | |
+| [Bar](Bar) | [hidebar](hidebar) | |
+| [Bar](Bar) | [togglebar](togglebar) | |
+| [Bar](Bar) | [togglebarpadding](togglebarpadding) | |
+| [Bar](Bar) | [showbar](showbar) | |
+| [Bar](Bar) | [showhideclient](showhideclient) | |
+| [Bar](Bar) | [statusclick](statusclick) | |
+| [Flags](Flags) | [toggleflag](toggleflag) | |
+| [Floating](Floating) | [floatpos](floatpos) | |
+| [Floating](Floating) | [movemouse](movemouse) | |
+| [Floating](Floating) | [moveorplace](moveorplace) | |
+| [Floating](Floating) | [resizemouse](resizemouse) | |
+| [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | |
+| [Floating](Floating) | [rioresize](rioresize) | |
+| [Floating](Floating) | [unfloatvisible](unfloatvisible) | |
+| [Floating](Floating) | [togglefloating](togglefloating) | |
+| [Floating](Floating) | [togglesticky](togglesticky) | |
+| [Focus](Focus) | [focusdir](focusdir) | |
+| [Focus](Focus) | [focusmaster](focusmaster) | |
+| [Focus](Focus) | [focusmon](focusmon) | |
+| [Focus](Focus) | [focusstack](focusstack) | |
+| [Focus](Focus) | [focusurgent](focusurgent) | |
+| [Focus](Focus) | [stackfocus](stackfocus) | |
+| [Focus](Focus) | [switchcol](switchcol) | |
+| [Fullscreen](FullScreen) | [togglefullscreen](togglefullscreen) | |
+| [Fullscreen](FullScreen) | [togglefakefullscreen](togglefakefullscreen) | |
 | [Functionality](Functionality) | [enable](enable) | Enables optional features |
 | [Functionality](Functionality) | [disable](disable) | Disables optional features |
 | [Functionality](Functionality) | [toggle](toggle) | Toggles optional features |
-| togglefullscreen | [togglefullscreen](togglefullscreen) | |
-| focusdir | [focusdir](focusdir) | |
 | [Gaps](Gaps) | [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
 | [Gaps](Gaps) | [incrgaps](incrgaps) | Increments or decrements all gaps |
 | [Gaps](Gaps) | [incrigaps](incrigaps) | Increments or decrements all inner gaps |
@@ -103,6 +42,66 @@ Quotation forthcoming
 | [Gaps](Gaps) | [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
 | [Gaps](Gaps) | [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
 | [Gaps](Gaps) | [setgapsex](setgapsex) | External function that allows for all gaps to be specified in one call |
+| [Layout](Layout) | [cyclelayout](cyclelayout) | |
+| [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
+| [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
+| [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
+| [Layout](Layout) | [setlayout](setlayout) | Internal function to set the layout via reference |
+| [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
+| [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
+| [Layout](Layout) | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
+| [Marking](Marking) | [mark](mark) | |
+| [Marking](Marking) | [markall](markall) | |
+| [Marking](Marking) | [markmouse](markmouse) | |
+| [Marking](Marking) | [togglemark](togglemark) | |
+| [Marking](Marking) | [unmark](unmark) | |
+| [Marking](Marking) | [unmarkall](unmarkall) | |
+| [Monitor](Monitor) | [clienttomon](clienttomon) | |
+| [Monitor](Monitor) | [clientstomon](clientstomon) | |
+| [Scratchpads](Scratchpads) | [removescratch](removescratch) | |
+| [Scratchpads](Scratchpads) | [setscratch](setscratch) | |
+| [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | |
+| [System](System) | [restart](restart) | |
+| [System](System) | [quit](quit) | |
+| [Tiled](Tiled) | [dragcfact](dragcfact) | |
+| [Tiled](Tiled) | [dragmfact](dragmfact) | |
+| [Tiled](Tiled) | [incnmaster](incnmaster) | |
+| [Tiled](Tiled) | [incnstack](incnstack) | |
+| [Tiled](Tiled) | [rotatestack](rotatestack) | |
+| [Tiled](Tiled) | [inplacerotate](inplacerotate) | |
+| [Tiled](Tiled) | [placedir](placedir) | |
+| [Tiled](Tiled) | [placemouse](placemouse) | |
+| [Tiled](Tiled) | [pushup](pushup) | |
+| [Tiled](Tiled) | [pushdown](pushdown) | |
+| [Tiled](Tiled) | [setattachdefault](setattachdefault) | |
+| [Tiled](Tiled) | [setcfact](setcfact) | |
+| [Tiled](Tiled) | [setmfact](setmfact) | |
+| [Tiled](Tiled) | [stackpush](stackpush) | |
+| [Tiled](Tiled) | [transfer](transfer) | |
+| [Tiled](Tiled) | [transferall](transferall) | |
+| [Tiled](Tiled) | [zoom](zoom) | |
+| [Window](Window) | [changeopacity](changeopacity) | |
+| [Window](Window) | [killclient](killclient) | |
+| [Window](Window) | [killunsel](killunsel) | |
+| [Window](Window) | [riospawn](riospawn) | |
+| [Window](Window) | [spawn](spawn) | |
+| [Window](Window) | [setborderpx](setborderpx) | |
+| [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | |
+| [Workspaces](Workspaces) | [enablews](enablews) | |
+| [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | |
+| [Workspaces](Workspaces) | [movews](movews) | |
+| [Workspaces](Workspaces) | [movewsdir](movewsdir) | |
+| [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | |
+| [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | |
+| [Workspaces](Workspaces) | [swapws](swapws) | |
+| [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | |
+| [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | |
+| [Workspaces](Workspaces) | [viewallwsonmon](viewallwsonmon) | |
+| [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | |
+| [Workspaces](Workspaces) | [viewselws](viewselws) | |
+| [Workspaces](Workspaces) | [viewws](viewws) | |
+| [Workspaces](Workspaces) | [viewwsbyname](viewwsbyname) | |
+| [Workspaces](Workspaces) | [viewwsdir](viewwsdir) | |
 | [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |
 
 Back to [Features](Features).
