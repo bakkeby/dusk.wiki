@@ -76,7 +76,7 @@ Quotation forthcoming
 | push | [pushdown](pushdown) | |
 | clientopacity | [changeopacity](changeopacity) | |
 | fakefullscreenclient | [togglefakefullscreen](togglefakefullscreen) | |
-| xrdb | [xrdb](xrdb) | |
+| [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |
 | killunsel | [killunsel](killunsel) | |
 | dragmfact | [dragmfact](dragmfact) | |
 | cfacts | [setcfact](setcfact) | |

@@ -99,21 +99,7 @@ Here is the list of resources read and their corresponding status2d markup:
 | color14            | ^C14^            | ^B14^           |
 | color15            | ^C15^            | ^B15^           |
 
-X resources can also be reloaded during runtime by using the [xrdb](xrdb) function. This has no
-default keybindings, but one can be set if need be.
-
-This can also be reloaded using the dusk client:
-
-```sh
-$ duskc run_command xrdb
-```
-
-Note that just changing the `~/.Xresources` file is normally not sufficient and they should be
-updated in the X resources database first:
-
-```sh
-$ xrdb ~/.Xresources
-```
+X resources can also be reloaded during runtime by using the [xrdb](xrdb) function.
 
 For general information about Xresources refer to:
    - https://wiki.archlinux.org/title/X_resources
