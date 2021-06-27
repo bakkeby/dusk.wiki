@@ -14,4 +14,8 @@ External commands:
 $ duskc run_command setlayoutex 3  # change to monocle layout
 ```
 
+Also see:
+   - [setlayout](setlayout)
+   - [setlayoutsafe](setlayoutsafe)
+
 Back to [Functions](Functions) > [Layout](Layout).

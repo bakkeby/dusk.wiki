@@ -18,12 +18,12 @@ Quotation forthcoming
 | dusk | [quit](quit) | |
 | dusk | [resizemouse](resizemouse) | |
 | dusk | [resizeorcfacts](resizeorcfacts) | |
-| dusk | [setlayout](setlayout) | |
 | dusk | [setmfact](setmfact) | |
 | dusk | [spawn](spawn) | |
 | dusk | [togglefloating](togglefloating) | |
 | dusk | [zoom](zoom) | |
 | rotatestack | [rotatestack](rotatestack) | |
+| inplacerotate | [inplacerotate](inplacerotate) | |
 | setborderpx | [setborderpx](setborderpx) | |
 | nomodbuttons | [togglenomodbuttons](togglenomodbuttons) | |
 | transfer | [transfer](transfer) | |
@@ -32,7 +32,6 @@ Quotation forthcoming
 | dragcfact | [dragcfact](dragcfact) | |
 | stacker | [stackfocus](stackfocus) | |
 | stacker | [stackpush](stackpush) | |
-| inplacerotate | [inplacerotate](inplacerotate) | |
 | focusurgent | [focusurgent](focusurgent) | |
 | workspace | [enablews](enablews) | |
 | workspace | [enablewsbyname](enablewsbyname) | |
@@ -58,9 +57,11 @@ Quotation forthcoming
 | bar | [togglebar](togglebar) | |
 | bar | [togglebarpadding](togglebarpadding) | |
 | sticky | [togglesticky](togglesticky) | |
+| [Layout](Layout) | [cyclelayout](cyclelayout) | |
 | [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
 | [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
 | [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
+| [Layout](Layout) | [setlayout](setlayout) | Internal function to set the layout via reference |
 | [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
 | [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
 | [Layout](Layout) | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
@@ -76,7 +77,6 @@ Quotation forthcoming
 | push | [pushdown](pushdown) | |
 | clientopacity | [changeopacity](changeopacity) | |
 | fakefullscreenclient | [togglefakefullscreen](togglefakefullscreen) | |
-| [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |
 | killunsel | [killunsel](killunsel) | |
 | dragmfact | [dragmfact](dragmfact) | |
 | cfacts | [setcfact](setcfact) | |
@@ -91,7 +91,6 @@ Quotation forthcoming
 | [Functionality](Functionality) | [enable](enable) | Enables optional features |
 | [Functionality](Functionality) | [disable](disable) | Disables optional features |
 | [Functionality](Functionality) | [toggle](toggle) | Toggles optional features |
-| cyclelayouts | [cyclelayout](cyclelayout) | |
 | togglefullscreen | [togglefullscreen](togglefullscreen) | |
 | focusdir | [focusdir](focusdir) | |
 | [Gaps](Gaps) | [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
@@ -104,5 +103,6 @@ Quotation forthcoming
 | [Gaps](Gaps) | [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
 | [Gaps](Gaps) | [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
 | [Gaps](Gaps) | [setgapsex](setgapsex) | External function that allows for all gaps to be specified in one call |
+| [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |
 
 Back to [Features](Features).

@@ -1,6 +1,6 @@
 | Function      | Expected argument   | Default keybinding   |
 |---------------|---------------------|----------------------|
-| setlayoutsafe | pointer             | N/A                  |
+| setlayoutsafe | pointer or `0`      | N/A                  |
 
 `setlayoutsafe` is an external IPC function that can be used to set a layout via a pointer reference
 to the exact layout.
@@ -29,5 +29,8 @@ External commands:
 $ duskc run_command setlayoutsafe 94881744048864  # change to tile layout
 $ duskc run_command setlayoutsafe 0  # toggle to the previous layout
 ```
+Also see:
+   - [setlayout](setlayout)
+   - [setlayoutex](setlayoutex)
 
 Back to [Functions](Functions) > [Layout](Layout).
