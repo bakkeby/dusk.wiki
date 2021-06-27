@@ -61,8 +61,8 @@ Quotation forthcoming
 | [Scratchpads](Scratchpads) | [removescratch](removescratch) | |
 | [Scratchpads](Scratchpads) | [setscratch](setscratch) | |
 | [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | |
-| [System](System) | [restart](restart) | |
-| [System](System) | [quit](quit) | |
+| [System](System) | [restart](restart) | Seamlessly restarts the window manager |
+| [System](System) | [quit](quit) | Exits the window manager |
 | [Tiled](Tiled) | [dragcfact](dragcfact) | |
 | [Tiled](Tiled) | [dragmfact](dragmfact) | |
 | [Tiled](Tiled) | [incnmaster](incnmaster) | |
