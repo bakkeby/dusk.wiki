@@ -1,8 +1,12 @@
+| Function     | Expected argument | Default keybinding      |
+|--------------|-------------------|-------------------------|
+| dragmfact    | N/A               | `Super+Ctrl+left click` |
+
 The [mfact](mfact) value controls the size of the master area compared to the stack area in most
 layouts.
 
-In **dusk**/**dawn** this split can be controlled using the mouse with the keybinding of
-`Super-Ctrl-left click` and hold and drag to adjust the size factor.
+The `dragmfact` function allows the `mfact` value of the layout to be changed using the mouse,
+adjusting the master area size compared to the stack area(s).
 
 ## Features
 * the screen updates as you drag the mouse, what you see is what you get
@@ -14,4 +18,6 @@ In **dusk**/**dawn** this split can be controlled using the mouse with the keybi
 
 ![dragmfact.gif](https://github.com/bakkeby/patches/wiki/dwm/dragmfact/dragmfact.gif)
 
-Standalone patch available [here](https://github.com/bakkeby/patches/wiki/dragmfact).
+There are no external commands for this function.
+
+Back to [Functions](Functions) > [Tiled](Tiled).

@@ -1,9 +1,14 @@
+| Function     | Expected argument | Default keybinding  |
+|--------------|-------------------|---------------------|
+| dragcfact    | N/A               | `Super+right click` |
+
 The [cfact](cfact) value controls the size of tiled windows respective to other clients within the
 same area (master, stack, secondary stack area) in many layouts.
 
-In **dusk**/**dawn** this split can be controlled using the mouse with the keybinding of
-`Super-right click` and hold and drag to adjust the size factor. This is relevant for tiled clients
-only and it is also not relevant for all layouts.
+The `dragcfact` function allows the `cfact` value of a client to be changed using the mouse,
+adjusting the tiled size of the client compared to other clients in the same area.
+
+Note that the `cfact` value does not apply to all layouts.
 
 ## Features
 * the screen updates as you drag the mouse, what you see is what you get
@@ -13,4 +18,6 @@ only and it is also not relevant for all layouts.
 
 ![dragcfact.gif](https://github.com/bakkeby/patches/wiki/dwm/dragcfact/dragcfact.gif)
 
-Standalone patch available [here](https://github.com/bakkeby/patches/wiki/dragcfact).
+There are no external commands for this function.
+
+Back to [Functions](Functions) > [Tiled](Tiled).

@@ -63,12 +63,12 @@ Quotation forthcoming
 | [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | |
 | [System](System) | [restart](restart) | Seamlessly restarts the window manager |
 | [System](System) | [quit](quit) | Exits the window manager |
-| [Tiled](Tiled) | [dragcfact](dragcfact) | |
-| [Tiled](Tiled) | [dragmfact](dragmfact) | |
+| [Tiled](Tiled) | [dragcfact](dragcfact) | Adjusts the tiled size of a client window compared to other clients within the same area |
+| [Tiled](Tiled) | [dragmfact](dragmfact) | Adjusts the master area size of the layout compared to the stack area(s) |
 | [Tiled](Tiled) | [incnmaster](incnmaster) | |
 | [Tiled](Tiled) | [incnstack](incnstack) | |
-| [Tiled](Tiled) | [rotatestack](rotatestack) | |
-| [Tiled](Tiled) | [inplacerotate](inplacerotate) | |
+| [Tiled](Tiled) | [rotatestack](rotatestack) | Rotate all clients around to have the desired client become the master window |
+| [Tiled](Tiled) | [inplacerotate](inplacerotate) | Rotates all clients around within their respective area (master or stack) |
 | [Tiled](Tiled) | [placedir](placedir) | |
 | [Tiled](Tiled) | [placemouse](placemouse) | |
 | [Tiled](Tiled) | [pushup](pushup) | |

@@ -1,4 +1,8 @@
-The `inplacerotate` feature rotates all visible clients within their respective area clockwise or
+| Function      | Expected argument | Default keybinding         |
+|---------------|-------------------|----------------------------|
+| inplacerotate | `1` or `-1`       | `Super+scroll wheel`       |
+
+The `inplacerotate` function rotates all visible clients within their respective area clockwise or
 counter-clockwise. This means that if the selected client is in the stack area then all clients
 within this area will rotate, leaving the master area as-is.
 
@@ -14,22 +18,20 @@ This also works with secondary stack areas such as for the centered master layou
 This feature is available through `Super+mouse scroll wheel` when the mouse pointer is on top
 of a client window.
 
-There are no default keybindings for this feature in dusk / dawn, but they can be set as required
-in `config.h`.
+There are no default keybindings for this function, but they can be set as required in `config.h`.
 
 ```c
-//	{ KeyPress,   MODKEY,                       XK_,             inplacerotate,          {.i = +1 } }, // rotate clockwise
-//	{ KeyPress,   MODKEY,                       XK_,             inplacerotate,          {.i = -1 } }, // rotate counter-clockwise
+//	{ KeyPress,   MODKEY,    XK_,     inplacerotate,  {.i = +1 } }, // rotate clockwise
+//	{ KeyPress,   MODKEY,    XK_,     inplacerotate,  {.i = -1 } }, // rotate counter-clockwise
 ```
 
-This can be also triggered externally using the dusk client (`duskc`).
+External commands:
 
 ```sh
 duskc run_command inplacerotate 1   # rotate clockwise
 duskc run_command inplacerotate -1  # rotate counter-clockwise
 ```
 
-Standalone patch can be found
-[here](https://dwm.suckless.org/patches/inplacerotate/).
-
 Also see [rotatestack](rotatestack).
+
+Back to [Functions](Functions) > [Tiled](Tiled).
