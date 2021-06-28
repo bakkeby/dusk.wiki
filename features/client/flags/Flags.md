@@ -69,6 +69,8 @@ Below is the list of available flags:
 | [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled |
 | [SteamGame](SteamGame) | Indicates that this client is a Steam game |
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager |
+| [Lower](Lower) | The window is to be placed below all other windows, only used in combinaton with `Unmanaged` |
+| [Raise](Raise) | The window is to be placed above all other windows, only used in combinaton with `Unmanaged` |
 
 Internal flags are flags that are set by the window manager when certain actions are performed.
 

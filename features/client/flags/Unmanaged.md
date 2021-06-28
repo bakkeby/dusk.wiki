@@ -23,4 +23,7 @@ Screenshot showing dusk running with nemo-desktop:
 
 ![nemo_desktop.png](features/client/flags/nemo_desktop.jpg)
 
+Whether the unmanaged window is to be place above or below other windows can be controlled using the
+[Lower](Lower) or [Raise](Raise) flag.
+
 Back to [Features](Features) > [Flags](Flags).

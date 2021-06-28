@@ -1,16 +1,117 @@
-Quotation forthcoming
+There are a few topics that fall outside of window management which are often left to alternative
+software to handle.
 
-### Startup
+In this section we are looking at options like auto starting programs, application launchers,
+context menus, desktop icons, dock applications, screen locking, exiting or restarting the window
+manager and more.
 
-autostart
+## Startup
 
-### Launcher
+It can be desirable to launch certain programs automatically alongside the window manager when it
+starts up.
 
-dmenu, rofi
+Scripts and programs can be started in the background by adding them to your `~/.xinitrc` file if
+you use `startx` to initialise your window manager.
 
-### Screen Locking
+If you use a login manager then you can start such programs in your `~/.xsession` or
+`~/.xprofile` file.
 
-slock, xautolock
+Note that starting a compositor this way can interfere with desktop environments that provide their
+own compositor, for example Gnome or KDE. If you are using a login manager and want to keep such
+desktop environments as a login option then avoid starting a compositor in these files.
+
+Alternatively programs can also be configured to start automatically with the window manager
+via the [autostart](autostart) configuration options.
+
+## Launcher
+
+The default launcher for the window manager is [dmenu](https://tools.suckless.org/dmenu/) which
+needs to be cloned, compiled and installed separately.
+
+The default keybinding to launch dmenu is `Super+d`.
+
+[rofi](https://github.com/davatorium/rofi) is an alternative to dmenu.
+
+## Context Menus
+
+The window manager does not come with any special integration with regards to context menus like
+the [awesome](https://awesomewm.org/) window manager is known for.
+
+External context menu tools can be used, however, and [xmenu](https://github.com/phillbush/xmenu) is
+one option.
+
+![xmenu.jpg](features/xmenu.jpg)
+
+Opening a context menu when clicking on the desktop (i.e the root window) can be done in two ways.
+
+**1) via [xclickroot](https://github.com/phillbush/xclickroot)**
+
+Clone, compile and install then run:
+
+```sh
+$ xclickroot -3 /path/to/rootmenu.sh
+```
+
+or
+
+**2) by adding keybindings within the window manager configuration**
+
+This is done by registering button bindings for clicks on the root window.
+
+```c
+static const char *rootmenu[] = { NULL, "/path/to/rootmenu.sh", NULL };
+
+static Button buttons[] = {
+	/* click                     event mask               button          function          argument */
+	...
+	{ ClkRootWin,                0,                       Button3,        spawn,            {.v = rootmenu } },
+	...
+```
+
+You may also want to have a look at [pmenu](https://github.com/phillbush/pmenu) which provides a
+pie-chart like menu.
+
+## Desktop Icons
+
+It is possible to have icons on the desktop like some desktop environments do. In practice this is
+just an application that runs beneath all other windows.
+
+Programs that indicate the window type of "desktop" are by default [not managed](Unmanaged) by the
+window manager.
+
+## Dock
+
+If you want to run a dock like Docky, Plank Dock or Cairo Dock then you are free to do so. Programs
+that indicate the window type of "dock" are by default [not managed](Unmanaged) by the window
+manager.
+
+If you do run a dock then you may want to change the [bar rules](Bar_Rules) to not draw a second
+bar on the monitor.
+
+While it is possible to run external bars such as polybar or lemonbar there is no special
+integration in dusk to make these work properly. If you prefer an external bar over the integrated
+one then consider looking into building your own [dwm](http://dwm.suckless.org/) from scratch using
+the [IPC](https://dwm.suckless.org/patches/ipc/) and
+[anybar](https://dwm.suckless.org/patches/anybar/) patches.
+
+## Systray
+
+The window manager comes with a built-in [systray](Systray) which can be disabled if need be.
+
+It is also possible to use standalone systray applications like
+[stalonetray](https://wiki.archlinux.org/title/Stalonetray) if that is preferable.
+
+## Screen Locking
+
+The window manager does not come with any built-in screen locking integration or features.
+
+There are several standalone options out there to handle this and
+[slock](https://tools.suckless.org/slock/) is one of them.
+
+This can either be triggered manually or automatically using tools like `xautolock`.
+
+Here is an example invocation that can be added to `~/.xinitrc`, `~/.xsession` or `~/xprofile`
+depending on how you start your window manager:
 
 ```sh
 if [ $(command -v slock) ] && [ $(command -v xautolock) ]; then
@@ -18,17 +119,37 @@ if [ $(command -v slock) ] && [ $(command -v xautolock) ]; then
 fi
 ```
 
-### Compositor
+If a blurred background is desirable for the screen locking then this is best left for a compositor
+to handle.
 
-picom, xcompmgr
+Here is an example screenshot of slock running with picom utilising dual kawase blur:
 
-### Shutdown
+![slock_kawase.jpg](features/slock_kawase.jpg)
 
-dusk comes with a few system functions to log out of or to restart the window manager.
+Also see:
+   - https://wiki.archlinux.org/title/Session_lock
+
+## Compositor
+
+A compositor handles transparency of windows and other effects like shadows.
+
+Typical options include:
+
+| Compositor  | Description   |
+|-------------|---------------|
+| [xcompmgr](https://github.com/freedesktop/xcompmgr) | A basic, light weight and stable compositor |
+| [compton](https://github.com/chjj/compton) | Predecessor to picom, no longer maintained |
+| [picom](https://github.com/yshui/picom) | A feature rich compositor with many configuration options |
+
+The use of a compositor is not necessary and is entirely optional.
+
+## Shutdown
+
+dusk comes with system functions to log out of or to restart the window manager.
 
 | Function           | Description                            |
 |--------------------|----------------------------------------|
 | [restart](restart) | Seamlessly restarts the window manager |
 | [quit](quit)       | Exits the window manager               |
 
-Back to [Functions](Functions)
+Back to [Features](Features) > [Functions](Functions).

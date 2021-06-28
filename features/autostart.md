@@ -34,10 +34,10 @@ another program were to be assigned the very same process ID then that process c
 terminated when the window manager restarts. Given that process IDs are assigned sequentially on
 most systems this scenario is, however, very unlikely to happen in practice.
 
-That said some scripts are better placed in your `~/.xinitrc` if you use `startx` to start your
+That said some scripts are better placed in your `~/.xinitrc` file if you use `startx` to start your
 window manager or in `~/.xsession` or `~/.xprofile` if you are using a login manager.
 
-As an example in a multi-monitor setup you may want to run `xrandr` to arrange the monitors *before*
+For example in a multi-monitor setup you may want to run `xrandr` to arrange the monitors *before*
 the window manager starts up for a smoother experience.
 
 Back to [Configuration](Configuration) > [System](System).
