@@ -43,7 +43,7 @@ Here is a screenshot where the gaps are named:
 
 ---
 
-There are several functions that can adjust the size of gaps during runtime.
+There are several functions that can be used to adjust the size of gaps during runtime.
 
 | Function  | Description  |
 |-----------|--------------|
