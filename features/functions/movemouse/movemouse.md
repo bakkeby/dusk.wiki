@@ -27,8 +27,15 @@ Optionally the client being moved can have a different transparency level, contr
 
 ![opacity.gif](features/functions/movemouse/opacity.gif)
 
-Additionally [saved](save_floats) float positions are ignored when forcing a tiled window to become
+[Saved](save_floats) float positions are ignored when forcing a tiled window to become
 floating by dragging it using the mouse.
+
+If the [AllowNoModifierButtons](AllowNoModifierButtons) functionality is enabled then windows can
+also be moved using the mouse only if:
+   - the mouse has the back button (Button8) and
+   - the client does not have the [OnlyModButtons](OnlyModButtons) flag set
+
+There are no external commands for this function.
 
 Also see [moveorplace](moveorplace).
 
