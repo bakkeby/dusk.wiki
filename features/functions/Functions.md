@@ -70,7 +70,7 @@ Quotation forthcoming
 | [Tiled](Tiled) | [rotatestack](rotatestack) | Rotate all clients around to have the desired client become the master window |
 | [Tiled](Tiled) | [inplacerotate](inplacerotate) | Rotates all clients around within their respective area (master or stack) |
 | [Tiled](Tiled) | [placedir](placedir) | Directional movement of clients rather than just up and down the stack |
-| [Tiled](Tiled) | [placemouse](placemouse) | |
+| [Tiled](Tiled) | [placemouse](placemouse) | Change the tiled position of a window using the mouse |
 | [Tiled](Tiled) | [pushup](pushup) | |
 | [Tiled](Tiled) | [pushdown](pushdown) | |
 | [Tiled](Tiled) | [setattachdefault](setattachdefault) | |
