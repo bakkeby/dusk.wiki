@@ -2,7 +2,7 @@
 |---------------|------------------------------|----------------------------|
 | moveorplace   | See [placemouse](placemouse) | `Super+left click`         |
 
-The `moveorplace` function, credit to [jzbor](https://github.com/jzbor)
+The `moveorplace` proxy function, credit to [jzbor](https://github.com/jzbor)
 \[[ref](https://github.com/bakkeby/patches/issues/20)\], is a simple mechanism that:
 * uses the [movemouse](movemouse) function when the client is [floating](Floating) and
 * uses the [placemouse](placemouse) function when the client is [tiled](Tiled)
@@ -22,4 +22,4 @@ of the `placemouse` function.
 
 There are no external commands for this function.
 
-Back to [Functions](Functions) > [Tiled](Tiled).
+Back to [Functions](Functions) > [Floating](Floating).

@@ -12,8 +12,8 @@ Quotation forthcoming
 | [Bar](Bar) | [statusclick](statusclick) | |
 | [Flags](Flags) | [toggleflag](toggleflag) | |
 | [Floating](Floating) | [floatpos](floatpos) | |
-| [Floating](Floating) | [movemouse](movemouse) | |
-| [Floating](Floating) | [moveorplace](moveorplace) | Moves or places the window depending on whether it is floating or not |
+| [Floating](Floating) | [movemouse](movemouse) | Move floating windows around using the mouse |
+| [Floating](Floating) | [moveorplace](moveorplace) | Move or place the window depending on whether it is floating or not |
 | [Floating](Floating) | [resizemouse](resizemouse) | |
 | [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | |
 | [Floating](Floating) | [rioresize](rioresize) | |
