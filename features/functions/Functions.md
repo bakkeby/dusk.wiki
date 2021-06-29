@@ -13,7 +13,7 @@ Quotation forthcoming
 | [Flags](Flags) | [toggleflag](toggleflag) | |
 | [Floating](Floating) | [floatpos](floatpos) | |
 | [Floating](Floating) | [movemouse](movemouse) | |
-| [Floating](Floating) | [moveorplace](moveorplace) | |
+| [Floating](Floating) | [moveorplace](moveorplace) | Moves or places the window depending on whether it is floating or not |
 | [Floating](Floating) | [resizemouse](resizemouse) | |
 | [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | |
 | [Floating](Floating) | [rioresize](rioresize) | |
