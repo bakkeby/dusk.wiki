@@ -15,7 +15,7 @@ Quotation forthcoming
 | [Floating](Floating) | [movemouse](movemouse) | Move floating windows around using the mouse |
 | [Floating](Floating) | [moveorplace](moveorplace) | Move or place the window depending on whether it is floating or not |
 | [Floating](Floating) | [resizemouse](resizemouse) | Change the size of floating windows using the mouse |
-| [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | |
+| [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | Resize the window depending on whether it if floating or not |
 | [Floating](Floating) | [rioresize](rioresize) | |
 | [Floating](Floating) | [unfloatvisible](unfloatvisible) | |
 | [Floating](Floating) | [togglefloating](togglefloating) | |
