@@ -24,7 +24,7 @@ Quotation forthcoming
 | [Focus](Focus) | [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
 | [Focus](Focus) | [focusmon](focusmon) | Changes which monitor has focus |
 | [Focus](Focus) | [focusstack](focusstack) | |
-| [Focus](Focus) | [focusurgent](focusurgent) | |
+| [Focus](Focus) | [focusurgent](focusurgent) | Focus on the first client marked as being urgent |
 | [Focus](Focus) | [stackfocus](stackfocus) | |
 | [Focus](Focus) | [switchcol](switchcol) | |
 | [Fullscreen](FullScreen) | [togglefullscreen](togglefullscreen) | |
