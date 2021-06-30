@@ -22,7 +22,7 @@ Quotation forthcoming
 | [Floating](Floating) | [togglesticky](togglesticky) | |
 | [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
 | [Focus](Focus) | [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
-| [Focus](Focus) | [focusmon](focusmon) | |
+| [Focus](Focus) | [focusmon](focusmon) | Changes which monitor has focus |
 | [Focus](Focus) | [focusstack](focusstack) | |
 | [Focus](Focus) | [focusurgent](focusurgent) | |
 | [Focus](Focus) | [stackfocus](stackfocus) | |

@@ -14,4 +14,4 @@ duskc run_command focusmaster  # change focus to the first tiled client on the a
 
 Also see [focusstack](focusstack).
 
-Back to [Functions](Functions) > [Floating](Floating).
+Back to [Functions](Functions) > [Focus](Focus).

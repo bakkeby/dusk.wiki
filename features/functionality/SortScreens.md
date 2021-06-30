@@ -15,8 +15,8 @@ If this patch is used then the leftmost monitor will be monitor number 0, the mi
 be monitor 1 and the rightmost monitor will be number 2. Take this into account when setting up
 client rules.
 
-In dusk this is not enabled by default, but can be enabled by uncommenting the `SortScreens`
-functionality settings in config.h.
+This is not enabled by default, but can be enabled by uncommenting the `SortScreens` functionality
+settings in config.h.
 
 ```c
 /* See util.h for options */
@@ -27,9 +27,8 @@ static unsigned long functionality = 0
 
 ```
 
-Standalone patch can be found
-[here](https://github.com/bakkeby/patches/blob/master/dwm/dwm-sortscreens-20191007-cb3f58a.diff)
-and is ref. [this](https://www.mail-archive.com/hackers@suckless.org/msg09400.html) email thread.
+Note that this will affect bar configuration and workspace rules as monitor 0 will now be the
+leftmost monitor rather than your primary monitor.
 
 -----
 
