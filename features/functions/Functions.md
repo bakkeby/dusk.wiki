@@ -79,7 +79,7 @@ Quotation forthcoming
 | [Tiled](Tiled) | [stackpush](stackpush) | |
 | [Tiled](Tiled) | [transfer](transfer) | |
 | [Tiled](Tiled) | [transferall](transferall) | |
-| [Tiled](Tiled) | [zoom](zoom) | |
+| [Tiled](Tiled) | [zoom](zoom) | Moves the currently selected client to become the new master |
 | [Window](Window) | [changeopacity](changeopacity) | |
 | [Window](Window) | [killclient](killclient) | |
 | [Window](Window) | [killunsel](killunsel) | |

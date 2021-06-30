@@ -1,28 +1,24 @@
-The built-in `zoom` function in dwm works by rotating the stack such that the currently selected
-client becomes the master client.
+| Function      | Expected argument     | Default keybinding         |
+|---------------|-----------------------|----------------------------|
+| zoom          | N/A                   | `Super+Alt+m`              |
 
-This has the side effect of all client windows changing position.
+The `zoom` function moves the currently selected client to become the new master.
 
-In dusk / dawn the [zoomswap](https://dwm.suckless.org/patches/zoomswap/) patch for dwm has been
-applied which swaps the position of the currently selected client and the master client in the
-stack which means that the position of all other visible clients remain intact.
+In practice the master client and the currently selected client swap places. If the currently
+selected client is the master client then it will swap places with the previously swapped client.
 
-![zoom.gif](features/functionality/zoom/zoom.gif)
+The position of other visible clients remain intact as part of this operation.
 
+![zoom.gif](features/functions/zoom/zoom.gif)
 
-## Features
-* the currently selected client swaps places with the master client
-* if the currently selected client is the master client, then this is swapped with the client that
-  was the last one to be swapped (on the current workspace)
+This feature is also available using the mouse by:
+   - `Super+middle click` on the window itself or
+   - `middle click` on the window title
 
-This feature is available through `Super+middle click` using the mouse on either the window title
-or on the window itself, or via the default keybinding of `Super+Alt+m`
-
-This can be also triggered externally using the dusk client (`duskc`).
+External command:
 
 ```sh
 duskc run_command zoom
 ```
 
-Standalone patch can be found
-[here](https://dwm.suckless.org/patches/zoomswap/).
+Back to [Functions](Functions) > [Tiled](Tiled).
