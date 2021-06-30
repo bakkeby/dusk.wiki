@@ -1,6 +1,6 @@
 | Function      | Expected argument     | Default keybinding         |
 |---------------|-----------------------|----------------------------|
-| placedir      | `0`, `1`, `2` and `3` | `Super+Ctrl-<arrow key>`   |
+| placedir      | `0`, `1`, `2` and `3` | `Super+Ctrl+<arrow key>`   |
 
 The `placedir` function allows clients to swap places in a directional manner by calculating the
 best suitable candidate based on the position and size of all visible windows.

@@ -1,12 +1,12 @@
-The built-in `focusstack` function in dwm allow users to focus up and down the stack and this works
-well with the built-in tile layout.
+| Function      | Expected argument     | Default keybinding         |
+|---------------|-----------------------|----------------------------|
+| focusdir      | `0`, `1`, `2` and `3` | `Super+<arrow key>`        |
 
-For grid layouts or the fibonacci spiral / dwindle layouts, as an example, it may be desireable to
-focus in a given direction rather than just up and down the stack, for example to focus on the
-client on the immediate right of the currently focused client.
+The `focusdir` function allows focus to change in a directional manner by calculating the
+best suitable candidate based on the position and size of all visible windows.
 
-This patch adds directional focus by calculating the best suitable candidate based on the position
-and size of all visible clients.
+This may be desirable for grid layouts or the fibonacci spiral / dwindle layouts rather than simply
+focusing on clients up and down the stack.
 
 ![focusdir.gif](https://github.com/bakkeby/patches/wiki/dwm/focusdir/focusdir.gif)
 
@@ -18,7 +18,7 @@ and size of all visible clients.
 
 This is accessible through `Super+<arrow>` directional keys.
 
-This can be triggered externally using the dusk client (`duskc`).
+External commands:
 
 ```sh
 duskc run_command focusdir 0  # Left
@@ -27,7 +27,6 @@ duskc run_command focusdir 2  # Up
 duskc run_command focusdir 3  # Down
 ```
 
-Full details and standalone patch can be found
-[here](https://github.com/bakkeby/patches/wiki/focusdir).
-
 Also see [placedir](placedir).
+
+Back to [Functions](Functions) > [Focus](Focus).

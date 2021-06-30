@@ -20,7 +20,7 @@ Quotation forthcoming
 | [Floating](Floating) | [unfloatvisible](unfloatvisible) | |
 | [Floating](Floating) | [togglefloating](togglefloating) | |
 | [Floating](Floating) | [togglesticky](togglesticky) | |
-| [Focus](Focus) | [focusdir](focusdir) | |
+| [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
 | [Focus](Focus) | [focusmaster](focusmaster) | |
 | [Focus](Focus) | [focusmon](focusmon) | |
 | [Focus](Focus) | [focusstack](focusstack) | |
@@ -101,7 +101,7 @@ Quotation forthcoming
 | [Workspaces](Workspaces) | [viewselws](viewselws) | |
 | [Workspaces](Workspaces) | [viewws](viewws) | |
 | [Workspaces](Workspaces) | [viewwsbyname](viewwsbyname) | |
-| [Workspaces](Workspaces) | [viewwsdir](viewwsdir) | |
+| [Workspaces](Workspaces) | [viewwsdir](viewwsdir) | View the workspace on the immediate left or right of the active workspace |
 | [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |
 
 Back to [Features](Features).
