@@ -21,7 +21,7 @@ Quotation forthcoming
 | [Floating](Floating) | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
 | [Floating](Floating) | [togglesticky](togglesticky) | |
 | [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
-| [Focus](Focus) | [focusmaster](focusmaster) | |
+| [Focus](Focus) | [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
 | [Focus](Focus) | [focusmon](focusmon) | |
 | [Focus](Focus) | [focusstack](focusstack) | |
 | [Focus](Focus) | [focusurgent](focusurgent) | |
