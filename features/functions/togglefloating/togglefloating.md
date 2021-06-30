@@ -21,4 +21,10 @@ further details on configuration options should you need it.
 
 This feature can also be explicitly triggered with the keybinding of `Super+Ctrl+g`.
 
+External command:
+
+```sh
+duskc run_command togglefloating  # switches between tiled and floating mode for selected client
+```
+
 Back to [Functions](Functions) > [Floating](Floating).
