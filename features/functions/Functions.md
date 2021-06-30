@@ -18,7 +18,7 @@ Quotation forthcoming
 | [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | Resize the window depending on whether it if floating or not |
 | [Floating](Floating) | [rioresize](rioresize) | |
 | [Floating](Floating) | [unfloatvisible](unfloatvisible) | |
-| [Floating](Floating) | [togglefloating](togglefloating) | |
+| [Floating](Floating) | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
 | [Floating](Floating) | [togglesticky](togglesticky) | |
 | [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
 | [Focus](Focus) | [focusmaster](focusmaster) | |
