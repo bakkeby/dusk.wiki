@@ -3,6 +3,7 @@ Quotation forthcoming
 
 | Topic      | Function  | Description  |
 |------------|-----------|--------------|
+| [Attach](Attach) | [setattachdefault](setattachdefault) | |
 | [Bar](Bar) | [focuswin](focuswin) | |
 | [Bar](Bar) | [hidebar](hidebar) | |
 | [Bar](Bar) | [togglebar](togglebar) | |
@@ -73,7 +74,6 @@ Quotation forthcoming
 | [Tiled](Tiled) | [placemouse](placemouse) | Change the tiled position of a window using the mouse |
 | [Tiled](Tiled) | [pushup](pushup) | |
 | [Tiled](Tiled) | [pushdown](pushdown) | |
-| [Tiled](Tiled) | [setattachdefault](setattachdefault) | |
 | [Tiled](Tiled) | [setcfact](setcfact) | |
 | [Tiled](Tiled) | [setmfact](setmfact) | |
 | [Tiled](Tiled) | [stackpush](stackpush) | |

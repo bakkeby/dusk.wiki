@@ -6,4 +6,4 @@ stack, i.e. as the first client in the master area.
 The attach method is inherited from [xmonad](https://wiki.archlinux.org/title/Xmonad) and the
 master and stack layout.
 
-See [attach](attach) for more.
+Back to [Flags](Flags) > [Attach](Attach).

@@ -20,15 +20,12 @@ Here are the available attach methods, refer to the individual pages for a visua
 
 The default attach method can be set in config.h via the `attachdefault` variable:
 ```c
-static unsigned int attachdefault = AttachAside; // AttachMaster, AttachAbove, AttachSide, AttachBelow, AttachBottom
+static unsigned int attachdefault = AttachAside; // or AttachMaster, AttachAbove, AttachBelow, AttachBottom
 
 ```
 
-The default attach method can also be set during runtime if need be via the dusk client:
-```bash
-$ duskc run_command setattachdefault "AttachBottom"
-
-```
+The default attach method can also be set during runtime via the
+[setattachdefault](setattachdefault) function.
 
 The attach method can also be set on a per client basis for example to make sure that if, say,
 firefox spawns as the new master instead of what the default attach method is set to.

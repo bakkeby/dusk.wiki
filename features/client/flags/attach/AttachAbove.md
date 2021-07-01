@@ -3,6 +3,4 @@ stack.
 
 ![attach_above.gif](features/client/flags/attach/attach_above.gif)
 
-See [attach](attach) for more.
-
-Standalone patch available [here](https://dwm.suckless.org/patches/attachabove/).
+Back to [Flags](Flags) > [Attach](Attach).
