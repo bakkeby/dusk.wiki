@@ -5,10 +5,10 @@ Quotation forthcoming
 |------------|-----------|--------------|
 | [Attach](Attach) | [setattachdefault](setattachdefault) | |
 | [Bar](Bar) | [focuswin](focuswin) | |
-| [Bar](Bar) | [hidebar](hidebar) | |
-| [Bar](Bar) | [togglebar](togglebar) | Toggles the display of the bar on and off on the current monitor |
+| [Bar](Bar) | [togglebar](togglebar) | Toggles the display of the bar on and off for the current monitor |
 | [Bar](Bar) | [togglebarpadding](togglebarpadding) | |
-| [Bar](Bar) | [showbar](showbar) | |
+| [Bar](Bar) | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
+| [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
 | [Bar](Bar) | [showhideclient](showhideclient) | |
 | [Bar](Bar) | [statusclick](statusclick) | |
 | [Flags](Flags) | [toggleflag](toggleflag) | |
