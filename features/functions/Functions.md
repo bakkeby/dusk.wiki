@@ -6,7 +6,7 @@ Quotation forthcoming
 | [Attach](Attach) | [setattachdefault](setattachdefault) | |
 | [Bar](Bar) | [focuswin](focuswin) | |
 | [Bar](Bar) | [hidebar](hidebar) | |
-| [Bar](Bar) | [togglebar](togglebar) | |
+| [Bar](Bar) | [togglebar](togglebar) | Toggles the display of the bar on and off on the current monitor |
 | [Bar](Bar) | [togglebarpadding](togglebarpadding) | |
 | [Bar](Bar) | [showbar](showbar) | |
 | [Bar](Bar) | [showhideclient](showhideclient) | |

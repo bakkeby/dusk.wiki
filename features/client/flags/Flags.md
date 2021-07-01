@@ -48,13 +48,13 @@ Below is the list of available flags:
 | [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows | EWMH |
 | [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client | EWMH |
 | [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled | EWMH |
-| [AlwaysOnTop](AlwaysOnTop) | Client window is intended to always display on top (even above floating windows) | Floating |
-| [Floating](Floating) | The client is floating (i.e. not tiled) | Floating |
-| [FullScreen](FullScreen) | Indicates that the client is in fullscreen mode | Fullscreen |
-| [FakeFullScreen](FakeFullScreen) | Indicates that the client is in fake fullscreen mode | Fullscreen |
-| [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled | Scratchpads |
-| [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow | Swallow |
-| [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal | Swallow |
+| [AlwaysOnTop](AlwaysOnTop) | Client window is intended to always display on top (even above floating windows) | [Floating](Floating) |
+| [Floating](Floating) | The client is floating (i.e. not tiled) | [Floating](Floating) |
+| [FullScreen](FullScreen) | Indicates that the client is in fullscreen mode | [Fullscreen](FullScreen) |
+| [FakeFullScreen](FakeFullScreen) | Indicates that the client is in fake fullscreen mode | [Fullscreen](FullScreen) |
+| [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled | [Scratchpads](Scratchpads) |
+| [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow | [Swallow](Swallow) |
+| [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal | [Swallow](Swallow) |
 | [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn | Spawn |
 | [Urgent](Urgent) | Indicates that the client urgently needs attention | Window |
 | [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch | Window |
@@ -76,17 +76,17 @@ Internal flags are flags that are set by the window manager when certain actions
 
 These are generally not intended to be manually set via client rules or otherwise.
 
-| Internal flags   | Description   |
-|------------------|---------------|
-| [Invisible](Invisible) | By default all clients are visible, used by scratchpads to hide clients |
-| [MoveResize](MoveResize) | Used internally to indicate that the client is being moved or resized |
-| [MovePlace](MovePlace) | Used internally to indicate that the client is being moved within stack |
-| [NeedResize](NeedResize) | Internal flag indicating that the client needs to be resized later |
-| [Ruled](Ruled) | Indicates whether client was subject to client rules (used internally to determine default behaviour) |
-| [Marked](Marked) | Indicates that the client has been marked for group action |
-| [NeverFocus](NeverFocus) | Indicates that the client should never receive focus |
-| [Locked](Locked) | Used by setfullscreen, prevents state change |
-| [RestoreFakeFullScreen](RestoreFakeFullScreen) | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
-| [Transient](Transient) | Whether the client has the transient for hint |
+| Internal flags   | Description   | Topic          |
+|------------------|---------------|----------------|
+| [NeedResize](NeedResize) | Internal flag indicating that the client needs to be resized later | EWMH |
+| [Transient](Transient) | Whether the client has the transient for hint | EWMH |
+| [MoveResize](MoveResize) | Used internally to indicate that the client is being moved or resized | [Floating](Floating) |
+| [MovePlace](MovePlace) | Used internally to indicate that the client is being moved within stack | [Floating](Floating) |
+| [NeverFocus](NeverFocus) | Indicates that the client should never receive focus | [Focus](Focus) |
+| [Locked](Locked) | Used by setfullscreen, prevents state change | [Fullscreen](FullScreen) |
+| [RestoreFakeFullScreen](RestoreFakeFullScreen) | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen | [Fullscreen](FullScreen) |
+| [Marked](Marked) | Indicates that the client has been marked for group action | [Marking](Marking) |
+| [Invisible](Invisible) | By default all clients are visible, used by scratchpads to hide clients | [Scratchpads](Scratchpads) |
+| [Ruled](Ruled) | Indicates whether client was subject to client rules (used internally to determine default behaviour) | [System](System) |
 
 Back to [Features](Features).

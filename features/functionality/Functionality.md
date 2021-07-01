@@ -50,6 +50,7 @@ Here is the list of options:
 | [AutoReduceNmaster](AutoReduceNmaster) | Automatically reduce the number of master clients if one is closed | [Layout](Layout) |
 | [CenterSizeHintsClients](CenterSizeHintsClients) | Center tiled clients subject to size hints within their tiled area | [Layout](Layout) |
 | [SmartLayoutConvertion](SmartLayoutConvertion) | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another | [Layout](Layout) |
+| [SortScreens](SortScreens) | Monitors are numbered from left to right | [Monitor](Monitor) |
 | [AutoHideScratchpads](AutoHideScratchpads) | Automatically hide open scratchpads when moving to another workspace | [Scratchpads](Scratchpads) |
 | [RioDrawIncludeBorders](RioDrawIncludeBorders) | Indicates that the area drawn using slop includes the window borders | Spawn |
 | [RioDrawSpawnAsync](RioDrawSpawnAsync) | Spawn the application alongside rather than after drawing area using slop | Spawn |
@@ -59,7 +60,6 @@ Here is the list of options:
 | [AllowNoModifierButtons](AllowNoModifierButtons) | Allow some window operations, like move and resize, to work without having to hold down a modifier key | Window |
 | [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows | Window |
 | [NoBorders](NoBorders) | Show no window border when only one client is shown | Window |
-| [SortScreens](SortScreens) | Monitors are numbered from left to right | [Monitor](Monitor) |
 | [ViewOnWs](ViewOnWs) | Follow a window to the workspace it is being moved to | [Workspaces](Workspaces) |
 | [GreedyMonitor](GreedyMonitor) | Disables swap of workspaces between monitors | [Workspaces](Workspaces) |
 | [Xresources](Xresources) | Add support for changing colours via Xresources | [Xresources](Xresources) |
