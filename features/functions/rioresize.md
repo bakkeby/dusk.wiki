@@ -7,7 +7,7 @@ a similar manner to the [Plan 9](https://en.wikipedia.org/wiki/Plan_9_from_Bell_
 system [rio](https://en.wikipedia.org/wiki/Rio_(windowing_system)).
 
 The feature uses a tool called [slop](https://github.com/naelstrof/slop/) (Select Operation) under
-the hood to draw the selection.
+the hood to draw the selection. This will have to be compiled and installed separately.
 
 ![rioresize.gif](https://github.com/bakkeby/patches/wiki/dwm/riodraw/rioresize.gif)
 

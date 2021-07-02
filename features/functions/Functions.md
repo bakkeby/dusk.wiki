@@ -83,7 +83,7 @@ Quotation forthcoming
 | [Window](Window) | [changeopacity](changeopacity) | |
 | [Window](Window) | [killclient](killclient) | |
 | [Window](Window) | [killunsel](killunsel) | |
-| [Window](Window) | [riospawn](riospawn) | |
+| [Window](Window) | [riospawn](riospawn) | Draw the area where a window will spawn using a selection tool |
 | [Window](Window) | [spawn](spawn) | |
 | [Window](Window) | [setborderpx](setborderpx) | |
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | |
