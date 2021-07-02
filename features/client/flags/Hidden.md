@@ -38,7 +38,7 @@ of the screen. If you prefer to show hidden windows in the main bar along other 
 set the weight of hidden windows to `1`.
 
 ```c
-static int flexwintitle_hiddenweight     = 0;  // hidden window title weight
+static int flexwintitle_hiddenweight = 0;  // hidden window title weight
 ```
 
 See [flexwintitle](flexwintitle) for more details.

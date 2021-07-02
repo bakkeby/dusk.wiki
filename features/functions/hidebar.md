@@ -28,4 +28,4 @@ External command:
 duskc run_command hidebar  # disable display of the bar for the current monitor
 ```
 
-Back to [Functions](Functions).
+Back to [Functions](Functions) > [Bar](Bar).

@@ -4,12 +4,12 @@ Quotation forthcoming
 | Topic      | Function  | Description  |
 |------------|-----------|--------------|
 | [Attach](Attach) | [setattachdefault](setattachdefault) | |
-| [Bar](Bar) | [focuswin](focuswin) | |
+| [Bar](Bar) | [focuswin](focuswin) | Allows focusing on clients by left-clicking window titles in the bar |
+| [Bar](Bar) | [showhideclient](showhideclient) | Allows hiding and revealing hidden clients by right-clicking window titles in the bar |
 | [Bar](Bar) | [togglebar](togglebar) | Toggles the display of the bar on and off for the current monitor |
-| [Bar](Bar) | [togglebarpadding](togglebarpadding) | |
+| [Bar](Bar) | [togglebarpadding](togglebarpadding) | Helper function to toggle the bar padding on and off |
 | [Bar](Bar) | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
-| [Bar](Bar) | [showhideclient](showhideclient) | |
 | [Bar](Bar) | [statusclick](statusclick) | |
 | [Flags](Flags) | [toggleflag](toggleflag) | |
 | [Floating](Floating) | [floatpos](floatpos) | |

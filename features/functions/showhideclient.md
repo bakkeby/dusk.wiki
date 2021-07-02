@@ -1,3 +1,21 @@
-Quotation forthcoming
+| Function          | Expected argument        | Default keybinding  |
+|-------------------|--------------------------|---------------------|
+| showhideclient    | client pointer or `NULL` | `Super+z`           |
 
-Back to [Functions](Functions).
+The `showhideclient` function allows a user to right-click on a window title on the bar to hide the
+window, or to reveal the window if [hidden](Hidden).
+
+This feature is also available via the `Super+z` keybinding in which case the currently focused
+window will be hidden.
+
+It is possible to reveal hidden clients using the same keybinding, but this depends on the client
+being selected first using the special [focusstack](focusstack) feature that allows for focusing
+on hidden clients.
+
+External command:
+
+```sh
+$ duskc run_command showhideclient  # hides the currently selected client
+```
+
+Back to [Functions](Functions) > [Bar](Bar).
