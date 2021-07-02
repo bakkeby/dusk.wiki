@@ -17,7 +17,7 @@ Quotation forthcoming
 | [Floating](Floating) | [moveorplace](moveorplace) | Move or place the window depending on whether it is floating or not |
 | [Floating](Floating) | [resizemouse](resizemouse) | Change the size of floating windows using the mouse |
 | [Floating](Floating) | [resizeorcfacts](resizeorcfacts) | Resize the window depending on whether it if floating or not |
-| [Floating](Floating) | [rioresize](rioresize) | |
+| [Floating](Floating) | [rioresize](rioresize) | Resize the current window using slop |
 | [Floating](Floating) | [unfloatvisible](unfloatvisible) | Makes all floating windows on the current workspace tiled |
 | [Floating](Floating) | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
 | [Floating](Floating) | [togglesticky](togglesticky) | |
