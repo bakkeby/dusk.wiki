@@ -10,7 +10,7 @@ Quotation forthcoming
 | [Bar](Bar) | [togglebarpadding](togglebarpadding) | Helper function to toggle the bar padding on and off |
 | [Bar](Bar) | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
-| [Bar](Bar) | [statusclick](statusclick) | |
+| [Bar](Bar) | [statusclick](statusclick) | Handles button clicks for statuses on the bar |
 | [Flags](Flags) | [toggleflag](toggleflag) | |
 | [Floating](Floating) | [floatpos](floatpos) | |
 | [Floating](Floating) | [movemouse](movemouse) | Move floating windows around using the mouse |
