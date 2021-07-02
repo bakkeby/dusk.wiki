@@ -21,14 +21,7 @@ static const Rule clientrules[] = {
 
 ```
 
-Client flags can also be changed externally via the dusk client, e.g. here toggling the `Floating`
-flag for the currently selected client:
-
-```bash
-$ duskc run_command q
-l Floating
-
-```
+Client flags can also be changed externally using the [toggleflag](toggleflag) function.
 
 Below is the list of available flags:
 

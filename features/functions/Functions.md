@@ -11,7 +11,7 @@ Quotation forthcoming
 | [Bar](Bar) | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
 | [Bar](Bar) | [statusclick](statusclick) | Handles button clicks for statuses on the bar |
-| [Flags](Flags) | [toggleflag](toggleflag) | |
+| [Flags](Flags) | [toggleflag](toggleflag) | Manually toggle client flags for testing purposes |
 | [Floating](Floating) | [floatpos](floatpos) | |
 | [Floating](Floating) | [movemouse](movemouse) | Move floating windows around using the mouse |
 | [Floating](Floating) | [moveorplace](moveorplace) | Move or place the window depending on whether it is floating or not |
