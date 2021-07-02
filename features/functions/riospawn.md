@@ -33,4 +33,4 @@ Also see:
    - the [RioDrawIncludeBorders](RioDrawIncludeBorders) functionality and
    - the [RioDrawNoMatchPID](RioDrawNoMatchPID) flag
 
-Back to [Functions](Functions) > [Floating](Floating).
+Back to [Functions](Functions) > [Window](Window).

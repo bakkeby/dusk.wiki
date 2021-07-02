@@ -86,7 +86,7 @@ Quotation forthcoming
 | [Window](Window) | [riospawn](riospawn) | Draw the area where a window will spawn using a selection tool |
 | [Window](Window) | [spawn](spawn) | |
 | [Window](Window) | [setborderpx](setborderpx) | |
-| [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | |
+| [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
 | [Workspaces](Workspaces) | [enablews](enablews) | |
 | [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | |
 | [Workspaces](Workspaces) | [movews](movews) | |

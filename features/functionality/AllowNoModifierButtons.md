@@ -9,8 +9,8 @@ In the example configuration the previous (8) and next (9) buttons are used to m
 windows using the mouse only.
 
 ```c
-    { ClkClientWin,              0,                       Button8,        movemouse,        {0} }, // move a client window using extra mouse buttons (previous)
-    { ClkClientWin,              0,                       Button9,        resizemouse,      {0} }, // resize a client window using extra mouse buttons (next)
+    { ClkClientWin,    0,   Button8,   movemouse,    {0} }, // move a client window using extra mouse buttons
+    { ClkClientWin,    0,   Button9,   resizemouse,  {0} }, // resize a client window using extra mouse buttons
 ```
 
 The [OnlyModButtons](OnlyModButtons) flag explicitly disables this feature for individual clients
