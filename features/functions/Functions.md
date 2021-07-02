@@ -3,7 +3,7 @@ Quotation forthcoming
 
 | Topic      | Function  | Description  |
 |------------|-----------|--------------|
-| [Attach](Attach) | [setattachdefault](setattachdefault) | |
+| [Attach](Attach) | [setattachdefault](setattachdefault) | Changes the default attach method for new client windows |
 | [Bar](Bar) | [focuswin](focuswin) | Allows focusing on clients by left-clicking window titles in the bar |
 | [Bar](Bar) | [showhideclient](showhideclient) | Allows hiding and revealing hidden clients by right-clicking window titles in the bar |
 | [Bar](Bar) | [togglebar](togglebar) | Toggles the display of the bar on and off for the current monitor |

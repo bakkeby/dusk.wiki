@@ -12,16 +12,18 @@ focus on next.
 Other attach methods tend to avoid the master area in favour of secondary windows in the stack area.
 
 Here are the available attach methods, refer to the individual pages for a visual cues:
-   - **[AttachMaster](AttachMaster)** - attach at the top of the master area
-   - **[AttachAside](AttachAside)** - attach at the top of the stack area
-   - **[AttachBottom](AttachBottom)** - attach at the bottom of the stack area
-   - **[AttachAbove](AttachAbove)** - attach above the currently focused client
-   - **[AttachBelow](AttachBelow)** - attach below the currently focused client
+
+| Flag                         | Description                               |
+|------------------------------|-------------------------------------------|
+| [AttachMaster](AttachMaster) | Attach at the top of the master area      |
+| [AttachAside](AttachAside)   | Attach at the top of the stack area       |
+| [AttachBottom](AttachBottom) | Attach at the bottom of the stack area    |
+| [AttachAbove](AttachAbove)   | Attach above the currently focused client |
+| [AttachBelow](AttachBelow)   | Attach below the currently focused client |
 
 The default attach method can be set in config.h via the `attachdefault` variable:
 ```c
 static unsigned int attachdefault = AttachAside; // or AttachMaster, AttachAbove, AttachBelow, AttachBottom
-
 ```
 
 The default attach method can also be set during runtime via the
