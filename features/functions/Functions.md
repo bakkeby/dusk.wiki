@@ -91,8 +91,8 @@ Quotation forthcoming
 | [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | |
 | [Workspaces](Workspaces) | [movews](movews) | |
 | [Workspaces](Workspaces) | [movewsdir](movewsdir) | |
-| [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | |
-| [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | |
+| [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
+| [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
 | [Workspaces](Workspaces) | [swapws](swapws) | |
 | [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | |
 | [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | |

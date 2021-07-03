@@ -21,8 +21,8 @@ List of functions that are specific to multi-monitor setups.
 | Function  | Description  | Topic      |
 |------------|-----------|--------------|
 | [focusmon](focusmon) | Changes which monitor has focus | [Focus](Focus) |
-| [clienttomon](clienttomon) | | Monitor |
-| [clientstomon](clientstomon) | | Monitor |
+| [clienttomon](clienttomon) | Move the selected window to an adjacent monitor | Monitor |
+| [clientstomon](clientstomon) | Move all windows on the current workspace to an adjacent monitor | Monitor |
 
 In a single monitor setup these functions are redundant.
 
