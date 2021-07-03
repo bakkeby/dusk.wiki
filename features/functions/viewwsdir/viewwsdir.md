@@ -12,7 +12,7 @@ The function can also skip workspaces that do not have any clients on them.
 ![viewwsdirclients.gif](features/functions/viewwsdir/viewwsdirclients.gif)
 
 There are a few general rules that apply here:
-   - the operation wraps around, e.g. going left from the first workspace will bring you to the last and vice versa
+   - the operation wraps around, i.e. going left from the first workspace will bring you to the last and vice versa
    - the operation is isolated to workspaces presently associated with the focused monitor and
    - the operation only applies to the currently active workspace
 
@@ -40,5 +40,7 @@ duskc run_command viewwsdir 1   # view the workspace on the immediate right of c
 duskc run_command viewwsdir -2  # view the next workspace left of current workspace that has clients
 duskc run_command viewwsdir 2   # view the next workspace right of current workspace that has clients
 ```
+
+Also see the [movewsdir](movewsdir) function.
 
 Back to [Functions](Functions) > [Workspaces](Workspaces).

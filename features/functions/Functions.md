@@ -87,10 +87,10 @@ Quotation forthcoming
 | [Window](Window) | [spawn](spawn) | |
 | [Window](Window) | [setborderpx](setborderpx) | |
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
-| [Workspaces](Workspaces) | [enablews](enablews) | Enables a workspace by right-clicking the workspace icon on the bar |
+| [Workspaces](Workspaces) | [enablews](enablews) | Enables or disables a workspace by right-clicking the workspace icon on the bar |
 | [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | Enables the workspace with a given name in addition to the current workspace |
 | [Workspaces](Workspaces) | [movews](movews) | Move a client window to another workspace by clicking on the workspace icon on the bar |
-| [Workspaces](Workspaces) | [movewsdir](movewsdir) | |
+| [Workspaces](Workspaces) | [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
 | [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
 | [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
