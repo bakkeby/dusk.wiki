@@ -8,7 +8,11 @@ a given name.
 The default configuration is such that the keybinding of `Super+Ctrl+Shift+6` will move all
 windows on the current workspace to workspace number 6.
 
-There are no external commands for this function.
+External command:
+
+```sh
+$ duskc run_command movealltowsbyname "6"  # move all clients to workspace 6
+```
 
 Also see [clientstomon](clientstomon).
 

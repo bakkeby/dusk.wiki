@@ -7,7 +7,11 @@ The `movetowsbyname` function moves the currently active window to the workspace
 The default configuration is such that the keybinding of `Super+Shift+6` will move the selected
 window to workspace number 6.
 
-There are no external commands for this function.
+External command:
+
+```sh
+$ duskc run_command movetowsbyname "6"  # move the selected client to workspace 6
+```
 
 Also see [clienttomon](clienttomon).
 
