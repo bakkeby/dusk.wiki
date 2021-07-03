@@ -95,7 +95,7 @@ Quotation forthcoming
 | [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
-| [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | |
+| [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |
 | [Workspaces](Workspaces) | [viewallwsonmon](viewallwsonmon) | |
 | [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | |
 | [Workspaces](Workspaces) | [viewselws](viewselws) | |
