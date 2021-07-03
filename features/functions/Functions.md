@@ -87,20 +87,20 @@ Quotation forthcoming
 | [Window](Window) | [spawn](spawn) | |
 | [Window](Window) | [setborderpx](setborderpx) | |
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
-| [Workspaces](Workspaces) | [enablews](enablews) | |
-| [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | |
-| [Workspaces](Workspaces) | [movews](movews) | |
+| [Workspaces](Workspaces) | [enablews](enablews) | Enables a workspace by right-clicking the workspace icon on the bar |
+| [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | Enables the workspace with a given name in addition to the current workspace |
+| [Workspaces](Workspaces) | [movews](movews) | Move a client window to another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [movewsdir](movewsdir) | |
 | [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
 | [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
-| [Workspaces](Workspaces) | [swapws](swapws) | |
-| [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | |
+| [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
+| [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | |
 | [Workspaces](Workspaces) | [viewallwsonmon](viewallwsonmon) | |
 | [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | |
 | [Workspaces](Workspaces) | [viewselws](viewselws) | |
-| [Workspaces](Workspaces) | [viewws](viewws) | |
-| [Workspaces](Workspaces) | [viewwsbyname](viewwsbyname) | |
+| [Workspaces](Workspaces) | [viewws](viewws) | View a workspace by left-clicking on the workspace icon on the bar |
+| [Workspaces](Workspaces) | [viewwsbyname](viewwsbyname) | Changes the view to the the workspace with a given name |
 | [Workspaces](Workspaces) | [viewwsdir](viewwsdir) | View the workspace on the immediate left or right of the active workspace |
 | [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |
 
