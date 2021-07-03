@@ -57,8 +57,8 @@ Quotation forthcoming
 | [Marking](Marking) | [togglemark](togglemark) | |
 | [Marking](Marking) | [unmark](unmark) | |
 | [Marking](Marking) | [unmarkall](unmarkall) | |
-| [Monitor](Monitor) | [clienttomon](clienttomon) | |
-| [Monitor](Monitor) | [clientstomon](clientstomon) | |
+| [Monitor](Monitor) | [clienttomon](clienttomon) | Move the selected window to an adjacent monitor |
+| [Monitor](Monitor) | [clientstomon](clientstomon) | Move all windows on the current workspace to an adjacent monitor |
 | [Scratchpads](Scratchpads) | [removescratch](removescratch) | |
 | [Scratchpads](Scratchpads) | [setscratch](setscratch) | |
 | [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | |
