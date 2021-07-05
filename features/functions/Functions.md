@@ -59,9 +59,9 @@ Quotation forthcoming
 | [Marking](Marking) | [unmarkall](unmarkall) | |
 | [Monitor](Monitor) | [clienttomon](clienttomon) | Move the selected window to an adjacent monitor |
 | [Monitor](Monitor) | [clientstomon](clientstomon) | Move all windows on the current workspace to an adjacent monitor |
-| [Scratchpads](Scratchpads) | [removescratch](removescratch) | |
-| [Scratchpads](Scratchpads) | [setscratch](setscratch) | |
-| [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | |
+| [Scratchpads](Scratchpads) | [removescratch](removescratch) | Removes scratchpad assignment for the selected client |
+| [Scratchpads](Scratchpads) | [setscratch](setscratch) | Adds scratchpad assignment for the selected client |
+| [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | Toggles scratchpad clients into or out of view |
 | [System](System) | [restart](restart) | Seamlessly restarts the window manager |
 | [System](System) | [quit](quit) | Exits the window manager |
 | [Tiled](Tiled) | [dragcfact](dragcfact) | Adjusts the tiled size of a client window compared to other clients within the same area |
