@@ -1,11 +1,13 @@
 | Function        | Expected argument       | Default keybinding                        |
 |-----------------|-------------------------|-------------------------------------------|
-| viewwsbyname    | string (workspace name) | `Super+<number>`                          |
+| viewwsbyname    | string (workspace name) | N/A                                       |
 
 The `viewwsbyname` function changes the view to the workspace with a given name.
 
-The default configuration is such that the keybinding of `Super+6` will change the view to workspace
-6.
+This can optionally be used in place of the [comboviewwsbyname](comboviewwsbyname) function if the
+combo mechanic is undesirable.
+
+There are no default keybindings for this function.
 
 External command:
 

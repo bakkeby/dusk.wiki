@@ -89,6 +89,7 @@ Quotation forthcoming
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
 | [Workspaces](Workspaces) | [enablews](enablews) | Enables or disables a workspace by right-clicking the workspace icon on the bar |
 | [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | Enables the workspace with a given name in addition to the current workspace |
+| [Workspaces](Workspaces) | [comboviewwsbyname](comboviewwsbyname) | Changes the view to one or more workspace with a given name |
 | [Workspaces](Workspaces) | [movews](movews) | Move a client window to another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
 | [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
@@ -96,9 +97,9 @@ Quotation forthcoming
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |
-| [Workspaces](Workspaces) | [viewallwsonmon](viewallwsonmon) | |
-| [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | |
-| [Workspaces](Workspaces) | [viewselws](viewselws) | |
+| [Workspaces](Workspaces) | [viewallwsonmon](viewallwsonmon) | View all workspaces assigned to the current monitor |
+| [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | View all workspaces assigned to the current monitor that have clients |
+| [Workspaces](Workspaces) | [viewselws](viewselws) | Change the view to only show the workspace of the selected client |
 | [Workspaces](Workspaces) | [viewws](viewws) | View a workspace by left-clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [viewwsbyname](viewwsbyname) | Changes the view to the the workspace with a given name |
 | [Workspaces](Workspaces) | [viewwsdir](viewwsdir) | View the workspace on the immediate left or right of the active workspace |
