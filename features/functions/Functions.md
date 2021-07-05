@@ -77,8 +77,8 @@ Quotation forthcoming
 | [Tiled](Tiled) | [setcfact](setcfact) | |
 | [Tiled](Tiled) | [setmfact](setmfact) | |
 | [Tiled](Tiled) | [stackpush](stackpush) | |
-| [Tiled](Tiled) | [transfer](transfer) | |
-| [Tiled](Tiled) | [transferall](transferall) | |
+| [Tiled](Tiled) | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
+| [Tiled](Tiled) | [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [zoom](zoom) | Moves the currently selected client to become the new master |
 | [Window](Window) | [changeopacity](changeopacity) | |
 | [Window](Window) | [killclient](killclient) | Kills the selected client on the current workspace |
