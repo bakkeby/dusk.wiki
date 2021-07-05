@@ -82,7 +82,7 @@ Quotation forthcoming
 | [Tiled](Tiled) | [zoom](zoom) | Moves the currently selected client to become the new master |
 | [Window](Window) | [changeopacity](changeopacity) | |
 | [Window](Window) | [killclient](killclient) | |
-| [Window](Window) | [killunsel](killunsel) | |
+| [Window](Window) | [killunsel](killunsel) | Kills all but the selected client on the current workspace |
 | [Window](Window) | [riospawn](riospawn) | Draw the area where a window will spawn using a selection tool |
 | [Window](Window) | [spawn](spawn) | |
 | [Window](Window) | [setborderpx](setborderpx) | Changes the border size of clients during runtime |
