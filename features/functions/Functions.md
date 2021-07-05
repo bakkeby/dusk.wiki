@@ -85,7 +85,7 @@ Quotation forthcoming
 | [Window](Window) | [killunsel](killunsel) | |
 | [Window](Window) | [riospawn](riospawn) | Draw the area where a window will spawn using a selection tool |
 | [Window](Window) | [spawn](spawn) | |
-| [Window](Window) | [setborderpx](setborderpx) | |
+| [Window](Window) | [setborderpx](setborderpx) | Changes the border size of clients during runtime |
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
 | [Workspaces](Workspaces) | [enablews](enablews) | Enables or disables a workspace by right-clicking the workspace icon on the bar |
 | [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | Enables the workspace with a given name in addition to the current workspace |
