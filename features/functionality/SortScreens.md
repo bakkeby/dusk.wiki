@@ -11,8 +11,8 @@ XineramaQueryScreens() and will have the monitor index 0 and the left and right 
 up with 1 and 2 respectively. Under normal circumstances it should be possible to address this
 by controlling what is being set by [xrandr](https://wiki.archlinux.org/title/xrandr).
 
-If this patch is used then the leftmost monitor will be monitor number 0, the middle monitor will
-be monitor 1 and the rightmost monitor will be number 2. Take this into account when setting up
+If this functionality is used then the leftmost monitor will be monitor number 0, the middle monitor
+will be monitor 1 and the rightmost monitor will be number 2. Take this into account when setting up
 client rules.
 
 This is not enabled by default, but can be enabled by uncommenting the `SortScreens` functionality

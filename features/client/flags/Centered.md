@@ -38,7 +38,4 @@ floating:
    - toolbar
    - splash
 
-For a standalone patch for dwm refer to the [center](https://dwm.suckless.org/patches/center/)
-and [alwayscenter](https://dwm.suckless.org/patches/alwayscenter/) patches.
-
 Back to [Features](Features) > [Flags](Flags).

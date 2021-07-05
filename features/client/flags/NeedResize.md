@@ -5,8 +5,6 @@ the window will not change size or position.
 change in size or position is applied when the window is made visible (e.g. when the workspace the
 window belongs to is shown).
 
-The idea stems from the [autoresize](https://dwm.suckless.org/patches/autoresize/) patch for dwm.
-
 The flag is also set automatically when the [placemouse](placemouse) feature is used (see
 [MovePlace](MovePlace)).
 
