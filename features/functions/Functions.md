@@ -72,8 +72,8 @@ Quotation forthcoming
 | [Tiled](Tiled) | [inplacerotate](inplacerotate) | Rotates all clients around within their respective area (master or stack) |
 | [Tiled](Tiled) | [placedir](placedir) | Directional movement of clients rather than just up and down the stack |
 | [Tiled](Tiled) | [placemouse](placemouse) | Change the tiled position of a window using the mouse |
-| [Tiled](Tiled) | [pushup](pushup) | |
-| [Tiled](Tiled) | [pushdown](pushdown) | |
+| [Tiled](Tiled) | [pushup](pushup) | Push a client up the client stack on a workspace |
+| [Tiled](Tiled) | [pushdown](pushdown) | Push a client down the client stack on a workspace |
 | [Tiled](Tiled) | [setcfact](setcfact) | |
 | [Tiled](Tiled) | [setmfact](setmfact) | |
 | [Tiled](Tiled) | [stackpush](stackpush) | |
