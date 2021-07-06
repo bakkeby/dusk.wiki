@@ -28,8 +28,8 @@ Quotation forthcoming
 | [Focus](Focus) | [focusurgent](focusurgent) | Focus on the first client marked as being urgent |
 | [Focus](Focus) | [stackfocus](stackfocus) | |
 | [Focus](Focus) | [switchcol](switchcol) | |
-| [Fullscreen](FullScreen) | [togglefullscreen](togglefullscreen) | |
-| [Fullscreen](FullScreen) | [togglefakefullscreen](togglefakefullscreen) | |
+| [Fullscreen](FullScreen) | [togglefullscreen](togglefullscreen) | Moves the current client into and out of fullscreen mode |
+| [Fullscreen](FullScreen) | [togglefakefullscreen](togglefakefullscreen) | Enables or disables fake fullscreen for the current client |
 | [Functionality](Functionality) | [enable](enable) | Enables optional features |
 | [Functionality](Functionality) | [disable](disable) | Disables optional features |
 | [Functionality](Functionality) | [toggle](toggle) | Toggles optional features |
@@ -51,12 +51,12 @@ Quotation forthcoming
 | [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
 | [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
 | [Layout](Layout) | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
-| [Marking](Marking) | [mark](mark) | |
-| [Marking](Marking) | [markall](markall) | |
-| [Marking](Marking) | [markmouse](markmouse) | |
-| [Marking](Marking) | [togglemark](togglemark) | |
-| [Marking](Marking) | [unmark](unmark) | |
-| [Marking](Marking) | [unmarkall](unmarkall) | |
+| [Marking](Marking) | [mark](mark) | Marks the selected client for group action |
+| [Marking](Marking) | [markall](markall) | Marks all clients on the current workspace for group action |
+| [Marking](Marking) | [markmouse](markmouse) | Allows for clients to be marked and unmarked using the mouse |
+| [Marking](Marking) | [togglemark](togglemark) | Toggles the marked status for the current client |
+| [Marking](Marking) | [unmark](unmark) | Unmarkes the selected client |
+| [Marking](Marking) | [unmarkall](unmarkall) | Unmarks all marked clients across all workspaces |
 | [Monitor](Monitor) | [clienttomon](clienttomon) | Move the selected window to an adjacent monitor |
 | [Monitor](Monitor) | [clientstomon](clientstomon) | Move all windows on the current workspace to an adjacent monitor |
 | [Scratchpads](Scratchpads) | [removescratch](removescratch) | Removes scratchpad assignment for the selected client |
