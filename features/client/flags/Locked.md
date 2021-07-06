@@ -1,5 +1,5 @@
 `Locked` is an internal flag used to restrict movement of client windows after they have gone into
-[fullscreen](FullScreen).
+[fullscreen](Fullscreen) mode.
 
 The flag is used to prevent misbehaviour in relation to receiving multiple requests to go fullscreen
 which could have some obscure side effects such as the floating position of the window being wrong

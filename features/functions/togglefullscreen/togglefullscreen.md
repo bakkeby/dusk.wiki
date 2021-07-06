@@ -26,4 +26,4 @@ $ duskc run_command togglefullscreen  # toggle fullscreen on and off for current
 
 Also see the [togglefakefullscreen](togglefakefullscreen) function.
 
-Back to [Functions](Functions) > [FullScreen](FullScreen).
+Back to [Functions](Functions) > [Fullscreen](Fullscreen).

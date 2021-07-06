@@ -28,8 +28,8 @@ Quotation forthcoming
 | [Focus](Focus) | [focusurgent](focusurgent) | Focus on the first client marked as being urgent |
 | [Focus](Focus) | [stackfocus](stackfocus) | |
 | [Focus](Focus) | [switchcol](switchcol) | |
-| [Fullscreen](FullScreen) | [togglefullscreen](togglefullscreen) | Moves the current client into and out of fullscreen mode |
-| [Fullscreen](FullScreen) | [togglefakefullscreen](togglefakefullscreen) | Enables or disables fake fullscreen for the current client |
+| [Fullscreen](Fullscreen) | [togglefullscreen](togglefullscreen) | Moves the current client into and out of fullscreen mode |
+| [Fullscreen](Fullscreen) | [togglefakefullscreen](togglefakefullscreen) | Enables or disables fake fullscreen for the current client |
 | [Functionality](Functionality) | [enable](enable) | Enables optional features |
 | [Functionality](Functionality) | [disable](disable) | Disables optional features |
 | [Functionality](Functionality) | [toggle](toggle) | Toggles optional features |

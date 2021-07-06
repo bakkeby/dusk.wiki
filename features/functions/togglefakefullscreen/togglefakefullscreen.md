@@ -27,4 +27,4 @@ External command:
 $ duskc run_command togglefakefullscreen  # toggle fullscreen on and off for current client
 ```
 
-Back to [Functions](Functions) > [FullScreen](FullScreen).
+Back to [Functions](Functions) > [Fullscreen](Fullscreen).
