@@ -24,7 +24,7 @@ Quotation forthcoming
 | [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
 | [Focus](Focus) | [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
 | [Focus](Focus) | [focusmon](focusmon) | Changes which monitor has focus |
-| [Focus](Focus) | [focusstack](focusstack) | |
+| [Focus](Focus) | [focusstack](focusstack) | Focus clients at specific positions in the client stack on a workspace |
 | [Focus](Focus) | [focusurgent](focusurgent) | Focus on the first client marked as being urgent |
 | [Focus](Focus) | [stackfocus](stackfocus) | |
 | [Focus](Focus) | [switchcol](switchcol) | |
@@ -76,7 +76,7 @@ Quotation forthcoming
 | [Tiled](Tiled) | [pushdown](pushdown) | Push a client down the client stack on a workspace |
 | [Tiled](Tiled) | [setcfact](setcfact) | |
 | [Tiled](Tiled) | [setmfact](setmfact) | |
-| [Tiled](Tiled) | [stackpush](stackpush) | |
+| [Tiled](Tiled) | [stackpush](stackpush) | Push clients to specific positions in the client stack on a workspace |
 | [Tiled](Tiled) | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [zoom](zoom) | Moves the currently selected client to become the new master |

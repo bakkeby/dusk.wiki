@@ -12,4 +12,4 @@ External command:
 duskc run_command pushup  # push the selected client up the client stack
 ```
 
-Back to [Functions](Functions) > [Marking](Marking).
+Back to [Functions](Functions) > [Tiled](Tiled).
