@@ -80,7 +80,7 @@ Quotation forthcoming
 | [Tiled](Tiled) | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [zoom](zoom) | Moves the currently selected client to become the new master |
-| [Window](Window) | [changeopacity](changeopacity) | |
+| [Window](Window) | [changeopacity](changeopacity) | Changes the opacity of a window during runtime |
 | [Window](Window) | [killclient](killclient) | Kills the selected client on the current workspace |
 | [Window](Window) | [killunsel](killunsel) | Kills all but the selected client on the current workspace |
 | [Window](Window) | [riospawn](riospawn) | Draw the area where a window will spawn using a selection tool |
