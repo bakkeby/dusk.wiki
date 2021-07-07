@@ -13,8 +13,8 @@ area.
 The minimum value of `mfact` is 0.05 and the maximum value is 0.95 (i.e. 5% and 95% of the window
 area).
 
-The argument passed to the function indicates how much to increase or decrease the master area and
-by default these are 0.05 and -0.05 respectively.
+The argument passed to the function indicates how much to increase or decrease the master area with
+and by default these are 0.05 and -0.05 respectively.
 
 The `mfact` can also be set absolutely with argument values greater than 1.0 (in which case 1.0 is
 subtracted from the value used). E.g. passing 1.7 will set mfact as 0.7 (70% of the window area).

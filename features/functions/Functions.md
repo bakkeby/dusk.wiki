@@ -20,7 +20,7 @@ Quotation forthcoming
 | [Floating](Floating) | [rioresize](rioresize) | Resize the current window using slop |
 | [Floating](Floating) | [unfloatvisible](unfloatvisible) | Makes all floating windows on the current workspace tiled |
 | [Floating](Floating) | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
-| [Floating](Floating) | [togglesticky](togglesticky) | |
+| [Floating](Floating) | [togglesticky](togglesticky) | Toggles the Sticky flag for the selected client |
 | [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
 | [Focus](Focus) | [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
 | [Focus](Focus) | [focusmon](focusmon) | Changes which monitor has focus |
