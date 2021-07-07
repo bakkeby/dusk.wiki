@@ -74,8 +74,8 @@ Quotation forthcoming
 | [Tiled](Tiled) | [placemouse](placemouse) | Change the tiled position of a window using the mouse |
 | [Tiled](Tiled) | [pushup](pushup) | Push a client up the client stack on a workspace |
 | [Tiled](Tiled) | [pushdown](pushdown) | Push a client down the client stack on a workspace |
-| [Tiled](Tiled) | [setcfact](setcfact) | |
-| [Tiled](Tiled) | [setmfact](setmfact) | |
+| [Tiled](Tiled) | [setcfact](setcfact) | Increases or decreases the the size of the client respective to other client windows in the same area |
+| [Tiled](Tiled) | [setmfact](setmfact) | Increases or decreases the the size of the master area |
 | [Tiled](Tiled) | [stackpush](stackpush) | Push clients to specific positions in the client stack on a workspace |
 | [Tiled](Tiled) | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |
