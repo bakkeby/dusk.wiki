@@ -24,10 +24,10 @@ Quotation forthcoming
 | [Focus](Focus) | [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
 | [Focus](Focus) | [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
 | [Focus](Focus) | [focusmon](focusmon) | Changes which monitor has focus |
-| [Focus](Focus) | [focusstack](focusstack) | Focus clients at specific positions in the client stack on a workspace |
+| [Focus](Focus) | [focusstack](focusstack) | Focus on clients up and down the stack across workspaces |
 | [Focus](Focus) | [focusurgent](focusurgent) | Focus on the first client marked as being urgent |
-| [Focus](Focus) | [stackfocus](stackfocus) | |
-| [Focus](Focus) | [switchcol](switchcol) | |
+| [Focus](Focus) | [stackfocus](stackfocus) | Focus clients at specific positions in the client stack on a workspace |
+| [Focus](Focus) | [switchcol](switchcol) | Changes focus between the master area and the stack area |
 | [Fullscreen](Fullscreen) | [togglefullscreen](togglefullscreen) | Moves the current client into and out of fullscreen mode |
 | [Fullscreen](Fullscreen) | [togglefakefullscreen](togglefakefullscreen) | Enables or disables fake fullscreen for the current client |
 | [Functionality](Functionality) | [enable](enable) | Enables optional features |

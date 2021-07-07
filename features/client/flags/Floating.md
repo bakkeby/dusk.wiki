@@ -31,7 +31,7 @@ bottom of the screen. If you prefer to show hidden windows in the main bar along
 you can set the weight of floating windows to `1`.
 
 ```c
-static int flexwintitle_floatweight      = 0;  // floating window title weight, set to 0 to not show floating windows
+static int flexwintitle_floatweight = 0;  // floating window title weight
 ```
 
 See [flexwintitle](flexwintitle) for more details.
