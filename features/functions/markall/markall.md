@@ -7,7 +7,6 @@ action.
 
 ![markall.gif](features/functions/markall/markall.gif)
 
-
 | Default keybindings                 | Description                                              |
 |-------------------------------------|----------------------------------------------------------|
 | `Super+a`                           | Marks all clients on the selected workspace              |
