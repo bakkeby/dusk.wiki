@@ -112,25 +112,25 @@ An upper case `G` may be used to define the grid size.
 
 Example grid strings and what they mean:
 
-| String        | Description                                       |
-|---------------|---------------------------------------------------|
-| "-1p -1p"     | Move left and up (NW)                             |
-| " 0p -1p"     | Move up (N)                                       |
-| " 1p -1p"     | Move right and up (NE)                            |
-| "-1p  0p"     | Move left (W)                                     |
-| " 1p  0p"     | Move right (E)                                    |
-| "-1p  1p"     | Move left and down (SW)                           |
-| " 0p  1p"     | Move down (S)                                     |
-| " 1p  1p"     | Move right and down (SE)                          |
-| "3G 3G 1P 1P" | In a 3x3 grid, move to the top left corner        |
-| "3G 3G 2P 1P" | In a 3x3 grid, move to the top center             |
-| "3G 3G 3P 1P" | In a 3x3 grid, move to the top right corner       |
-| "3G 3G 1P 2P" | In a 3x3 grid, move to the left center            |
-| "3G 3G 2P 2P" | In a 3x3 grid, move to the center                 |
-| "3G 3G 3P 2P" | In a 3x3 grid, move to the right center           |
-| "3G 3G 1P 3P" | In a 3x3 grid, move to the bottom left corner     |
-| "3G 3G 2P 3P" | In a 3x3 grid, move to the bottom center          |
-| "3G 3G 3P 3P" | In a 3x3 grid, move to the bottom right corner    |
+| String          | Description                                       |
+|-----------------|---------------------------------------------------|
+| `"-1p -1p"`     | Move left and up (NW)                             |
+| `" 0p -1p"`     | Move up (N)                                       |
+| `" 1p -1p"`     | Move right and up (NE)                            |
+| `"-1p  0p"`     | Move left (W)                                     |
+| `" 1p  0p"`     | Move right (E)                                    |
+| `"-1p  1p"`     | Move left and down (SW)                           |
+| `" 0p  1p"`     | Move down (S)                                     |
+| `" 1p  1p"`     | Move right and down (SE)                          |
+| `"3G 3G 1P 1P"` | In a 3x3 grid, move to the top left corner        |
+| `"3G 3G 2P 1P"` | In a 3x3 grid, move to the top center             |
+| `"3G 3G 3P 1P"` | In a 3x3 grid, move to the top right corner       |
+| `"3G 3G 1P 2P"` | In a 3x3 grid, move to the left center            |
+| `"3G 3G 2P 2P"` | In a 3x3 grid, move to the center                 |
+| `"3G 3G 3P 2P"` | In a 3x3 grid, move to the right center           |
+| `"3G 3G 1P 3P"` | In a 3x3 grid, move to the bottom left corner     |
+| `"3G 3G 2P 3P"` | In a 3x3 grid, move to the bottom center          |
+| `"3G 3G 3P 3P"` | In a 3x3 grid, move to the bottom right corner    |
 
 Tip: Using key modes via [sxhkd](https://github.com/baskerville/sxhkd) can help save on keybindings.
 
@@ -167,16 +167,16 @@ Here are some example floatpos strings and what they mean.
 
 ### Example 1: Moving a window using keyboard shortcuts
 
-| String        | Description                                                             |
-|---------------|-------------------------------------------------------------------------|
-| "-26x -26y"   | Adjust `x` and `y` coordinates with amounts relative to client position |
-| "  0x -26y"   | "                                                                       |
-| " 26x -26y"   | "                                                                       |
-| "-26x   0y"   | "                                                                       |
-| " 26x   0y"   | "                                                                       |
-| "-26x  26y"   | "                                                                       |
-| "  0x  26y"   | "                                                                       |
-| " 26x  26y"   | "                                                                       |
+| String        | Description                                                                      |
+|---------------|----------------------------------------------------------------------------------|
+| `"-26x -26y"` | Adjust `x` and `y` coordinates with amounts relative to client position          |
+| `"  0x -26y"` | "                                                                                |
+| `" 26x -26y"` | "                                                                                |
+| `"-26x   0y"` | "                                                                                |
+| `" 26x   0y"` | "                                                                                |
+| `"-26x  26y"` | "                                                                                |
+| `"  0x  26y"` | "                                                                                |
+| `" 26x  26y"` | "                                                                                |
 
 The above moves windows by adjusting `x` and `y` coordinates with relative amounts.
 The width and height of the window remains as-is.
@@ -188,14 +188,14 @@ overlap the bar and it also can't move over to an adjacent monitor or workspace.
 
 | String        | Description                                                                      |
 |---------------|----------------------------------------------------------------------------------|
-| "-26a -26a"   | Adjust `x` and `y` coordinates with absolute amounts relative to client position |
-| "  0a -26a"   | "                                                                                |
-| " 26a -26a"   | "                                                                                |
-| "-26a   0a"   | "                                                                                |
-| " 26a   0a"   | "                                                                                |
-| "-26a  26a"   | "                                                                                |
-| "  0a  26a"   | "                                                                                |
-| " 26a  26a"   | "                                                                                |
+| `"-26a -26a"` | Adjust `x` and `y` coordinates with absolute amounts relative to client position |
+| `"  0a -26a"` | "                                                                                |
+| `" 26a -26a"` | "                                                                                |
+| `"-26a   0a"` | "                                                                                |
+| `" 26a   0a"` | "                                                                                |
+| `"-26a  26a"` | "                                                                                |
+| `"  0a  26a"` | "                                                                                |
+| `" 26a  26a"` | "                                                                                |
 
 As example 1 except that the final position is not restricted to the workspace, which means that
 the window may overlap the bar or cross over to another workspace or monitor.
@@ -204,14 +204,14 @@ the window may overlap the bar or cross over to another workspace or monitor.
 
 | String        | Description                                                                      |
 |---------------|----------------------------------------------------------------------------------|
-| "-26w -26h"   | Reduce both height and width                                                     |
-| "  0w -26h"   | Reduce height only                                                               |
-| " 26w -26h"   | Increase width but reduce height                                                 |
-| "-26w   0h"   | Reduce width only                                                                |                                                                        |
-| " 26w   0h"   | Increase width only                                                              |
-| "-26w  26h"   | Reduce width but increase height                                                 |
-| "  0w  26h"   | Increase height only                                                             |
-| " 26w  26h"   | Increase both width and height                                                   |
+| `"-26w -26h"` | Reduce both height and width                                                     |
+| `"  0w -26h"` | Reduce height only                                                               |
+| `" 26w -26h"` | Increase width but reduce height                                                 |
+| `"-26w   0h"` | Reduce width only                                                                |                                                                        |
+| `" 26w   0h"` | Increase width only                                                              |
+| `"-26w  26h"` | Reduce width but increase height                                                 |
+| `"  0w  26h"` | Increase height only                                                             |
+| `" 26w  26h"` | Increase both width and height                                                   |
 
 In this example the height and width of the window is adjusted in different ways.
 
@@ -223,16 +223,16 @@ the workspace border will force the center position of the client to change.
 
 ### Example 4: Maximize the client in any given direction
 
-| String              | Description                                                                |
-|---------------------|----------------------------------------------------------------------------|
-| " 0Z  0Z   0%   0%" | Maximize window to the left and up                                         |
-| " 0x  0Z   0%   0%" | Maximize window up only                                                    |
-| "-1S  0Z 100%   0%" | Maximize window up and to the right                                        |
-| " 0Z  0y   0%   0%" | Maximize window to the left only                                           |                                                                        |
-| "-1S  0y 100%   0%" | Maximize window to the right only                                          |
-| " 0Z -1S   0% 100%" | Maximize window to the left and down                                       |
-| " 0x -1S   0% 100%" | Maximize window down only                                                  |
-| "-1S -1S 100% 100%" | Maximize window down and to the right                                      |
+| String                | Description                                                              |
+|-----------------------|--------------------------------------------------------------------------|
+| `" 0Z  0Z   0%   0%"` | Maximize window up and to the left                                       |
+| `" 0x  0Z   0%   0%"` | Maximize window up only                                                  |
+| `"-1S  0Z 100%   0%"` | Maximize window up and to the right                                      |
+| `" 0Z  0y   0%   0%"` | Maximize window to the left only                                         |                                                                        |
+| `"-1S  0y 100%   0%"` | Maximize window to the right only                                        |
+| `" 0Z -1S   0% 100%"` | Maximize window down and to the left                                     |
+| `" 0x -1S   0% 100%"` | Maximize window down only                                                |
+| `"-1S -1S 100% 100%"` | Maximize window down and to the right                                    |
 
 These instructions may look cryptic and confusing, but they are examples combining fixed client
 borders with either a size change or position change.
@@ -246,15 +246,15 @@ purposes.
 
 | String              | Description                                                                |
 |---------------------|----------------------------------------------------------------------------|
-| "  0%   0%"         | Move window to the top left corner                                         |
-| " 50%   0%"         | Move window to top center                                                  |
-| "100%   0%"         | Move window to the top right corner                                        |
-| "  0%  50%"         | Move window to left center                                                 |                                                                        |
-| " 50%  50%"         | Move window to the center of the workspace                                 |
-| "100%  50%"         | Move window to right center                                                |
-| "  0% 100%"         | Move window to the bottom left corner                                      |
-| " 50% 100%"         | Move window to the bottom center                                           |
-| "100% 100%"         | Move window to the bottom right corner                                     |
+| `"  0%   0%"`       | Move window to the top left corner                                         |
+| `" 50%   0%"`       | Move window to top center                                                  |
+| `"100%   0%"`       | Move window to the top right corner                                        |
+| `"  0%  50%"`       | Move window to left center                                                 |                                                                        |
+| `" 50%  50%"`       | Move window to the center of the workspace                                 |
+| `"100%  50%"`       | Move window to right center                                                |
+| `"  0% 100%"`       | Move window to the bottom left corner                                      |
+| `" 50% 100%"`       | Move window to the bottom center                                           |
+| `"100% 100%"`       | Move window to the bottom right corner                                     |
 
 This example positions the floating client in any of the four corners, any of the four edge centers
 and in the middle of the screen.
@@ -263,18 +263,30 @@ and in the middle of the screen.
 
 | String              | Description                                                                |
 |---------------------|----------------------------------------------------------------------------|
-| "3G 3G 1P 1P"       | Move window to the top left corner                                         |
-| "3G 3G 2P 1P"       | Move window to top center                                                  |
-| "3G 3G 3P 1P"       | Move window to the top right corner                                        |
-| "3G 3G 1P 2P"       | Move window to left center                                                 |                                                                        |
-| "3G 3G 2P 2P"       | Move window to the center of the workspace                                 |
-| "3G 3G 3P 2P"       | Move window to right center                                                |
-| "3G 3G 1P 3P"       | Move window to the bottom left corner                                      |
-| "3G 3G 2P 3P"       | Move window to the bottom center                                           |
-| "3G 3G 3P 3P"       | Move window to the bottom right corner                                     |
+| `"3G 3G 1P 1P"`     | Move window to the top left corner                                         |
+| `"3G 3G 2P 1P"`     | Move window to top center                                                  |
+| `"3G 3G 3P 1P"`     | Move window to the top right corner                                        |
+| `"3G 3G 1P 2P"`     | Move window to left center                                                 |                                                                        |
+| `"3G 3G 2P 2P"`     | Move window to the center of the workspace                                 |
+| `"3G 3G 3P 2P"`     | Move window to right center                                                |
+| `"3G 3G 1P 3P"`     | Move window to the bottom left corner                                      |
+| `"3G 3G 2P 3P"`     | Move window to the bottom center                                           |
+| `"3G 3G 3P 3P"`     | Move window to the bottom right corner                                     |
 
 This does exactly the same as example 5, by using explicit positions on a 3x3 grid as seen in the
-[Grid Placement](#Grid_Placement) section.
+[Grid Placement](#grid-placement) section.
+
+### Example 7: Position relative to mouse pointer
+
+| String              | Description                                                                |
+|---------------------|----------------------------------------------------------------------------|
+| `"0m 0m 800W 600H"` | Resize window to 800x600 and place it where the mouse cursor is            |
+
+In this example the size of the window is specified and the center point of the window will be
+positioned where the mouse cursor is.
+
+An example use case might be as a client rule for a scratchpad or otherwise. Having a window pop up
+where the mouse cursor is can be both predictable and convenient.
 
 ---
 
