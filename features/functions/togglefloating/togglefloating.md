@@ -9,7 +9,7 @@ tiled clients will be arranged to cover the available gap that the now floating 
 clients will be arranged to give room for the new tiled client
 
 When moving from tiling to floating mode the size and position depends on two things:
-* if a [saved](save_floats/) size and position exists for the client then those will be
+* if a [saved](Save_Floats/) size and position exists for the client then those will be
 restored
 * otherwise the window will be centered and take up 80% of the screen
 

@@ -20,7 +20,7 @@
               <li><a href="riospawn">riospawn</a></li>
             </ul>
           </li>
-          <li><a href="save_floats">save floats</a></li>
+          <li><a href="save_floats">Save Floats</a></li>
           <li><a href="shiftview">shiftview</a></li>
           <li><a href="togglefloating">togglefloating</a></li>
         </ul>

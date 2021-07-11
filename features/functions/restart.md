@@ -10,7 +10,7 @@ Some information is persisted across restarts:
    - the order of client windows
    - the workspace client windows belong to
    - the state of client windows (e.g. whether they are [floating](Floating) or [hidden](Hidden))
-   - the [saved float](save_floats) positions of client windows
+   - the [saved float](Save_Floats) positions of client windows
    - workspace settings (pinned status, nmaster, nstack, which monitor it belongs to, layout,
      whether gaps are enabled)
 

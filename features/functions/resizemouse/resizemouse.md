@@ -26,7 +26,7 @@ Optionally the client being resized can have a different transparency level, con
 As seen this can give a flickering effect and likely depends on the compositor, but no solution to
 this flickering has been found so far.
 
-[Saved](save_floats) float positions are ignored when forcing a tiled window to become floating
+[Saved](Save_Floats) float positions are ignored when forcing a tiled window to become floating
 by resizing it using the mouse.
 
 If the [AllowNoModifierButtons](AllowNoModifierButtons) functionality is enabled then windows can
