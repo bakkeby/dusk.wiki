@@ -32,6 +32,19 @@ The default keybinding to launch dmenu is `Super+d`.
 
 [rofi](https://github.com/davatorium/rofi) is an alternative to dmenu.
 
+## Terminal
+
+The default terminal for the window manager is [st](https://st.suckless.org/) which
+needs to be cloned, compiled and installed separately.
+
+The default keybinding to launch a terminal is `Super+enter` (return).
+
+The default terminal can be changed by altering this [spawn](spawn) command in config.h.
+
+```c
+static const char *termcmd[]  = { NULL, "st", NULL };
+```
+
 ## Context Menus
 
 The window manager does not come with any special integration with regards to context menus like

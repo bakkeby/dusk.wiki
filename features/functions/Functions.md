@@ -84,7 +84,7 @@ Quotation forthcoming
 | [Window](Window) | [killclient](killclient) | Kills the selected client on the current workspace |
 | [Window](Window) | [killunsel](killunsel) | Kills all but the selected client on the current workspace |
 | [Window](Window) | [riospawn](riospawn) | Draw the area where a window will spawn using a selection tool |
-| [Window](Window) | [spawn](spawn) | |
+| [Window](Window) | [spawn](spawn) | Used to start new processes like dmenu or a new terminal |
 | [Window](Window) | [setborderpx](setborderpx) | Changes the border size of clients during runtime |
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
 | [Workspaces](Workspaces) | [enablews](enablews) | Enables or disables a workspace by right-clicking the workspace icon on the bar |
