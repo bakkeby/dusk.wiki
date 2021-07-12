@@ -43,7 +43,7 @@ Quotation forthcoming
 | [Gaps](Gaps) | [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
 | [Gaps](Gaps) | [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
 | [Gaps](Gaps) | [setgapsex](setgapsex) | External function that allows for all gaps to be specified in one call |
-| [Layout](Layout) | [cyclelayout](cyclelayout) | |
+| [Layout](Layout) | [cyclelayout](cyclelayout) | Cycles through the predefined layouts |
 | [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
 | [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
 | [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
