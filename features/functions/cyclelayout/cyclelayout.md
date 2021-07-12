@@ -7,7 +7,7 @@ direction.
 
 ![cyclelayout.gif](features/functions/cyclelayout/cyclelayout.gif)
 
-There are no default keybindings for this function, but the mouse scrollwheel can be used on the
+There are no default keybindings for this function, but the mouse scrollwheel can be applied on the
 layout icon on the bar to use this feature.
 
 External commands:
