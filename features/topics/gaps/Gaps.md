@@ -1,6 +1,6 @@
 Tiled windows can have artificial gaps between them where parts of the wallpaper is shown.
 
-![gaps.jpg](features/gaps/gaps.jpg)
+![gaps.jpg](features/topics/gaps/gaps.jpg)
 
 In practice gaps reduce the space available for tiled windows and they have no functional value.
 
@@ -9,11 +9,11 @@ that tiled window managers often impose on new users.
 
 Here is an example screenshot where there are no gaps:
 
-![gaps_0px.jpg](features/gaps/gaps_0px.jpg)
+![gaps_0px.jpg](features/topics/gaps/gaps_0px.jpg)
 
 Comparatively here is a screenshot where all gaps have a size of 5 pixels:
 
-![gaps_5px.jpg](features/gaps/gaps_5px.jpg)
+![gaps_5px.jpg](features/topics/gaps/gaps_5px.jpg)
 
 ---
 
@@ -39,7 +39,7 @@ In terms of size we are then referring to:
 
 Here is a screenshot where the gaps are named:
 
-![gaps_named.jpg](features/gaps/gaps_named.jpg)
+![gaps_named.jpg](features/topics/gaps/gaps_named.jpg)
 
 ---
 
