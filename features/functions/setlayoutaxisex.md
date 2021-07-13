@@ -47,7 +47,7 @@ Arrangements:
 | `0100`     | Gapplessgrid (cfacts) | 17     | 18      | 19      |
 | `0101`     | Gapplessgrid alt1     | 21     | 22      | 23      |
 | `0110`     | Gapplessgrid alt2     | 25     | 26      | 27      |
-| `0111`     | Gridmode              | 29     | 30      | 31      |
+| `0111`     | Gridmode              | 29     | 30      | 31      |v
 | `1000`     | Horizgrid             | 33     | 34      | 35      |
 | `1001`     | Dwindle               | 37     | 38      | 39      |
 | `1010`     | Dwindle (cfacts)      | 41     | 42      | 43      |
@@ -63,8 +63,6 @@ $ duskc run_command setlayoutaxisex 53  # sets the tatami arrangement for the ma
 $ duskc run_command setlayoutaxisex 16  # sets centered horizontal split (010000)
 ```
 
-
-
 Also see the [rotatelayoutaxis](rotatelayoutaxis) function.
 
-Back to [Functions](Functions).
+Back to [Functions](Functions) > [Layout](Layout).
