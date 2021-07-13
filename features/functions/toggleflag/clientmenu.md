@@ -23,7 +23,7 @@ The advantage of configuring it for sxhkd is that it is very easy to do.
 
 ### Configuration example for the window manager:
 
-The path to the script must be defined in config.h:
+The path to the script must be defined in [config.h](Configuration):
 
 ```c
 static const char *clientmenu[] = { NULL, "/path/to/clientmenu", NULL };

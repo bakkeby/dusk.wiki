@@ -14,7 +14,7 @@ Example keybindings to set specific layouts:
 	{ KeyPress,   MODKEY,     XK_,      setlayout,     {.v = &layouts[3]} }, // sets monocle layout
 ```
 
-Refer to the `layouts[]` array in config.h for layout options.
+Refer to the `layouts[]` array in [config.h](Configuration#layouts) for layout options.
 
 There are no external commands available for this function.
 

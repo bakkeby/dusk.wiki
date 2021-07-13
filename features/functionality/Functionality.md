@@ -4,7 +4,7 @@ configured on and off globally.
 One way to think of them are as optional features.
 
 Functionalities can be chosen by uncommenting or commenting out options for the `functionality`
-variable in config.h:
+variable in [config.h](Configuration#functionality):
 
 ```c
 /* See util.h for options */

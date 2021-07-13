@@ -4,7 +4,8 @@ via keybindings or via external commands.
 One way to think of them are as actionable features.
 
 Not all functions have default keybindings, but these can be added in the `keys` section
-of the config.h file if need be. Alternatively such functions can be called by external commands.
+of the [config.h](Configuration) file if need be. Alternatively such functions can be called by
+external commands.
 
 In general external commands are triggered with the `run_command` subcommand like this:
 

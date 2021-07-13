@@ -8,7 +8,8 @@ windows during runtime.
 This applies to windows that are either not ruled or do not have any attach flags that overrides the
 default attach method.
 
-The default attach method can be set in config.h via the `attachdefault` variable:
+The default attach method can be set in [config.h](Configuration#attachdefault) via the
+`attachdefault` variable:
 ```c
 static unsigned int attachdefault = AttachAside; // or AttachMaster, AttachAbove, AttachBelow, AttachBottom
 ```

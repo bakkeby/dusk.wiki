@@ -3,7 +3,7 @@ The `Systray` functionality enables a systray in the bar.
 ![Systray.jpg](features/functionality/Systray/Systray.jpg)
 
 The spacing between systray icons can be changed via the `systrayspacing` configuration item in
-config.h.
+[config.h](Configuration#systrayspacing).
 
 For positioning the systray on the bar refer to the [systray](systray_module) bar module.
 

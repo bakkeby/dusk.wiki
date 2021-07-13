@@ -39,7 +39,8 @@ needs to be cloned, compiled and installed separately.
 
 The default keybinding to launch a terminal is `Super+enter` (return).
 
-The default terminal can be changed by altering this [spawn](spawn) command in config.h.
+The default terminal can be changed by altering this [spawn](spawn) command in
+[config.h](Configuration#commands).
 
 ```c
 static const char *termcmd[]  = { NULL, "st", NULL };

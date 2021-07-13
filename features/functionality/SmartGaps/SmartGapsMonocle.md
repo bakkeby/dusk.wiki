@@ -1,10 +1,10 @@
 By default tiled windows in monocle layout are laid out with 5px outer [gaps](Gaps), controlled by
-the `gappoh` and `gappov` settings in config.h.
+the `gappoh` and `gappov` settings in [config.h](Configuration#gap-sizes).
 
 ![SmartGaps_normal.jpg](features/functionality/SmartGaps/SmartGaps_normal.jpg)
 
 If the `SmartGapsMonocle` functionality is enabled then the outer gaps are multipled with the value
-of the `smartgaps_fact` variable defined in config.h.
+of the `smartgaps_fact` variable defined in [config.h](Configuration#smartgaps_fact).
 
 By default this value is 0 which means that outer gaps are removed.
 

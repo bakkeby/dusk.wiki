@@ -18,7 +18,8 @@ This also works with secondary stack areas such as for the centered master layou
 This feature is available through `Super+mouse scroll wheel` when the mouse pointer is on top
 of a client window.
 
-There are no default keybindings for this function, but they can be set as required in `config.h`.
+There are no default keybindings for this function, but they can be set as required in
+[config.h](Configuration).
 
 ```c
 //	{ KeyPress,   MODKEY,    XK_,     inplacerotate,  {.i = +1 } }, // rotate clockwise

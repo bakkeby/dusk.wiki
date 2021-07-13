@@ -10,7 +10,7 @@ This is accessible through `Super+left click` then hold and drag to move the win
 position you want. Moving windows across workspaces / monitors is also supported.
 
 Optionally the client being moved can have a different transparency level, controlled by the
-`placeopacity` setting in `config.h`.
+`placeopacity` setting in [config.h](Configuration#placeopacity).
 
 The argument passed to the `placemouse` function affects how the feature determines which client
 window to replace and ultimately the use and feel of the operation.

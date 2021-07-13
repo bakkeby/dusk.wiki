@@ -16,7 +16,7 @@ will be monitor 1 and the rightmost monitor will be number 2. Take this into acc
 client rules.
 
 This is not enabled by default, but can be enabled by uncommenting the `SortScreens` functionality
-settings in config.h.
+settings in [config.h](Configuration#functionality).
 
 ```c
 /* See util.h for options */

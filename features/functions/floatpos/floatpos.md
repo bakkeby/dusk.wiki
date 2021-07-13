@@ -98,7 +98,7 @@ Grid placement takes outer [gaps](Gaps) into account.
 The grid positions are relative to the size of the floating window.
 
 The default grid size is controlled by the `floatposgrid_x` and `floatposgrid_y` settings in
-config.h:
+[config.h](Configuration#floatpos-default-grid-size):
 
 ```c
 static int floatposgrid_x = 5;  /* float grid columns */

@@ -21,7 +21,8 @@ Comparatively here is a screenshot where all gaps have a size of 5 pixels:
    - the size of outer and inner gaps can be controlled separately
    - the size of horizontal and vertical gaps can be controlled separately
 
-The default size of the gaps are controlled using four variables in the config.h file.
+The default size of the gaps are controlled using four variables in the
+[config.h](Configuration#gap-sizes) file.
 
 | Variable | Description          |
 | ---------|----------------------|

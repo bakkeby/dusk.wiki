@@ -17,7 +17,8 @@ implement.
 This feature is available through `Super+Shift+mouse scroll wheel` when the mouse pointer is on top
 of a client window.
 
-There are no default keybindings for this function, but they can be set if required in `config.h`.
+There are no default keybindings for this function, but they can be set if required in
+[config.h](Configuration).
 
 ```c
 //	{ KeyPress,   MODKEY,    XK_,     rotatestack,    {.i = +1 } }, // rotate all clients (clockwise)

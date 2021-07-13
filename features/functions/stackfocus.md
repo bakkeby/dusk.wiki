@@ -9,7 +9,8 @@ This feature occupies a lot of keyboard shortcuts hence it is disabled by defaul
 modifier key is also used to avoid clashes with the default `Super` modifier keybindings.
 
 If you want to enable keybindings for this feature then you will need to uncomment the `STACKKEYS`
-macro call in config.h which by default uses `AltGr+Ctrl` as the modifier.
+macro call in [config.h](Configuration#stackkeys) which by default uses `AltGr+Ctrl` as the
+modifier.
 
 ```c
 static Key keys[] = {

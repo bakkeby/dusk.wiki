@@ -1,11 +1,12 @@
 By default tiled windows are laid out with 5px outer [gaps](Gaps), controlled by the `gappoh` and
-`gappov` settings in config.h.
+`gappov` settings in [config.h](Configuration#gap-sizes).
 
 ![SmartGaps_normal.jpg](features/functionality/SmartGaps/SmartGaps_normal.jpg)
 
 If the `SmartGaps` functionality is enabled and there is only one tiled client then the outer gaps
-are multipled with the value of the `smartgaps_fact` variable defined in config.h. This applies to
-all layouts.
+are multipled with the value of the `smartgaps_fact` variable defined in
+[config.h](Configuration#smartgaps_fact).
+This applies to all layouts.
 
 By default this value is 0 which means that outer gaps are removed.
 

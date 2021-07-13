@@ -6,7 +6,7 @@ The `focuswin` function allows a user to left-click on a window title on the bar
 that window.
 
 This is only used for handling button clicks on the bar, refer to the following configuration in
-config.h:
+[config.h](Configuration#buttons):
 
 ```c
 static Button buttons[] = {

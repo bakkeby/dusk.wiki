@@ -9,7 +9,7 @@ resize the window. This is using the [resizeorcfacts](resizeorcfacts) proxy func
 
 If the window is [tiled](Tiled) then `Super+Shift+right click` and hold and drag to make the window
 _snap_ out and become floating once the mouse cursor has moved 32 pixels. This is controlled by the
-`snap` setting in config.h.
+`snap` setting in [config.h](Configuration#snap).
 
 Note that you do not actually need to keep holding down the modifier key while moving the
 window, just holding down the mouse button will do.
@@ -19,7 +19,7 @@ window, just holding down the mouse button will do.
 This is similar to how [spectrwm](https://github.com/conformal/spectrwm) handles mouse resize.
 
 Optionally the client being resized can have a different transparency level, controlled by the
-`resizeopacity` setting in `config.h`.
+`resizeopacity` setting in [config.h](Configuration#resizeopacity).
 
 ![opacity.gif](features/functions/resizemouse/opacity.gif)
 

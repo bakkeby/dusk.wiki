@@ -14,7 +14,8 @@ activated it will put the bar in a state where it can be hidden again using the 
 This is to avoid the bar unintentionally being hidden when it is intentionally enabled using the
 [togglebar](togglebar) function.
 
-The `initshowbar` configuration item in config.h can be used to hide the bars on startup.
+The `initshowbar` configuration item in [config.h](Configuration#initshowbar) can be used to hide
+the bars on startup.
 
 ```c
 static const int initshowbar = 0;   /* 0 means no bar */

@@ -6,9 +6,11 @@ matches that of the outer gaps.
 
 ![BarBorder.jpg](features/functionality/BarBorder.jpg)
 
-The amount of padding are controlled by the `vertpad` and `sidepad` settings in config.h.
+The amount of padding are controlled by the `vertpad` and `sidepad` settings in
+[config.h](Configuration#bar-padding-outer).
 
-The padding can also be toggled during runtime using the `togglebarpadding` function.
+The padding can also be toggled during runtime using the [togglebarpadding](togglebarpadding)
+function.
 
 ```bash
 $ duskc run_command togglebarpadding

@@ -8,7 +8,7 @@ You may want to have a look at the [bar rules](Bar_Rules) and how the status mod
 general and how to set up individual statuses.
 
 Status clicks are handled by a single external script that is defined by the `statusclickcmd`
-variable in config.h:
+variable in [config.h](Configuration#statusclickcmd):
 
 ```c
 static const char *statusclickcmd[] = { NULL, "/path/to/statusclick", NULL };

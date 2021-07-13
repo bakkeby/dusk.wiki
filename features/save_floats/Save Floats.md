@@ -10,9 +10,9 @@ and position is restored.
 
 One minor issue with the patch is that if the client is tiled when using the mouse to move or resize
 a client window then this will trigger a call to `togglefloating` once the cursor has moved more
-than 32 pixels (controlled by the `snap` setting in `config.h`). When this happens the window will
-flicker briefly as the saved size and location is restored before the window is resized again
-according to the mouse cursor position.
+than 32 pixels (controlled by the `snap` setting in [config.h](Configuration#snap)). When this
+happens the window will flicker briefly as the saved size and location is restored before the window
+is resized again according to the mouse cursor position.
 
 It is also worth noting that saved float positions are not restored when moving from a tiled layout
 to a floating layout.

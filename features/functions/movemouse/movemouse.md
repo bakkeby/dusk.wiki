@@ -9,21 +9,21 @@ the window around. This is using the [moveorplace](moveorplace) proxy function.
 
 If the window is [tiled](Tiled) then `Super+Shift+left click` and hold and drag to make the window
 _snap_ out and become floating once the mouse cursor has moved 32 pixels. This is controlled by the
-`snap` setting in config.h.
+`snap` setting in [config.h](Configuration#snap).
 
 Note that you do not actually need to keep holding down the modifier key while moving the
 window, just holding down the mouse button will do.
 
 ![movemouse.gif](features/functions/movemouse/movemouse.gif)
 
-An additional feature is that if the client window border is within `snap` pixels of the window
-working area, which is the screen real estate less the space used by the bar(s), then the window
+An additional feature is that if the client window border is within `snap` pixels of the monitor
+window area, which is the screen real estate less the space used by the bar(s), then the window
 will snap to that edge.
 
 ![snap.gif](features/functions/movemouse/snap.gif)
 
 Optionally the client being moved can have a different transparency level, controlled by the
-`moveopacity` setting in `config.h`.
+`moveopacity` setting in [config.h](Configuration#moveopacity).
 
 ![opacity.gif](features/functions/movemouse/opacity.gif)
 
