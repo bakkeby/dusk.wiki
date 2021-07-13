@@ -42,7 +42,7 @@ Below is the list of available flags:
 | [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client | EWMH |
 | [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled | EWMH |
 | [AlwaysOnTop](AlwaysOnTop) | Client window is intended to always display on top (even above floating windows) | [Floating](Floating) |
-| [Floating](Floating) | The client is floating (i.e. not tiled) | [Floating](Floating) |
+| [Floating](Floating_(flag)) | The client is floating (i.e. not tiled) | [Floating](Floating) |
 | [FullScreen](FullScreen_(flag)) | Indicates that the client is in fullscreen mode | [Fullscreen](Fullscreen) |
 | [FakeFullScreen](FakeFullScreen) | Indicates that the client is in fake fullscreen mode | [Fullscreen](Fullscreen) |
 | [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled | [Scratchpads](Scratchpads) |
