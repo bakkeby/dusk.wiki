@@ -32,15 +32,15 @@ Below is the list of available flags:
 | [AttachBelow](AttachBelow) | Attach the client after the currently selected client | [Attach](Attach) |
 | [AttachAside](AttachAside) | Attach at the top of the stack area | [Attach](Attach) |
 | [AttachBottom](AttachBottom) | Attach at the bottom of the stack area | [Attach](Attach) |
-| [Fixed](Fixed) | Used when client has a fixed size where width equals height, fixed clients are always floating | EWMH |
-| [IgnoreCfgReq](IgnoreCfgReq) | Ignore all configure requests coming from the client | EWMH |
-| [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client | EWMH |
+| [Fixed](Fixed) | Used when client has a fixed size where width equals height, fixed clients are always floating | [EWMH](EWMH) |
+| [IgnoreCfgReq](IgnoreCfgReq) | Ignore all configure requests coming from the client | [EWMH](EWMH) |
+| [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client | [EWMH](EWMH) |
 | [IgnoreCfgReqSize](IgnoreCfgReqSize) | Ignore the size details of configure requests coming from the client | EWMH |
-| [IgnorePropTransientFor](IgnorePropTransientFor) | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) | EWMH |
-| [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled) | EWMH |
-| [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows | EWMH |
-| [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client | EWMH |
-| [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled | EWMH |
+| [IgnorePropTransientFor](IgnorePropTransientFor) | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) | [EWMH](EWMH) |
+| [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled) | [EWMH](EWMH) |
+| [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows | [EWMH](EWMH) |
+| [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client | [EWMH](EWMH) |
+| [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled | [EWMH](EWMH) |
 | [AlwaysOnTop](AlwaysOnTop) | Client window is intended to always display on top (even above floating windows) | [Floating](Floating) |
 | [Floating](Floating_(flag)) | The client is floating (i.e. not tiled) | [Floating](Floating) |
 | [FullScreen](FullScreen_(flag)) | Indicates that the client is in fullscreen mode | [Fullscreen](Fullscreen) |
@@ -48,19 +48,19 @@ Below is the list of available flags:
 | [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled | [Scratchpads](Scratchpads) |
 | [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow | [Swallow](Swallow) |
 | [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal | [Swallow](Swallow) |
-| [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn | Spawn |
-| [Urgent](Urgent) | Indicates that the client urgently needs attention | Window |
-| [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch | Window |
-| [Permanent](Permanent) | If a client is permanent, then the client can't be killed | Window |
-| [Hidden](Hidden) | Indicates that the client is hidden | Window |
-| [Sticky](Sticky) | Makes the client sticky (currently unused) | Window |
-| [OnlyModButtons](OnlyModButtons) | Restricts button keybindings to those that involve modifiers | Window |
-| [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it | Window |
-| [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client | Window |
-| [SteamGame](SteamGame) | Indicates that this client is a Steam game | Window |
+| [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn | [Spawn](Spawn) |
+| [Urgent](Urgent) | Indicates that the client urgently needs attention | [Window](Window) |
+| [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch | [Window](Window) |
+| [Permanent](Permanent) | If a client is permanent, then the client can't be killed | [Window](Window) |
+| [Hidden](Hidden) | Indicates that the client is hidden | [Window](Window) |
+| [Sticky](Sticky) | Makes the client sticky (currently unused) | [Window](Window) |
+| [OnlyModButtons](OnlyModButtons) | Restricts button keybindings to those that involve modifiers | [Window](Window) |
+| [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it | [Window](Window) |
+| [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client | [Window](Window) |
+| [SteamGame](SteamGame) | Indicates that this client is a Steam game | [Window](Window) |
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager | Window |
-| [Lower](Lower) | The window is to be placed below all other windows, only used in combinaton with `Unmanaged` | Window |
-| [Raise](Raise) | The window is to be placed above all other windows, only used in combinaton with `Unmanaged` | Window |
+| [Lower](Lower) | The window is to be placed below all other windows, only used in combinaton with `Unmanaged` | [Window](Window) |
+| [Raise](Raise) | The window is to be placed above all other windows, only used in combinaton with `Unmanaged` | [Window](Window) |
 | [SwitchWorkspace](SwitchWorkspace) | Automatically moves you to the workspace of the newly opened application | [Workspace](Workspaces) |
 | [EnableWorkspace](EnableWorkspace) | Enables the workspace of the newly opened application in addition to your existing viewed workspaces | [Workspace](Workspaces) |
 | [RevertWorkspace](RevertWorkspace) | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously | [Workspace](Workspaces) |
@@ -71,8 +71,8 @@ These are generally not intended to be manually set via client rules or otherwis
 
 | Internal flags   | Description   | Topic          |
 |------------------|---------------|----------------|
-| [NeedResize](NeedResize) | Internal flag indicating that the client needs to be resized later | EWMH |
-| [Transient](Transient) | Whether the client has the transient for hint | EWMH |
+| [NeedResize](NeedResize) | Internal flag indicating that the client needs to be resized later | [EWMH](EWMH) |
+| [Transient](Transient) | Whether the client has the transient for hint | [EWMH](EWMH) |
 | [MoveResize](MoveResize) | Used internally to indicate that the client is being moved or resized | [Floating](Floating) |
 | [MovePlace](MovePlace) | Used internally to indicate that the client is being moved within stack | [Floating](Floating) |
 | [NeverFocus](NeverFocus) | Indicates that the client should never receive focus | [Focus](Focus) |
