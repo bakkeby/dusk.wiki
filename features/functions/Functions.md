@@ -45,8 +45,8 @@ Quotation forthcoming
 | [Gaps](Gaps) | [setgapsex](setgapsex) | External function that allows for all gaps to be specified in one call |
 | [Layout](Layout) | [cyclelayout](cyclelayout) | Cycles through the predefined layouts |
 | [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
-| [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | |
-| [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | |
+| [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | Cycles through the various layout axes in a flextile-deluxe layout |
+| [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | Sets flextile-deluxe layout split or arrangements externally |
 | [Layout](Layout) | [setlayout](setlayout) | Internal function to set the layout via reference |
 | [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
 | [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
