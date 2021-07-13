@@ -59,9 +59,11 @@ Arrangements:
 External commands:
 
 ```sh
-$ duskc run_command setlayoutaxisex $((0b110101))  # sets the tatami arrangement for the master area (53)
-$ duskc run_command setlayoutaxisex 16             # sets centered horizontal split (010000)
+$ duskc run_command setlayoutaxisex 53  # sets the tatami arrangement for the master area (110101)
+$ duskc run_command setlayoutaxisex 16  # sets centered horizontal split (010000)
 ```
+
+
 
 Also see the [rotatelayoutaxis](rotatelayoutaxis) function.
 
