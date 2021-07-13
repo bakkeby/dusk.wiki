@@ -53,7 +53,7 @@ the [awesome](https://awesomewm.org/) window manager is known for.
 External context menu tools can be used, however, and [xmenu](https://github.com/phillbush/xmenu) is
 one option.
 
-![xmenu.jpg](features/xmenu.jpg)
+![xmenu.jpg](features/topics/system/xmenu.jpg)
 
 Opening a context menu when clicking on the desktop (i.e the root window) can be done in two ways.
 
@@ -137,7 +137,7 @@ to handle.
 
 Here is an example screenshot of slock running with picom utilising dual kawase blur:
 
-![slock_kawase.jpg](features/slock_kawase.jpg)
+![slock_kawase.jpg](features/topics/system/slock_kawase.jpg)
 
 Also see:
    - https://wiki.archlinux.org/title/Session_lock
