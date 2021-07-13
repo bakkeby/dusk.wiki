@@ -1,5 +1,27 @@
-Quotation forthcoming
+The term `Function` in the context of the window manager refers to features that can be triggered
+via keybindings or via external commands.
 
+One way to think of them are as actionable features.
+
+Not all functions have default keybindings, but these can be added in the `keys` section
+of the config.h file if need be. Alternatively such functions can be called by external commands.
+
+In general external commands are triggered with the `run_command` subcommand like this:
+
+```sh
+$ duskc run_command <function> <?arg?>
+```
+
+where the presence of an argument and the value passed depends on the function.
+
+The command will return an error if there is anything wrong with the function name or the argument
+passed.
+
+If the command returns `{"result":"success"}` then this means that the function was called, but
+ultimately this does not in any way suggest that the evaluation of the function had a positive
+outcome.
+
+The output of the command can be silenced with the `--ignore-reply` flag.
 
 | Topic      | Function  | Description  |
 |------------|-----------|--------------|

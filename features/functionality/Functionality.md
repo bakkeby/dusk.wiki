@@ -1,4 +1,4 @@
-The term `Functionality` in the context of dusk and dawn refers to special features that can be
+The term `Functionality` in the context of the window manager refers to special features that can be
 configured on and off globally.
 
 One way to think of them are as optional features.
