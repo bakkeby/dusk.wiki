@@ -16,8 +16,8 @@ Configuration options:
 ```c
 static const char slopspawnstyle[] = "-t 0 -c 0.92,0.85,0.69,0.3 -o"; /* do NOT define -f (format) here */
 ```
-The `slopspawnstyle` option allow you to use a different slop style when spawning and resizing
-clients. See `slop --help` for details.
+The [slopspawnstyle](Configuration#slopspawnstyle) option allow you to use a different slop style
+when spawning clients. See `slop --help` for or the man page for more details.
 
 Note that even if `-t 0` is passed to slop it still ends up highlighting the window underneath the
 cursor for a fraction of a second on the first mouse click before you start dragging.

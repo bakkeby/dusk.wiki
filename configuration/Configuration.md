@@ -3,7 +3,7 @@ This section outlines the various configuration options in `config.h` and what t
 ### borderpx
 
 ```c
-static const unsigned int borderpx = 5;   /* border pixel of windows */
+static const unsigned int borderpx = 5;  /* border pixel of windows */
 ```
 
 The border pixel determines the size of the coloured border around client windows. This will also
@@ -29,10 +29,10 @@ Refer to the [movemouse](movemouse) and [resizemouse](resizemouse) functions.
 ### gap sizes
 
 ```c
-static const unsigned int gappih = 5;   /* horiz inner gap between windows */
-static const unsigned int gappiv = 5;   /* vert inner gap between windows */
-static const unsigned int gappoh = 5;   /* horiz outer gap between windows and screen edge */
-static const unsigned int gappov = 5;   /* vert outer gap between windows and screen edge */
+static const unsigned int gappih = 5;  /* horiz inner gap between windows */
+static const unsigned int gappiv = 5;  /* vert inner gap between windows */
+static const unsigned int gappoh = 5;  /* horiz outer gap between windows and screen edge */
+static const unsigned int gappov = 5;  /* vert outer gap between windows and screen edge */
 ```
 The gap values determine the default inner and outer horizontal and vertical gap sizes.
 
@@ -41,7 +41,7 @@ Refer to the [Gaps](Gaps) topic.
 ### smartgaps_fact
 
 ```c
-static const unsigned int smartgaps_fact = 0;   /* smartgaps factor when there is only one client; 0 = no gaps, 3 = 3x outer gaps */
+static const unsigned int smartgaps_fact = 0;  /* smartgaps factor when there is only one client; 0 = no gaps, 3 = 3x outer gaps */
 ```
 
 The `smartgaps_fact` value either removes or exaggerates gaps when there is only a single client
@@ -52,7 +52,7 @@ Refer to the [SmartGaps](SmartGaps) functionality.
 ### attachdefault
 
 ```c
-static unsigned int attachdefault = AttachAside; // AttachMaster, AttachAbove, AttachSide, AttachBelow, AttachBottom
+static unsigned int attachdefault = AttachAside;  /* AttachMaster, AttachAbove, AttachSide, AttachBelow, AttachBottom */
 ```
 
 The `attachdefault` setting controls where in the client stack a new window will appear by default.
@@ -62,7 +62,7 @@ Refer to [Attach](Attach) and the [setattachdefault](setattachdefault) function.
 ### initshowbar
 
 ```c
-static const int initshowbar = 1;   /* 0 means no bar */
+static const int initshowbar = 1;  /* 0 means no bar */
 ```
 
 The `initshowbar` configuration item controls whether or not the bars are shown when the window
@@ -73,7 +73,7 @@ Refer to the [showbar](showbar) and [hidebar](hidebar) functions.
 ### bar_height
 
 ```c
-static const int bar_height = 0;   /* 0 means derive from font, >= 1 explicit height */
+static const int bar_height = 0;  /* 0 means derive from font, >= 1 explicit height */
 ```
 
 By default the height of the bar is derived based on the [font](#fonts) size.
@@ -83,25 +83,46 @@ This can be overridden by explicitly setting the `bar_height` value.
 ### bar padding (outer)
 
 ```c
-static const int vertpad = borderpx;  /* vertical (outer) padding of bar */
-static const int sidepad = borderpx;  /* horizontal (outer) padding of bar */
+static const int vertpad = 5;  /* vertical (outer) padding of bar */
+static const int sidepad = 5;  /* horizontal (outer) padding of bar */
 ```
 
-Quotation forthcoming
+The `vertpad` and `sidepad` settings add vertical and horizontal padding between the bar and the
+edge of the monitor if the [BarPadding](BarPadding) functionality is enabled.
 
 ### floatpos default grid size
 
 ```c
-static int floatposgrid_x = 5;   /* float grid columns */
-static int floatposgrid_y = 5;   /* float grid rows */
+static int floatposgrid_x = 5;  /* float grid columns */
+static int floatposgrid_y = 5;  /* float grid rows */
 ```
+
+The `floatposgrid_x` and `floatposgrid_y` controls the default grid size when using the floatpos
+[grid placement](floatpos#grid-placement) feature.
 
 ### bar padding (inner)
 
 ```c
-static const int horizpadbar = 2;   /* horizontal (inner) padding for statusbar (increases lrpad) */
-static const int vertpadbar  = 0;   /* vertical (inner) padding for statusbar (increases bh, overridden by bar_height) */
+static const int horizpadbar = 2;  /* horizontal (inner) padding for statusbar (increases lrpad) */
+static const int vertpadbar  = 0;  /* vertical (inner) padding for statusbar (increases bh, overridden by bar_height) */
 ```
+
+When text is drawn on the bar there is some blank space that is added on the left of the text and
+on the right of the text so that the text is not crammed to either side. This is referred to as
+the left/right padding (`lrpad`) and by default this is equal to the height of the font used.
+
+This value represents the total amount of padding and it is divided equally between the left and
+right hand side of the text.
+
+The `horizpadbar` setting can be used to adjust this value where a positive value will increase the
+padding and a negative value will reduce it.
+
+The bar height (`bh`) is by default set to the height of the font used. The `vertpadbar` setting
+can be used to adjust the height of the bar where a positive value will increase the bar height and
+a negative value will reduce it.
+
+If the [bar_height](#bar_height) variable is set, however, then that will override the bar height
+as well as this `vertpadbar` setting.
 
 ### slopspawnstyle
 
@@ -109,11 +130,17 @@ static const int vertpadbar  = 0;   /* vertical (inner) padding for statusbar (i
 static const char slopspawnstyle[] = "-t 0 -c 0.92,0.85,0.69,0.3 -o"; /* do NOT define -f (format) here */
 ```
 
+The `slopspawnstyle` option affects the appearance and behaviour of the select operation when using
+the [riospawn](riospawn) function.
+
 ### slopresizestyle
 
 ```c
 static const char slopresizestyle[] = "-t 0 -c 0.92,0.85,0.69,0.3"; /* do NOT define -f (format) here */
 ```
+
+The `slopresizestyle` option affects the appearance and behaviour of the select operation when using
+the [rioresize](rioresize) function.
 
 ### systrayspacing
 
@@ -121,11 +148,18 @@ static const char slopresizestyle[] = "-t 0 -c 0.92,0.85,0.69,0.3"; /* do NOT de
 static const unsigned int systrayspacing = 2;   /* systray spacing */
 ```
 
+The `systrayspacing` setting controls the spacing between icons in the systray.
+
+Refer to the [Systray](Systray) functionality.
+
 ### toggle_float_pos
 
 ```c
-static const char *toggle_float_pos = "50% 50% 80% 80%"; // default floating position when triggering togglefloatpos
+static const char *toggle_float_pos = "50% 50% 80% 80%"; // default floating position when triggering togglefloating
 ```
+
+The `toggle_float_pos` setting defines the size and position of a window when it is first changed
+from tiled to floating using the [togglefloating](togglefloating) function.
 
 ### defaultopacity
 
@@ -133,11 +167,23 @@ static const char *toggle_float_pos = "50% 50% 80% 80%"; // default floating pos
 static const double defaultopacity = 0;   /* client default opacity, e.g. 0.75. 0 means don't apply opacity */
 ```
 
+The `defaultopacity` config controls the default opacity for new windows by setting the
+\_NET\_WM\_WINDOW\_OPACITY property on the window.
+
+This depends on that the compositor will take this property into account.
+
+Refer to the [changeopacity](changeopacity) function.
+
 ### moveopacity
 
 ```c
 static const double moveopacity = 0;   /* client opacity when being moved, 0 means don't apply opacity */
 ```
+
+The `moveopacity` config can be used to change the transparency level of a window while it is being
+moved.
+
+Refer to the [movemouse](movemouse) function.
 
 ### resizeopacity
 
@@ -145,11 +191,21 @@ static const double moveopacity = 0;   /* client opacity when being moved, 0 mea
 static const double resizeopacity = 0;   /* client opacity when being resized, 0 means don't apply opacity */
 ```
 
+The `resizeopacity` config can be used to change the transparency level of a window while it is
+being resized.
+
+Refer to the [resizemouse](resizemouse) function.
+
 ### placeopacity
 
 ```c
 static const double placeopacity = 0;   /* client opacity when being placed, 0 means don't apply opacity */
 ```
+
+The `placeopacity` config can be used to change the transparency level of a window while it is
+being placed.
+
+Refer to the [placemouse](placemouse) function.
 
 ### indicator types
 
@@ -163,6 +219,8 @@ static int floatindicatortype            = INDICATOR_TOP_LEFT_LARGER_SQUARE;
 static int tiledindicatortype            = INDICATOR_NONE;
 ```
 
+Quotation forthcoming
+
 ### custom 2d indicators
 
 ```c
@@ -175,51 +233,27 @@ static char *custom_2d_indicator_5 = "^c#CB9700^^r0,h,w,1^^r0,0,w,1^"; // top an
 static char *custom_2d_indicator_6 = "^c#F0A523^^r6,2,1,-4^^r-6,2,1,-4^"; // orange vertical bars
 ```
 
+Quotation forthcoming
+
 ### functionality
 
 ```c
-/* See util.h for options */
 static unsigned long functionality = 0
 //	|AutoReduceNmaster // automatically reduce the number of master clients if one is closed
 //	|SmartGaps // enables no or increased gaps if there is only one visible window
 //	|SmartGapsMonocle // enforces no gaps in monocle layout
 	|Systray // enables a systray in the bar
 	|Swallow // allows terminals to swallow X applications started from the command line
-	|SwallowFloating // means swallow floating windows by default
-	|CenteredWindowName // center the window titles on the bar
-//	|BarActiveGroupBorderColor // use border color of active group, otherwise color for master group is used
-	|SpawnCwd // spawn applications in the currently selected client's working directory
-	|ColorEmoji // enables color emoji support (removes Xft workaround)
-//	|Status2DNoAlpha // option to not use alpha when drawing status2d status
-	|BarBorder // draw a border around the bar
-	|BarPadding // add vertical and side padding as per vertpad and sidepad variables above
-//	|NoBorders // as per the noborder patch, show no border when only one client in tiled mode
-//	|Warp // warp cursor to currently focused window
-//	|FocusedOnTop // allows focused window to stay on top of other windows
-//	|DecorationHints // omit drawing the window border if the applications asks not to
-	|FocusOnNetActive //  allow windows demanding attention to receive focus automatically
-	|AllowNoModifierButtons // allow some window operations, like move and resize, to work without having to hold down a modifier key
-	|CenterSizeHintsClients // center tiled clients subject to size hints within their tiled area
-//	|ResizeHints // respect size hints also when windows are tiled
-//	|SortScreens // monitors are numbered from left to right
-//	|ViewOnWs // follow a window to the workspace it is being moved to
-//	|Xresources // add support for changing colours via Xresources
-//	|Debug // enables additional debug output
-//	|AltWorkspaceIcons // show the workspace name instead of the icons
-//	|GreedyMonitor // disables swap of workspaces between monitors
-	|SmartLayoutConvertion // automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another
-//	|AutoHideScratchpads // automatically hide open scratchpads when moving to another workspace
-//	|RioDrawIncludeBorders // indicates whether the area drawn using slop includes the window borders
-//	|RioDrawSpawnAsync // spawn the application alongside rather than after drawing area using slop
-//	|RestrictFocusstackToMonitor // restrict focusstack to only operate within the monitor, otherwise focus can drift between monitors
+	...
 ;
 ```
 
-### statussep
+The `functionality` setting controls whether specific features are enabled or disabled.
 
-```c
-static const char statussep              = ';'; /* separator between status bars */
-```
+The user can control which features are enabled by uncommenting or commenting out listed options
+in this list.
+
+Refer to the [Functionality](Functionality) page for more details.
 
 ### flexwintitle weights
 
@@ -231,12 +265,21 @@ static int flexwintitle_floatweight      = 0;  // floating window title weight, 
 static int flexwintitle_separator        = borderpx; // width of client separator
 ```
 
+The flexwintitle weights control the size of window titles in the bar. This allows for the window
+title of a master client to be bigger than that of stack clients as an example.
+
+The `flexwintitle_separator` value controls the amount of space between window titles in the bar.
+
+Refer to the [flexwintitle](flexwintitle) page for more details.
+
 ### fonts
 
 ```c
 static const char *fonts[]               = { "monospace:size=10" };
 static const char dmenufont[]            = "monospace:size=10";
 ```
+
+Quotation forthcoming
 
 ### colour variables
 
@@ -246,6 +289,10 @@ static char normbgcolor[]                = "#180A13";
 static char normbordercolor[]            = "#444444";
 ...
 ```
+
+These are variables that define the colours that are used for the various colour schemes.
+
+These variables are overridden by [Xresources](Xresources) if that functionality is enabled.
 
 ### alpha
 
@@ -260,6 +307,15 @@ static const unsigned int alphas[][3] = {
 };
 ```
 
+The alpha configuration controls the transparency levels of colours used in the bar and this is
+defined on a per colour scheme basis.
+
+The `baralpha` variable control the transparency level of the background colour.
+
+The `borderalpha` variable control the transparency level of the window border.
+
+The foreground colour is used for text and these are always opaque.
+
 ### colors
 
 ```c
@@ -271,10 +327,17 @@ static char *colors[][ColCount] = {
 };
 ```
 
+The `colors` array defines the colours used for each colour scheme based on the
+[colour variables](#colour-variables) seen earlier in the configuration file.
+
+Each colour scheme consists of a foreground colour which is used for text, a background colour that
+is used for the background in the bar, and a border colour that is used for the border around
+windows.
+
+Also refer to the [Xresources](Xresources) functionality.
 
 ### autostart
 
-[autostart](autostart)
 ```c
 static const char *const autostart[] = {
 	"st", NULL,
@@ -282,109 +345,29 @@ static const char *const autostart[] = {
 };
 ```
 
+The `autostart` setting is a list of programs that are to start automatically alongside the window
+manager when it starts.
+
+Refer to the [autostart](autostart) feature.
+
 ### clientrules
 
 ```c
-/* There are two options when it comes to per-client rules:
- *  - a traditional struct table or
- *  - using the RULE macro
- *
- * A traditional struct table looks like this:
- *    // class      role      instance  title  wintype  opacity   flags   floatpos   scratchkey   workspace
- *    { "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "4"        },
- *    { "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "9"        },
- *
- * The RULE macro has the default values set for each field allowing you to only
- * specify the values that are relevant for your rule, e.g.
- *
- *    RULE(.class = "Gimp", .workspace = "5")
- *    RULE(.class = "Firefox", .workspace = "9")
- *
- * Refer to the Rule struct definition for the list of available fields.
- */
 static const Rule clientrules[] = {
-	/* xprop(1):
-	 *	WM_CLASS(STRING) = instance, class
-	 *	WM_NAME(STRING) = title
-	 *	WM_WINDOW_ROLE(STRING) = role
-	 *	_NET_WM_WINDOW_TYPE(ATOM) = wintype
-	 */
-	RULE(.wintype = WTYPE "DESKTOP", .flags = Unmanaged|Lower)
-	RULE(.wintype = WTYPE "DOCK", .flags = Unmanaged|Raise)
-	RULE(.wintype = WTYPE "DIALOG", .flags = AlwaysOnTop|Centered|Floating)
-	RULE(.wintype = WTYPE "UTILITY", .flags = AlwaysOnTop|Centered|Floating)
-	RULE(.wintype = WTYPE "TOOLBAR", .flags = AlwaysOnTop|Centered|Floating)
-	RULE(.wintype = WTYPE "SPLASH", .flags = AlwaysOnTop|Centered|Floating)
-	RULE(.instance = "spterm (w)", .scratchkey = 'w', .flags = Floating)
-	RULE(.instance = "spterm (e)", .scratchkey = 'e', .flags = Floating)
-	RULE(.instance = "spfm (r)", .scratchkey = 'r', .flags = Floating)
-	RULE(.class = "Gimp", .workspace = "5", .flags = Floating|SwitchWorkspace)
-	RULE(.class = "firefox", .workspace = "8", .flags = AttachMaster|SwitchWorkspace)
-	RULE(.class = "Steam", .flags = IgnoreCfgReqPos|Floating|Centered)
-	RULE(.class = "steam_app_", .flags = SteamGame|IgnoreCfgReqPos|Floating|Centered)
-	RULE(.class = "Google-chrome", .role = "GtkFileChooserDialog", .floatpos = "50% 50%", .flags = AlwaysOnTop|Floating)
-	RULE(.role = "pop-up", .flags = AlwaysOnTop|Floating|Centered)
-	RULE(.role = "browser", .workspace = "8", .flags = AttachBelow|OnlyModButtons|SwitchWorkspace)
-	RULE(.class = "Gnome-terminal", .role = "gnome-terminal-preferences", .flags = Centered)
-	RULE(.class = "Diffuse", .workspace = "4", .flags = NoSwallow|SwitchWorkspace|RevertWorkspace)
-	RULE(.class = "File-roller", .workspace = "9", .flags = Centered|Floating|SwitchWorkspace|RevertWorkspace)
-	RULE(.class = "Alacritty", .flags = Terminal)
-	RULE(.class = "st-256color", .flags = Terminal|AttachBottom)
-	RULE(.class = "XTerm", .flags = Terminal)
+	...
 	RULE(.class = "Xephyr", .flags = NoSwallow|Floating|Centered)
 	RULE(.title = "Event Tester", .flags = NoSwallow)
 };
 ```
 
+The `clientrules` settings is a list of application specific rules that should apply when programs
+start.
+
+Refer to the [Client Rules](Client_Rules) page.
+
 ### bars
 
 ```c
-/* Bar settings, this defines what bars exists, their position, and what attributes they have.
- *
- *    monitor - the exact monitor number the bar should be created on
- *              (0 - primary, 1 - secondary)
- *    idx     - the bar index, used in relation to bar rules below
- *              (bar indexes can be reused across monitors)
- *    vert    - whether the bar is horizontal (0) or vertical (1), not
- *              all bar modules will have support for being displayed
- *              in a vertical bar
- *    name    - this is just a reference that can be used for logging
- *              purposes
- *
- *    Bar positioning consists of four values, x, y, w and h which,
- *    similarly to floatpos, can have different meaning depending on
- *    the characters used. Absolute positioning (as in cross-monitor)
- *    is not supported, but exact positions relative to the monitor
- *    can be used. Percentage values are recommended for portability.
- *
- *    All values can be a percentage relative to the space available
- *    on the monitor or they can be exact values, here are some example
- *    values:
- *       x
- *                  0% - left aligned (default)
- *                100% - right aligned
- *                 50% - bar is centered on the screen
- *                  0x - exact position relative to the monitor
- *                 -1x - value < 0 means use default
- *       y
- *                  0% - top bar (default)
- *                100% - bottom bar
- *                  0y - exact position relative to the monitor
- *                 -1y - value < 0 means use default
- *       w
- *                100% - bar takes up the full width of the screen (default)
- *                 20% - small bar taking a fifth of the width of the screen
- *                500w - the bar is 500 pixels wide (including border)
- *                 -1w - value <= 0 means use default
- *       h
- *                100% - bar takes up the full height of the screen
- *                 20% - small bar taking a fifth of the height of screen
- *                 30h - the bar is 30 pixels high (including border)
- *                 -1h - value <= 0 means use the default (deduced by font size)
- *
- *    Note that vertical and horizontal side padding are controlled by the
- *    vertpad and sidepad variables towards the top of this configuration file.
- */
 static const BarDef bars[] = {
 	/* monitor idx  vert   x     y      w     h     name  */
 	{  0,      0,   0,    "0%    0%     100% -1h ", "Primary top" },
@@ -394,102 +377,57 @@ static const BarDef bars[] = {
 };
 ```
 
+Quotation forthcoming
+
 ### barrules
 
 ```c
-/* Bar rules allow you to configure what is shown where on the bar, as well as
- * introducing your own bar modules.
- *
- *    monitor:
- *      -1  show on all monitors
- *       0  show on monitor 0
- *      'A' show on active monitor (i.e. focused / selected) (or just -1 for active?)
- *    bar - bar index, 0 is default, 1 is extrabar
- *    scheme - defines the default scheme for the bar module
- *    alignment - how the module is aligned compared to other modules
- *    widthfunc, drawfunc, clickfunc - providing bar module width, draw and click functions
- *    name - does nothing, intended for visual clue and for logging / debugging
- */
 static const BarRule barrules[] = {
 	/* monitor  bar    scheme   lpad rpad value  alignment               widthfunc                 drawfunc                 clickfunc                 name */
 	{ -1,       0,     0,       0,   5,   0,     BAR_ALIGN_LEFT,         size_workspaces,          draw_workspaces,         click_workspaces,         "workspaces" },
 	{ 'A',      0,     0,       5,   5,   0,     BAR_ALIGN_RIGHT,        size_systray,             draw_systray,            click_systray,            "systray" },
-	{ -1,       0,     0,       0,   0,   0,     BAR_ALIGN_LEFT,         size_ltsymbol,            draw_ltsymbol,           click_ltsymbol,           "layout" },
-	{  0,       0,     0,       10,  0,   0,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status0" },
-	{  0,       0,     0,       10,  0,   1,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status1" },
-	{  0,       0,     0,       10,  0,   2,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status2" },
-	{  0,       0,     0,       10,  0,   3,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status3" },
-	{  0,       0,     0,       10,  0,   4,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status4" },
-	{  0,       0,     0,       10,  0,   5,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status5" },
-	{  0,       0,     0,       10,  0,   6,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status6" },
-	{  0,       0,     0,       10,  0,   7,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status7" },
-	{  0,       0,     0,       10,  0,   8,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status8" },
-	{ -1,       0,     0,       5,   0,   0,     BAR_ALIGN_NONE,         size_flexwintitle,        draw_flexwintitle,       click_flexwintitle,       "flexwintitle" },
-	{ 'A',      1,     0,       10,  10,  9,     BAR_ALIGN_RIGHT,        size_status,              draw_status,             click_status,             "status9" },
-	{ -1,       1,     0,       0,   0,   0,     BAR_ALIGN_RIGHT_RIGHT,  size_wintitle_hidden,     draw_wintitle_hidden,    click_wintitle_hidden,    "wintitle_hidden" },
-	{ -1,       1,     0,       0,   0,   0,     BAR_ALIGN_LEFT,         size_wintitle_floating,   draw_wintitle_floating,  click_wintitle_floating,  "wintitle_floating" },
+	...
 };
 ```
+
+Quotation forthcoming
 
 ### wsrules
 
 ```c
-/* Workspace rules define what workspaces are available and their properties.
- *
- *    name     - the name of the workspace, this is a reference used for keybindings - see WSKEYS
- *    monitor  - the monitor number the workspace starts on by default, -1 means assign freely
- *    pinned   - whether the workspace is pinned on the assigned monitor
- *    layout   - the layout index the workspace should start with, refer to the layouts array
- *    mfact    - factor of master area size, -1 means use global config
- *    nmaster  - number of clients in master area, -1 means use global config
- *    nstack   - number of clients in primary stack area, -1 means use global config
- *    gaps     - whether gaps are enabled for the workspace, -1 means use global config
- *
- *    icons:
- *       def   - the default icon shown for the workspace, if empty string then the workspace is
- *               hidden by default, if NULL then the workspace name is used for the icon
- *       vac   - the vacant icon shows if the workspace is selected, the default icon is an empty
- *               string (hidden by default) and the workspace has no clients
- *       occ   - the occupied icon shows if the workspace has clients
- *
- */
 static const WorkspaceRule wsrules[] = {
 	/*                                                                     ------ icons ------
 	   name,  monitor,  pinned,  layout,  mfact,  nmaster,  nstack,  gaps, def,   vac,  occ,  */
 	{  "1",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟣",   "",   "𝟭", },
 	{  "2",   -1,       0,       9,       .80,   -1,       -1,      -1,    "𝟤",   "",   "𝟮", },
-	{  "3",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟥",   "",   "𝟯", },
-	{  "4",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟦",   "",   "𝟰", },
-	{  "5",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟧",   "",   "𝟱", },
-	{  "6",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟨",   "",   "𝟲", },
-	{  "7",   -1,       0,       10,      .75,   -1,       -1,      -1,    "𝟩",   "",   "𝟳", },
-	{  "8",   -1,       0,       1,       -1,    -1,       -1,      -1,    "𝟪",   "",   "𝟴", },
-	{  "9",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟫",   "",   "𝟵", },
+	...
 };
 ```
+
+Quotation forthcoming
 
 ### mfact
 
 ```c
-static const float mfact     = 0.50; /* factor of master area size [0.05..0.95] */
+static const float mfact = 0.50;  /* factor of master area size [0.05..0.95] */
 ```
 
 ### nmaster
 
 ```c
-static const int nmaster     = 1;    /* number of clients in master area */
+static const int nmaster = 1;  /* number of clients in master area */
 ```
 
 ### nstack
 
 ```c
-static const int nstack      = 0;    /* number of clients in primary stack area */
+static const int nstack = 0;  /* number of clients in primary stack area */
 ```
 
 ### enablegaps
 
 ```c
-static const int enablegaps  = 1;    /* whether gaps are enabled by default or not */
+static const int enablegaps = 1;  /* whether gaps are enabled by default or not */
 ```
 
 ### layouts

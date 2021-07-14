@@ -37,6 +37,9 @@ the opacity by ten percent and -0.10 will decrease the opacity by ten percent.
 The opacity of a client can also be set absolutely with argument values greater than 1.0 (in which
 case 1.0 is subtracted from the value used). E.g. passing 1.80 will set the opacity as 0.80 (80%).
 
+The default opacity of windows is controlled by the `defaultopacity` setting in
+[config.h](Configuration#defaultopacity).
+
 External command:
 
 ```sh
