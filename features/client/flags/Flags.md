@@ -53,7 +53,7 @@ Below is the list of available flags:
 | [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch | [Window](Window) |
 | [Permanent](Permanent) | If a client is permanent, then the client can't be killed | [Window](Window) |
 | [Hidden](Hidden) | Indicates that the client is hidden | [Window](Window) |
-| [Sticky](Sticky) | Makes the client sticky (currently unused) | [Window](Window) |
+| [Sticky](Sticky) | Makes the client sticky (placeholder, not implemented yet) | [Window](Window) |
 | [OnlyModButtons](OnlyModButtons) | Restricts button keybindings to those that involve modifiers | [Window](Window) |
 | [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it | [Window](Window) |
 | [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client | [Window](Window) |

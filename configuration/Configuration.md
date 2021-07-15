@@ -1,4 +1,5 @@
-This section outlines the various configuration options in `config.h` and what they do.
+This section outlines the various configuration options in `config.h`, what they do and what to
+refer to.
 
 ### borderpx
 
@@ -390,6 +391,8 @@ static const BarDef bars[] = {
 
 Quotation forthcoming
 
+Refer to the [Bar](Bar) topic.
+
 ### barrules
 
 ```c
@@ -402,6 +405,8 @@ static const BarRule barrules[] = {
 ```
 
 Quotation forthcoming
+
+Refer to the [Bar Rules](Bar_Rules) page.
 
 ### wsrules
 
@@ -416,6 +421,9 @@ static const WorkspaceRule wsrules[] = {
 ```
 
 Quotation forthcoming
+
+
+Refer to the [Workspaces](Workspaces) topic.
 
 ### mfact
 
