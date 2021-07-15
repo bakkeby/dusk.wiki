@@ -6,8 +6,9 @@ The `incnmaster` function increases or decreases the number of clients in the ma
 
 ![incnmaster.gif](features/functions/incnmaster/incnmaster.gif)
 
-More precicely it changes the `nmaster` variable for the current [workspace](Workspaces), which is
-used by most [layouts](Layout) that have more than one client area.
+More precicely it changes the [nmaster](Configuration#nmaster) variable for the current
+[workspace](Workspaces), which is used by most [layouts](Layout) that have more than one client
+area.
 
 If `nmaster` is 0 then only the stack area will be shown. This is also true for dual stack layouts
 such as centered master layouts.

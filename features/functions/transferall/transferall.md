@@ -12,7 +12,8 @@ The difference will be more obvious in other layouts.
 ![transferall.gif](features/functions/transferall/transferall.gif)
 
 In the above example all the stack clients are moved to the master area and the orange client in the
-master area is moved to the stack area. `nmaster` in this case is increased to 4.
+master area is moved to the stack area. [nmaster](Configuration#nmaster) in this case is increased
+to 4.
 
 There are no default keybindings for this function.
 

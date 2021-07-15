@@ -279,7 +279,18 @@ static const char *fonts[]               = { "monospace:size=10" };
 static const char dmenufont[]            = "monospace:size=10";
 ```
 
-Quotation forthcoming
+The `fonts` config is a list of font names that the window manager will use for displaying text on
+the bar.
+
+The first in the list will be the primary font while the rest will be fallback fonts that are used
+should the primary font does not have a specific glyph (character).
+
+The font names can generally be found by using the `fc-list` command in a terminal.
+
+Keep in mind that not all fonts are created equally. When combining different fonts they may have
+to be set to different sizes to appear roughly the same.
+
+Refer to the [ColorEmoji] functionality if you plan to enable coloured emoji in the bar.
 
 ### colour variables
 
@@ -412,11 +423,39 @@ Quotation forthcoming
 static const float mfact = 0.50;  /* factor of master area size [0.05..0.95] */
 ```
 
+The `mfact` (master area factor) value controls the size of the master area compared to the stack
+area in most layouts.
+
+The value is restricted to be between 0.05 to 0.95 (5% to 95%) of the workspace area.
+
+The default value here is used when the [workspace rules](#wsrules) has an `mfact` value of `-1`.
+
+Refer to the [setmfact](setmfact) and [dragmfact](dragmfact) functions.
+
+### cfact
+
+The `cfact` (client factor) value controls the size of tiled windows respective to other clients
+within the same area (master, stack, secondary stack area) in many layouts.
+
+The value defaults to 1.0 for all new clients and there are no configuration options with regards to
+this.
+
+Not all layout arrangements support client factors.
+
+Refer to the [setcfact](setcfact) and [dragcfact](dragcfact) functions.
+
 ### nmaster
 
 ```c
 static const int nmaster = 1;  /* number of clients in master area */
 ```
+
+The `nmaster` (number of master) value determines the number of clients that are to be placed in the
+master area of most layouts.
+
+The default value here is used when the [workspace rules](#wsrules) has an `nmaster` value of `-1`.
+
+Refer to the [incnmaster](incnmaster) function.
 
 ### nstack
 
@@ -424,11 +463,24 @@ static const int nmaster = 1;  /* number of clients in master area */
 static const int nstack = 0;  /* number of clients in primary stack area */
 ```
 
+The `nstack` (number of stack) value determines the number of clients in the primary stack area
+for dual stack layouts.
+
+The default value here is used when the [workspace rules](#wsrules) has an `nstack` value of `-1`.
+
+Refer to the [incnstack](incnstack) function.
+
 ### enablegaps
 
 ```c
 static const int enablegaps = 1;  /* whether gaps are enabled by default or not */
 ```
+
+The `enablegaps` value determines whether gaps between tiled windows are shown or not.
+
+The default value here is used when the [workspace rules](#wsrules) has an `gaps` value of `-1`.
+
+Refer to the [Gaps](Gaps) topic and the [togglegaps](togglegaps) function.
 
 ### layouts
 
@@ -468,12 +520,21 @@ static const Layout layouts[] = {
 #define ShiftGr Mod5Mask
 ```
 
+These are merely helper macros that makes keybindings easier to both manage and read.
+
+As an example this allows for `Alt` to be used instead of `Mod1Mask`.
+
 ### MODKEY
 
 ```c
 /* key definitions */
 #define MODKEY Super
 ```
+
+The `MODKEY` macro is the default modifier that is used for most keybindings.
+
+The macro is intended to make things somewhat easier if one wants to change the default modifier
+key.
 
 ### SCRATCHKEYS
 
@@ -483,6 +544,22 @@ static const Layout layouts[] = {
 	{ KeyPress,   MODKEY|Ctrl,                 KEY,      setscratch,        {.v = CMD } }, \
 	{ KeyPress,   MODKEY|Ctrl|Shift,           KEY,      removescratch,     {.v = CMD } }, \
 ```
+
+The `SCRATCHKEYS` macro makes it easier to set up repeating keybindings that are to be the same
+for all scratchpads.
+
+This is used in the [keys](#keys) section.
+
+```
+	SCRATCHKEYS(XK_w, spcmd1)
+	SCRATCHKEYS(XK_e, spcmd2)
+	SCRATCHKEYS(XK_r, spcmd3)
+```
+
+The three calls above will each set up the three keybindings as shown in the macro giving a total
+of nine keybindings.
+
+Refer to the [Scratchpads](Scratchpads) topic.
 
 ### WSKEYS
 
@@ -494,6 +571,21 @@ static const Layout layouts[] = {
 	{ KeyPress,   MODKEY|Ctrl,                 KEY,      swapwsbyname,      {.v = NAME} }, \
 	{ KeyPress,   MODKEY|Alt,                  KEY,      enablewsbyname,    {.v = NAME} }, \
 ```
+The `WSKEYS` macro makes it easier to set up repeating keybindings that are to be the same
+for all workspaces.
+
+This is used in the [keys](#keys) section to set up keybindings for nine workspaces.
+```
+	WSKEYS(XK_1, "1")
+	WSKEYS(XK_2, "2")
+	WSKEYS(XK_3, "3")
+	...
+```
+
+The nine calls above will each set up the five keybindings as shown in the macro giving a total
+of 45 keybindings.
+
+Refer to the [Workspaces](Workspaces) topic.
 
 ### STACKKEYS
 
@@ -507,6 +599,17 @@ static const Layout layouts[] = {
 	{ KeyPress,   MOD, XK_a, ACTION, {.i = 2 } }, \
 	{ KeyPress,   MOD, XK_z, ACTION, {.i = -1 } },
 ```
+
+The `STACKKEYS` macro makes it easier to set up repeating keybindings that are similar for stack
+functions.
+
+This is to be set in the [keys](#keys) section, but is not used by default.
+```c
+//	STACKKEYS(AltGr|Ctrl,       stackfocus)
+//	STACKKEYS(AltGr|Ctrl|Shift, stackpush)
+```
+
+Refer to the [stackpush](stackpush) and [stackfocus](stackfocus) functions.
 
 ### commands
 
@@ -525,6 +628,15 @@ static const char *dmenucmd[] = {
 };
 ```
 
+These define programs that can be started directly from the window manager and by default this
+includes a [launcher](System#launcher) ([dmenu](https://tools.suckless.org/dmenu/)) and a
+[terminal](System#terminal) ([st](https://st.suckless.org/)), both of which would need to be
+installed separately.
+
+The first value should be `NULL` for all commands unless they are scratchpad commands.
+
+Refer to the [spawn](spawn) function.
+
 ### scratchpad commands
 
 ```c
@@ -533,11 +645,26 @@ static const char *spcmd2[] = {"e", "st", "-n", "spterm (e)", "-g", "120x34", NU
 static const char *spcmd3[] = {"r", "st", "-n", "spfm (r)", "-g", "144x41", "-e", "ranger", NULL };
 ```
 
+Scratchpad commands are similar to normal [commands](#commands) with the exception that they also
+have a single character that identifies them as a specific scratchpad.
+
+Which character is used is not important as long as it is 1) unique and 2) a single byte.
+
+For ease of reference the default scratchpad characters used here are the same as the keyboard
+shortcuts used to spawn the scratchpads. Refer to the [SCRATCHKEYS](#scratchkeys) macro.
+
+Refer to the [Scratchpads](Scratchpads) topic.
+
 ### statusclickcmd
 
 ```c
 static const char *statusclickcmd[] = { NULL, "/path/to/statusclick", NULL };
 ```
+
+Button clicks that fall on top of statuses on the bar are forwarded to an external script defined
+by the `statusclickcmd` command.
+
+Refer to the [statusclick](statusclick) function for more information on this.
 
 ### keys
 
@@ -548,22 +675,11 @@ static Key keys[] = {
 	{ KeyPress,   MODKEY,                       XK_Return,       spawn,                  {.v = termcmd } }, // spawn a terminal
 	{ KeyPress,   MODKEY|Shift,                 XK_Return,       riospawn,               {.v = termcmd } }, // draw/spawn a terminal
 	{ KeyPress,   MODKEY,                       XK_b,            togglebar,              {0} }, // toggles the display of the bar(s) on the current monitor
-
-	SCRATCHKEYS(                    XK_w,                                    spcmd1)
-	SCRATCHKEYS(                    XK_e,                                    spcmd2)
-	SCRATCHKEYS(                    XK_r,                                    spcmd3)
-
-	WSKEYS(                         XK_1,                                    "1")
-	WSKEYS(                         XK_2,                                    "2")
-	WSKEYS(                         XK_3,                                    "3")
-	WSKEYS(                         XK_4,                                    "4")
-	WSKEYS(                         XK_5,                                    "5")
-	WSKEYS(                         XK_6,                                    "6")
-	WSKEYS(                         XK_7,                                    "7")
-	WSKEYS(                         XK_8,                                    "8")
-	WSKEYS(                         XK_9,                                    "9")
+	...
 };
 ```
+
+Quotation forthcoming
 
 ### buttons
 
@@ -578,11 +694,20 @@ static Button buttons[] = {
 };
 ```
 
+Quotation forthcoming
+
 ### ipcsockpath
 
 ```c
 static const char *ipcsockpath = "/tmp/dusk.sock";
 ```
+
+The `ipcsockpath` setting determines the file name of the socket that is used for IPC (interprocess
+communication) in the window manager.
+
+In simple terms this is what allows the dusk client communicate with the window manager.
+
+The location of the socket can be changed if need be, but this should normally not be necessary.
 
 ### ipccommands
 
@@ -593,5 +718,31 @@ static IPCCommand ipccommands[] = {
 	IPCCOMMAND( clienttomon, ARG_TYPE_SINT ),
 	...
 };
-
 ```
+
+The `ipccommands` setting is a list functions that will be exposed for the dusk client so that they
+can be called externally.
+
+You only need to be concerned about making changes here if you are adding your own functions to the
+window manager and want them callable by the dusk client.
+
+The `IPCCOMMAND` macro needs to know what function is to be called and what argument type is.
+
+The function signature is expected to be the same as that for normal [keybindings](#keys), i.e.
+   - `void <function>(const Arg *arg)`.
+
+The argument type is needed for parsing and validation reasons.
+
+The `IPCCOMMANDS` macro can be used for functions that take more than one argument.
+
+While it *is* possible to create functions that take more than one argument the use cases for this
+is very limited.
+
+It should be noted that the signature for such a function is perhaps different to what one might
+naturally expect:
+   - `void <function>(const Arg args[], int num_args)`
+
+This means that there is a list of arguments and an integer indicating the number of arguments in
+this list. Arguments can then be referenced for example via `args[2].i` or be extracted from the
+list if named argument variables is preferred.
+

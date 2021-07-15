@@ -44,9 +44,9 @@ Similarly if a centered master layout is used that has three areas (master, prim
 secondary stack) and there are only two clients then the layout will reduce to a vertical split with
 only a master and stack area.
 
-If the number of clients in the master area, controlled by the `nmaster` value, is 0 then the layout
-will reduce to a "no split" layout only showing the (primary) stack area. See the
-[incnmaster](incnmaster) function for more information on `nmaster`.
+If the number of clients in the master area, controlled by the [nmaster](Configuration#nmaster)
+value, is 0 then the layout will reduce to a "no split" layout only showing the (primary) stack
+area. See the [incnmaster](incnmaster) function for more information on `nmaster`.
 
 Then there are **fixed** versions of the above splits which do not reduce regardless of the number
 of clients.

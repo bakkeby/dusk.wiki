@@ -24,10 +24,10 @@ them using the keyboard alone).
 External commands:
 
 ```sh
-duskc run_command stackfocus 1   # focus on the next client in the stack
-duskc run_command stackfocus -1  # focus on the previous client in the stack
-duskc run_command stackfocus 2   # focus on the next client in the stack incl. hidden clients
-duskc run_command stackfocus -2  # focus on the previous client in the stack incl. hidden clients
+duskc run_command focusstack 1   # focus on the next client in the stack
+duskc run_command focusstack -1  # focus on the previous client in the stack
+duskc run_command focusstack 2   # focus on the next client in the stack incl. hidden clients
+duskc run_command focusstack -2  # focus on the previous client in the stack incl. hidden clients
 ```
 
 Also see the [stackfocus](stackfocus) function.

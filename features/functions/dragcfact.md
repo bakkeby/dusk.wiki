@@ -2,8 +2,8 @@
 |--------------|-------------------|---------------------|
 | dragcfact    | N/A               | `Super+right click` |
 
-The [cfact](cfact) value controls the size of tiled windows respective to other clients within the
-same area (master, stack, secondary stack area) in many layouts.
+The [cfact](Configuration#cfact) value controls the size of tiled windows respective to other
+clients within the same area (master, stack, secondary stack area) in many layouts.
 
 The `dragcfact` function allows the `cfact` value of a client to be changed using the mouse,
 adjusting the tiled size of the client compared to other clients in the same area.

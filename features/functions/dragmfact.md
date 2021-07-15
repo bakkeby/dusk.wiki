@@ -2,8 +2,8 @@
 |--------------|-------------------|-------------------------|
 | dragmfact    | N/A               | `Super+Ctrl+left click` |
 
-The [mfact](mfact) value controls the size of the master area compared to the stack area in most
-layouts.
+The [mfact](Configuration#mfact) value controls the size of the master area compared to the stack
+area in most layouts.
 
 The `dragmfact` function allows the `mfact` value of the layout to be changed using the mouse,
 adjusting the master area size compared to the stack area(s).

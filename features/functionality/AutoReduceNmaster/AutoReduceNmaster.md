@@ -1,5 +1,5 @@
-The `nmaster` variable controls how many client windows are displayed in the master area of the
-layout.
+The [nmaster](Configuration#nmaster) variable controls how many client windows are displayed in the
+master area of the layout.
 
 By default if a window in the master area is closed then another one from the stack area will take
 it's place.

@@ -17,7 +17,7 @@ Some information is persisted across restarts:
 The above is achieved by setting custom X atoms on client windows as well as on the root window
 and reading and applying them when the window manager starts again.
 
-These states are not, however, persisted across shutdowns.
+These states are not, however, persisted across reboots.
 
 External command:
 

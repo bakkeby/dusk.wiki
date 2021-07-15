@@ -6,9 +6,9 @@ The `setmfact` function increases or decreases the the size of the master area.
 
 ![setmfact.gif](features/functions/setmfact/setmfact.gif)
 
-More precisely it changes the `mfact` (master area factor) variable for the current
-[workspace](Workspaces), which is used by most [layouts](Layout) that have more than one client
-area.
+More precisely it changes the [mfact](Configuration#mfact) (master area factor) variable for the
+current [workspace](Workspaces), which is used by most [layouts](Layout) that have more than one
+client area.
 
 The minimum value of `mfact` is 0.05 and the maximum value is 0.95 (i.e. 5% and 95% of the window
 area).

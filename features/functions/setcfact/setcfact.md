@@ -7,7 +7,8 @@ windows in the same area.
 
 ![setcfact.gif](features/functions/setcfact/setcfact.gif)
 
-More precisely it changes the `cfact` (client factor) variable for the selected client.
+More precisely it changes the [cfact](Configuration#cfact) (client factor) variable for the
+selected client.
 
 The value of the client factor may seem somewhat arbitrary, but one may think of it as the *weight*
 of a client compared to other clients in the same area.
