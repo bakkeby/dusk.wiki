@@ -81,6 +81,9 @@ By default the height of the bar is derived based on the [font](#fonts) size.
 
 This can be overridden by explicitly setting the `bar_height` value.
 
+Note that if the [bars](#bars) configuration specify an exact height for a bar then that will take
+precedence over the value set here.
+
 ### bar padding (outer)
 
 ```c
@@ -124,6 +127,8 @@ a negative value will reduce it.
 
 If the [bar_height](#bar_height) variable is set, however, then that will override the bar height
 as well as this `vertpadbar` setting.
+
+If the [bars](#bars) configuration specify an exact height for a bar then that will take precedence.
 
 ### slopspawnstyle
 
@@ -384,14 +389,17 @@ static const BarDef bars[] = {
 	/* monitor idx  vert   x     y      w     h     name  */
 	{  0,      0,   0,    "0%    0%     100% -1h ", "Primary top" },
 	{  0,      1,   0,    "0%    100%   100% -1h ", "Primary bottom" },
-	{  1,      0,   0,    "0%    0%     100% -1h ", "Side top" },
-	{  1,      1,   0,    "0%    100%   100% -1h ", "Side bottom" },
+	...
 };
 ```
 
-Quotation forthcoming
+The `bars` setting defines the bars that are present on which monitors as well as their size and
+position.
 
-Refer to the [Bar](Bar) topic.
+You generally do not need to make any changes here unless you are specifically looking to experiment
+with smaller separate bars.
+
+Refer to the [Bar](Bar) topic and the [Bar Placement](Bar_Placement) page.
 
 ### barrules
 
