@@ -48,7 +48,7 @@ the characters used.
 
 This is perhaps best explained with some example values.
 
-#### x
+### x
 
 | Value | Description                                             |
 |-------|---------------------------------------------------------|
@@ -63,7 +63,7 @@ from the start of the monitor edge regardless of which monitor it is.
 
 As such absolute positioning (as in cross-monitor) is not supported.
 
-#### y
+### y
 
 | Value | Description                                             |
 |-------|---------------------------------------------------------|
@@ -72,7 +72,12 @@ As such absolute positioning (as in cross-monitor) is not supported.
 |   0y  | Exact position relative to the monitor                  |
 |  -1y  | Value < 0 means use default                             |
 
-#### w
+The y value can be used to have the primary bar as a bottom bar instead of a top bar which is the
+default.
+
+It is also possible to have one bar directly beneath the other if that is of interest.
+
+### w
 
 | Value | Description                                             |
 |-------|---------------------------------------------------------|
@@ -81,7 +86,11 @@ As such absolute positioning (as in cross-monitor) is not supported.
 | 500w  | The bar is 500 pixels wide (including border)           |
 |  -1w  | Value <= 0 means use default                            |
 
-#### h
+Changing the width here is intended for when vertical bars is used or when multiple smaller
+horizontal bars are used. For example one can have three smaller bars; one in the middle of the
+screen and the other two on the left and right hand sides.
+
+### h
 
 | Value | Description                                             |
 |-------|---------------------------------------------------------|
@@ -95,8 +104,14 @@ Note that the bar height is set here then this will override:
    - the [vertpadbar](Configuration#bar-padding-inner) configuration which adjusts that and
    - the [bar_height](Configuration#bar_height) configuration which sets an absolute height
 
+The height here is primarily intended for when vertical bars are used.
+
+---
+
 While absolute values can be used the general recommendation is to use percentages instead as these
 are relative to the space available on the monitor and are therefore more portable.
+
+---
 
 Note that vertical and horizontal side padding are controlled by the [BarPadding](BarPadding)
 functionality and as such you do not need to take that into account here when it comes to
