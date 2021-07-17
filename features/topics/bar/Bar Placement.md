@@ -99,7 +99,7 @@ screen and the other two on the left and right hand sides.
 |  30h  | The bar is 30 pixels high (including border)            |
 |  -1h  | Value <= 0 means use the default (deduced by font size) |
 
-Note that the bar height is set here then this will override:
+Note that if the bar height is set here then this will override:
    - the default height of the bar which is derived from the font height and
    - the [vertpadbar](Configuration#bar-padding-inner) configuration which adjusts that and
    - the [bar_height](Configuration#bar_height) configuration which sets an absolute height

@@ -2,6 +2,8 @@ The built-in bar (or bars) in the window manager provides the user with informat
 workspace is being viewed, what layout is being used, titles of open windows, a systray and
 individual status areas as needed.
 
+![BarBorder.jpg](features/functionality/BarBorder.jpg)
+
 The built-in bar is highly configurable:
    - the number of bars as well as their size and positions are defined on a per monitor basis
    - the content of each bar is made up of bar modules that can be more or less freely placed and
