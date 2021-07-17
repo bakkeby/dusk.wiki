@@ -17,7 +17,7 @@ Comparatively here is a screenshot where all gaps have a size of 5 pixels:
 
 ---
 
-**Setup**:
+### Setup
    - the size of outer and inner gaps can be controlled separately
    - the size of horizontal and vertical gaps can be controlled separately
 
@@ -44,6 +44,8 @@ Here is a screenshot where the gaps are named:
 
 ---
 
+### Functions
+
 There are several functions that can be used to adjust the size of gaps during runtime.
 
 | Function  | Description  |
@@ -62,8 +64,13 @@ There are several functions that can be used to adjust the size of gaps during r
 None of these have keybindings as part of the default configuration, but they can be activated
 externally via the dusk client.
 
-Also see:
-   - [SmartGaps](SmartGaps)
-   - [SmartGapsMonocle](SmartGapsMonocle)
+### Functionality
+
+Here is a list of functionality that are related to gaps.
+
+| Functionality   | Description   |
+|-----------------|---------------|
+| [SmartGaps](SmartGaps) | Enables no or increased gaps when there is only one visible window |
+| [SmartGapsMonocle](SmartGapsMonocle) | Enforces no gaps in monocle layout |
 
 Back to [Features](Features) > [Functions](Functions).
