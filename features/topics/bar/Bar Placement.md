@@ -31,8 +31,8 @@ If anything is unclear with regards to the monitor index (or number) used here t
 [Monitor](Monitor) topic.
 
 The bar index (idx) is *arbitrary* and can be unique on a per monitor basis if preferred. More
-importantly the bar index can be re-used across monitors. This allows for the same or similar bars
-to be added across monitors.
+importantly the bar index can be re-used across monitors allowing for the same or similar bars
+to be added across monitors. One could also think of the bar index as form of type.
 
 This comes into play when we look at the [Bar Rules](Bar_Rules). As an example instead of having to
 define that the primary bar on each monitor is to show common modules such as workspace icons and

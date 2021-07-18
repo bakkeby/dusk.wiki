@@ -225,7 +225,18 @@ static int floatindicatortype            = INDICATOR_TOP_LEFT_LARGER_SQUARE;
 static int tiledindicatortype            = INDICATOR_NONE;
 ```
 
-Quotation forthcoming
+These define what kind of graphical indicators are used to:
+   - show what workspaces that have clients on them (`wsindicatortype`)
+   - show which workspaces are pinned (`wspinnedindicatortype`), refer to the
+     [togglepinnedws](togglepinnedws) function
+   - highlight that a client window is in fake fullscreen mode (`fakefsindicatortype`), refer to the
+     [FakeFullScreen](FakeFullScreen) flag
+   - highlight that a client window is floating (`floatindicatortype`), refer to the
+     [Floating](Floating) topic
+   - highlight that a client window is tiled (`tiledindicatortype`), refer to the
+     [Tiled](Tiled) topic
+
+Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
 
 ### custom 2d indicators
 
@@ -239,7 +250,9 @@ static char *custom_2d_indicator_5 = "^c#CB9700^^r0,h,w,1^^r0,0,w,1^"; // top an
 static char *custom_2d_indicator_6 = "^c#F0A523^^r6,2,1,-4^^r-6,2,1,-4^"; // orange vertical bars
 ```
 
-Quotation forthcoming
+These are custom indicators that are using the [status2d](status2d) markup for special effects.
+
+Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
 
 ### functionality
 
@@ -296,7 +309,7 @@ The font names can generally be found by using the `fc-list` command in a termin
 Keep in mind that not all fonts are created equally. When combining different fonts they may have
 to be set to different sizes to appear roughly the same.
 
-Refer to the [ColorEmoji] functionality if you plan to enable coloured emoji in the bar.
+Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable coloured emoji in the bar.
 
 ### colour variables
 
@@ -350,6 +363,9 @@ The `colors` array defines the colours used for each colour scheme based on the
 Each colour scheme consists of a foreground colour which is used for text, a background colour that
 is used for the background in the bar, and a border colour that is used for the border around
 windows.
+
+Should you need to add your own custom colour schemes then you can do so by expanding on the
+corresponding enum in dusk.c (or dawn.c), just search for "SchemeNorm".
 
 Also refer to the [Xresources](Xresources) functionality.
 
@@ -412,9 +428,10 @@ static const BarRule barrules[] = {
 };
 ```
 
-Quotation forthcoming
+While the [bars](#bars) config determines the size and position of the bars the bar rules
+control which bar modules are included on a bar as well as their placement.
 
-Refer to the [Bar Rules](Bar_Rules) page.
+Refer to the [Bar](Bar) topic and the [Bar Rules](Bar_Rules) page.
 
 ### wsrules
 
@@ -429,7 +446,6 @@ static const WorkspaceRule wsrules[] = {
 ```
 
 Quotation forthcoming
-
 
 Refer to the [Workspaces](Workspaces) topic.
 

@@ -42,8 +42,15 @@ Refer to the [Bar Rules](Bar_Rules) page for details on how this configuration w
 
 ### Button bindings
 
-Quotation forthcoming
+There are some click types that are specific to individual bar modules.
 
+These are:
+   - `ClkLtSymbol` - clicks on the layout symbol
+   - `ClkStatusText` - clicks on status modules
+   - `ClkWinTitle` - clicks on window titles in the bar
+   - `ClkWorkspaceBar` - clicks on workspace icons
+
+Refer to the [Button Bindings](Button_Bindings) page for details on general set up.
 
 ### Functions
 

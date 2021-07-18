@@ -9,4 +9,6 @@ into fullscreen mode then it will do so within the respective tiled area that is
 Tip: you can combine the `FakeFullScreen` and [FullScreen](FullScreen_(flag)) flags in a client rule
 to have it start in fake fullscreen mode, as seen above.
 
+Also refer to the [togglefakefullscreen](togglefakefullscreen) function.
+
 Back to [Features](Features) > [Flags](Flags).
