@@ -2,7 +2,7 @@
 |--------------|-------------------|--------------------|
 | togglegaps   | N/A               | N/A                |
 
-The `togglegaps` function enables or disables gaps on the current workspace
+The `togglegaps` function enables or disables gaps on the current workspace.
 
 External command:
 

@@ -445,9 +445,12 @@ static const WorkspaceRule wsrules[] = {
 };
 ```
 
-Quotation forthcoming
+The workspace rules defines the workspaces that are available, which monitor they are initially
+assigned to and whether the workspace is pinned to that monitor.
 
-Refer to the [Workspaces](Workspaces) topic.
+Additionally the rules specify the icons used for the workspace as well as the initial layout.
+
+Refer to the [Workspaces](Workspaces) topic for more details.
 
 ### mfact
 
@@ -711,7 +714,10 @@ static Key keys[] = {
 };
 ```
 
-Quotation forthcoming
+The `keys` settings is used by the internal key handler to bind keyboard shortcuts to certain
+[function](Functions) calls.
+
+Refer to the [Key Bindings](Key_Bindings) page for more details.
 
 ### buttons
 
@@ -726,7 +732,10 @@ static Button buttons[] = {
 };
 ```
 
-Quotation forthcoming
+The `buttons` settings is used by the internal key handler to bind mouse button clicks to certain
+[function](Functions) calls.
+
+Refer to the [Button Bindings](Button_Bindings) page for more details.
 
 ### ipcsockpath
 
@@ -777,4 +786,3 @@ naturally expect:
 This means that there is a list of arguments and an integer indicating the number of arguments in
 this list. Arguments can then be referenced for example via `args[2].i` or be extracted from the
 list if named argument variables is preferred.
-
