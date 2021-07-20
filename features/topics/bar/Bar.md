@@ -81,4 +81,6 @@ Here is a list of functionality that are related to the bar itself or individual
 | [Status2DNoAlpha](Status2DNoAlpha) | Option to not use alpha when drawing status2d text |
 | [Systray](Systray) | Enables a systray in the bar |
 
+---
+
 Back to [Features](Features).
