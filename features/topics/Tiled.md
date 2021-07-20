@@ -15,7 +15,7 @@ By default and in general tiled windows are placed beneath floating windows.
 
 This has to do with the nature of tiled windows occupying the entire workspace area which would
 make it difficult to get to other windows that are placed beneath them. As such tiled windows are
-arranged at the bottom and floating windows are on top.
+arranged at the bottom and floating windows are placed on top.
 
 To be more specific in X no two window are on the same "level"; all windows have a stacking order
 which dictates which window is shown on top of others. The point of reference for the window manager
