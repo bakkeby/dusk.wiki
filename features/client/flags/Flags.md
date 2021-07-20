@@ -35,7 +35,7 @@ Below is the list of available flags:
 | [Fixed](Fixed) | Used when client has a fixed size where width equals height, fixed clients are always floating | [EWMH](EWMH) |
 | [IgnoreCfgReq](IgnoreCfgReq) | Ignore all configure requests coming from the client | [EWMH](EWMH) |
 | [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client | [EWMH](EWMH) |
-| [IgnoreCfgReqSize](IgnoreCfgReqSize) | Ignore the size details of configure requests coming from the client | EWMH |
+| [IgnoreCfgReqSize](IgnoreCfgReqSize) | Ignore the size details of configure requests coming from the client | [EWMH](EWMH) |
 | [IgnorePropTransientFor](IgnorePropTransientFor) | Ignore WM_TRANSIENT_FOR property notifications for buggy client windows (e.g. WebStorm) | [EWMH](EWMH) |
 | [IgnoreSizeHints](IgnoreSizeHints) | Ignore size hints for clients (floating and tiled) | [EWMH](EWMH) |
 | [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows | [EWMH](EWMH) |
@@ -58,7 +58,7 @@ Below is the list of available flags:
 | [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it | [Window](Window) |
 | [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client | [Window](Window) |
 | [SteamGame](SteamGame) | Indicates that this client is a Steam game | [Window](Window) |
-| [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager | Window |
+| [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager | [Window](Window) |
 | [Lower](Lower) | The window is to be placed below all other windows, only used in combinaton with `Unmanaged` | [Window](Window) |
 | [Raise](Raise) | The window is to be placed above all other windows, only used in combinaton with `Unmanaged` | [Window](Window) |
 | [SwitchWorkspace](SwitchWorkspace) | Automatically moves you to the workspace of the newly opened application | [Workspace](Workspaces) |
