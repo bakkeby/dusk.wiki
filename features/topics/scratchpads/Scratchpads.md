@@ -24,6 +24,15 @@ Scratchpads can complement your workflow in the most delightful ways.
   relative to the aspect ratio of the two monitors
 * toggling multiple scratchpads where windows reside on separate monitors leaves scratchpads in place
 
+## Configuration
+
+Scratchpads are set up similarly to normal [spawn](spawn) commands with the exception that they
+specify a unique "scratch key" character that is set on a client identifying it as a particular
+scratchpad.
+
+Refer to the [scratchpad commands](Configuration#scratchpad+commands) and
+[SCRATCHKEYS](Configuration#scratchkeys) macro in `config.h` for more details.
+
 ## Functions
 
 Here is a list of functions relating to scratchpads.

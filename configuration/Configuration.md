@@ -594,7 +594,7 @@ This is used in the [keys](#keys) section.
 The three calls above will each set up the three keybindings as shown in the macro giving a total
 of nine keybindings.
 
-Refer to the [Scratchpads](Scratchpads) topic.
+Refer to the [Scratchpads](Scratchpads) topic for general information about scratchpads.
 
 ### WSKEYS
 
@@ -729,7 +729,7 @@ Which character is used is not important as long as it is 1) unique and 2) a sin
 For ease of reference the default scratchpad characters used here are the same as the keyboard
 shortcuts used to spawn the scratchpads. Refer to the [SCRATCHKEYS](#scratchkeys) macro.
 
-Refer to the [Scratchpads](Scratchpads) topic.
+Refer to the [Scratchpads](Scratchpads) topic for general information about scratchpads.
 
 ### statusclickcmd
 
