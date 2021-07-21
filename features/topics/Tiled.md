@@ -77,6 +77,7 @@ Here is a list of functionality that is directly related to tiled windows.
 | [SmartLayoutConvertion](SmartLayoutConvertion) | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
 | [SmartGaps](SmartGaps) | Enables no or increased gaps when there is only one visible window |
 | [SmartGapsMonocle](SmartGapsMonocle) | Enforces no gaps in monocle layout |
+
 ---
 
 Also see the [Floating](Floating) topic.

@@ -646,6 +646,47 @@ This is to be set in the [keys](#keys) section, but is not used by default.
 
 Refer to the [stackpush](stackpush) and [stackfocus](stackfocus) functions.
 
+### SHCMD
+
+```c
+#define SHCMD(cmd) { .v = (const char*[]){ "/bin/sh", "-c", cmd, NULL } }
+```
+
+The `SHCMD` macro is primarily intended for programs that need a shell to run and a typical example
+of this is `htop`.
+
+While it is perfectly possible to launch non-terminal programs like `gimp` using this macro the
+side effect is that you will have a lingering shell process running in the background for every
+program you launch.
+
+Refer to the [CMD](#cmd) macro below instead.
+
+### CMD
+
+```c
+#define CMD(...)   { .v = (const char*[]){ __VA_ARGS__, NULL } }
+```
+
+The `CMD` macro can make it easier to add keybindings that launch programs within the window
+manager.
+
+E.g. instead of using variables and spawning programs like this:
+
+```c
+static const char *mycmd[] = {NULL, "/path/to/mycmd.sh", "-c", "34", NULL };
+...
+    { KeyPress,   MODKEY,   XK_m,   spawn,   {.v = mycmd } }, // spawn spawn mycmd
+```
+
+you can do it as part of the keybinding like this:
+
+```c
+    { KeyPress,   MODKEY,   XK_m,   spawn,   CMD("/path/to/mycmd.sh", "-c", "34") }, // spawn spawn mycmd
+```
+
+See the [commands](#commands) and [scratchpad commands](#scratchpad+commands) sections below for
+more information on launching programs within the window manager.
+
 ### commands
 
 ```c
