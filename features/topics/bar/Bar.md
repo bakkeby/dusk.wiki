@@ -33,6 +33,15 @@ For now it is enough to know that there are five main modules of interest:
    - `flexwintitle` - draws window titles on the bar
    - `status` - shows user defined text on the bar
 
+### Bar indicators
+
+Additional graphics can be used to highlight different states for workspaces or window titles.
+
+For example whether a workspace is occupied by clients or is pinned, or a small symbol indicating
+that a window is floating.
+
+Refer to the [Bar Indicators](Bar_Indicators) page for more information.
+
 ### Bar Rules
 
 Which modules that are included on a bar and their positions are determined by the `barrules`

@@ -31,13 +31,13 @@ tiled window loses focus it is placed back beneath floating windows.
 It is possible to have indicators for tiled windows similar to how there are indicators for
 floating windows.
 
-This is controlled by the `tiledindicatortype` setting in [config.h](Configuration#indicator+types):
+This is controlled by the `tiledindicatortype` setting in [config.h](Configuration#indicator-types):
 
 ```c
 static int tiledindicatortype = INDICATOR_NONE;
 ```
 
-Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page for options.
+Refer to the [Bar Indicators](Bar_Indicators) page for options.
 
 ## Functions
 

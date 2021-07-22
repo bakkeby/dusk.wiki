@@ -30,7 +30,7 @@ Scratchpads are set up similarly to normal [spawn](spawn) commands with the exce
 specify a unique "scratch key" character that is set on a client identifying it as a particular
 scratchpad.
 
-Refer to the [scratchpad commands](Configuration#scratchpad+commands) and
+Refer to the [scratchpad commands](Configuration#scratchpad-commands) and
 [SCRATCHKEYS](Configuration#scratchkeys) macro in `config.h` for more details.
 
 ## Functions

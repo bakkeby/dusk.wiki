@@ -236,7 +236,7 @@ These define what kind of graphical indicators are used to:
    - highlight that a client window is tiled (`tiledindicatortype`), refer to the
      [Tiled](Tiled) topic
 
-Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
+Refer to the [Bar Indicators](Bar_Indicators) page.
 
 ### custom 2d indicators
 
@@ -687,7 +687,7 @@ you can do it as part of the keybinding like this:
     { KeyPress,   MODKEY,   XK_m,   spawn,   CMD("/path/to/mycmd.sh", "-c", "34") }, // spawn spawn mycmd
 ```
 
-See the [commands](#commands) and [scratchpad commands](#scratchpad+commands) sections below for
+See the [commands](#commands) and [scratchpad commands](#scratchpad-commands) sections below for
 more information on launching programs within the window manager.
 
 ### commands
