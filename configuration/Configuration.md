@@ -309,6 +309,9 @@ The font names can generally be found by using the `fc-list` command in a termin
 Keep in mind that not all fonts are created equally. When combining different fonts they may have
 to be set to different sizes to appear roughly the same.
 
+If text size is significantly different to the size of symbols then you can try setting `pixelsize`
+instead of `size` in the font string.
+
 Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable coloured emoji in the bar.
 
 ### colour variables
