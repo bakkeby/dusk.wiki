@@ -77,6 +77,11 @@ Refer to the `layoutsymb` and `tilesymb` arrays in
 
 The two arrays map to the layout arrangements (split) and tile arrangement enums respectively.
 
+## status2d
+
+It should be noted that the LtSymbol bar module do support [status2d](status2d) markup which could
+be used if custom colours or some basic drawn symbols are needed.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
