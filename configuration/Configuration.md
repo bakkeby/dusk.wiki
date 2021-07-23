@@ -547,6 +547,13 @@ static const Layout layouts[] = {
 };
 ```
 
+This defines the predefined layouts that are available in the window manager.
+
+For more information about how the symbol is used refer to the [LtSymbol](LtSymbol_Module) bar
+module.
+
+For the rest refer to the [Layout](Layout) topic.
+
 ### macros
 
 ```c

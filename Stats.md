@@ -2,8 +2,8 @@ Stats for the dusk wiki.
 
 <!-- START STATS 1 -->
 ````
-  14 outstanding (6.31%)
-+ 208 completed (93.69%)
+  13 outstanding (5.86%)
++ 209 completed (94.14%)
 = 222 total pages
 ````
 <!-- END STATS 1 -->
@@ -11,8 +11,8 @@ Stats for the dusk wiki.
 
 <!-- START STATS 2 -->
 ````
-Total number of words: 48135
-Last tallied: 2021-07-22 18:32:08
+Total number of words: 48561
+Last tallied: 2021-07-23 19:51:31
 ````
 <!-- END STATS 2 -->
 
