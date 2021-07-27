@@ -57,6 +57,18 @@ through the window.
 If this effect is undesirable then you may want to look into whether your compositor supports
 pseudo-transparency. That is a form of "fake" transparency where only the wallpaper is seen.
 
+Another option if you are using picom is to set the `unredir-if-possible` config to true which will
+disable transparency if a fullscreen window is detected.
+
+```
+unredir-if-possible = true;
+```
+
+The purpose of this setting is to prevent the compositor from drawing performance out of fullscreen
+applications that need it, e.g. fullscreen games, videos, etc.
+
+This will not work with terminals though.
+
 ---
 
 Back to [Features](Features).
