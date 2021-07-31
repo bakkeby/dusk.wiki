@@ -28,7 +28,7 @@ typedef struct {
 A structure in C can be thought of as a user defined data type - it allows data items of different
 types to be combined in a single record.
 
-There more than one way to initialise a `struct` type, but we will focus on two options here and
+There is more than one way to initialise a `struct` type, but we will focus on two options here and
 which one to use is up to you.
 
 The first option is to include all the fields when creating the rules, e.g.
@@ -67,11 +67,11 @@ The rules are configured in the `clientrules` list in [config.h](Configuration#c
 ## Rule matching
 
 The client rule has five filters:
-	- `class`
-	- `role`
-	- `instance`
-	- `title`
-	- `wintype`
+* `class`
+* `role`
+* `instance`
+* `title`
+* `wintype`
 
 The values for these can be found using the `xprop` tool which lists X property atoms for a window.
 
@@ -106,12 +106,12 @@ These would then translate to something like this for the rules.
 .wintype = WTYPE "NORMAL", ...
 ```
 
-You do not need to specify all of these, only the one that is relevant for identifying the window
-(or windows) of interest.
+You do not need to specify all of these, only include the ones that is relevant for identifying the
+window (or windows) of interest.
 
 The class of the Firefox browser is appears to be distribution (or packaging) specific and tends to
-come through as either "Firefox" or "firefox" which can cause some confusion wrt to rules as they
-are case sensitive.
+come through as either "Firefox" or "firefox" which can cause some confusion with regards to rules
+as they are case sensitive.
 
 In the title above we only included "Mozilla Firefox" and not the full text. This works because
 the comparison is done using the `strstr` function which looks for the presence of a substring in a
@@ -136,11 +136,11 @@ Only a single rule will match a client window.
 If a rule matches a client window then attributes of that rule will be set for the client.
 
 The client rule has five attributes:
-	- `opacity`
-	- `flags`
-	- `floatpos`
-	- `scratchkey`
-	- `workspace`
+* `opacity`
+* `flags`
+* `floatpos`
+* `scratchkey`
+* `workspace`
 
 The first sets the opacity / transparency level of the client. For example `.opacity = 0.80` would
 make the window 80% opaque. This depends on a compositor that takes the \_NET\_WM\_WINDOW\_OPACITY
