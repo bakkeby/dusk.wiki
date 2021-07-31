@@ -94,6 +94,19 @@ static const int sidepad = 5;  /* horizontal (outer) padding of bar */
 The `vertpad` and `sidepad` settings add vertical and horizontal padding between the bar and the
 edge of the monitor if the [BarPadding](BarPadding) functionality is enabled.
 
+### icon size
+
+```c
+#define ICONSIZE 20    /* icon size */
+#define ICONSPACING 5  /* space between icon and title */
+```
+
+These define the window title icon size and the distance between the icon and the window title text.
+
+Not all applications provide an icon.
+
+Refer to the [flexwintitle](flexwintitle) page for more details.
+
 ### floatpos default grid size
 
 ```c
@@ -391,8 +404,8 @@ Refer to the [autostart](autostart) feature.
 ```c
 static const Rule clientrules[] = {
 	...
-	RULE(.class = "Xephyr", .flags = NoSwallow|Floating|Centered)
-	RULE(.title = "Event Tester", .flags = NoSwallow)
+	{ .class = "Xephyr", .flags = NoSwallow|Floating|Centered },
+	{ .title = "Event Tester", .flags = NoSwallow },
 };
 ```
 
@@ -595,7 +608,7 @@ for all scratchpads.
 
 This is used in the [keys](#keys) section.
 
-```
+```java
 	SCRATCHKEYS(XK_w, spcmd1)
 	SCRATCHKEYS(XK_e, spcmd2)
 	SCRATCHKEYS(XK_r, spcmd3)
@@ -732,14 +745,11 @@ static const char *spcmd3[] = {"r", "st", "-n", "spfm (r)", "-g", "144x41", "-e"
 ```
 
 Scratchpad commands are similar to normal [commands](#commands) with the exception that they also
-have a single character that identifies them as a specific scratchpad.
+have a single character that identifies them as a specific scratchpad. Additionally a
+[client rule](#clientrules) is set up per scratchpad to associate the spawned window with the
+scratchpad.
 
-Which character is used is not important as long as it is 1) unique and 2) a single byte.
-
-For ease of reference the default scratchpad characters used here are the same as the keyboard
-shortcuts used to spawn the scratchpads. Refer to the [SCRATCHKEYS](#scratchkeys) macro.
-
-Refer to the [Scratchpads](Scratchpads) topic for general information about scratchpads.
+Refer to the [Scratchpads](Scratchpads) topic for further configuration details.
 
 ### statusclickcmd
 

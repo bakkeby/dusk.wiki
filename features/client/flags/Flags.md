@@ -16,7 +16,7 @@ Example rule combining `Floating` and `SwitchWorkspace` flags:
 ```c
 static const Rule clientrules[] = {
 	...
-	RULE(.class = "Gimp", .workspace = "5", .flags = Floating|SwitchWorkspace)
+	{ .class = "Gimp", .workspace = "5", .flags = Floating|SwitchWorkspace },
 	...
 
 ```

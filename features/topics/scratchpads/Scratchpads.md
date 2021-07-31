@@ -28,10 +28,55 @@ Scratchpads can complement your workflow in the most delightful ways.
 
 Scratchpads are set up similarly to normal [spawn](spawn) commands with the exception that they
 specify a unique "scratch key" character that is set on a client identifying it as a particular
-scratchpad.
+scratchpad. A client [rule](Client_Rule) is also set up to set the scratch key for the window when
+it is managed.
 
-Refer to the [scratchpad commands](Configuration#scratchpad-commands) and
-[SCRATCHKEYS](Configuration#scratchkeys) macro in `config.h` for more details.
+Example configuration:
+
+```c
+static const char *spcmd1[] = {"w", "st", "-n", "spterm (w)", "-g", "120x34", NULL };
+static const char *spcmd2[] = {"e", "st", "-n", "spterm (e)", "-g", "120x34", NULL };
+static const char *spcmd3[] = {"r", "st", "-n", "spfm (r)", "-g", "144x41", "-e", "ranger", NULL };
+```
+
+Here the scratch keys of "w", "e" and "r" are set for three spawn commands.
+
+Client rules are then set up to set the corresponding scratch keys for the window when it is
+spawned.
+
+```c
+  { .instance = "spterm (w)", .scratchkey = 'w', .flags = Floating },
+  { .instance = "spterm (e)", .scratchkey = 'e', .flags = Floating },
+  { .instance = "spfm (r)", .scratchkey = 'r', .flags = Floating },
+```
+
+In the example commands above the window title, e.g. "spterm (w)", is specified when spawning the
+terminal and the corresponding client rule that sets the scratchkey to `w` if said title is found.
+
+This complexity around this comes from that the spawning of new programs and a window popping up is
+asynchronous.
+
+The spawning part simply starts a new process and the window manager later receives a mapping
+request from the X server about a new X window. There is no direct correlation between the process
+ID and the X window hence the window manager can't know for sure that the mapping request received
+is for the process that was last spawned.
+
+Granted many windows have the \_NET\_WM\_PID property set, but this is no guarantee. Setting up a
+client rule like the above is the easiest way to mark a window as belonging to a scratchpad.
+
+Which character is used for the scratchpad is not important as long as it is 1) unique and 2) a
+single byte.
+
+For ease of reference the scratchpad characters used here are the same as the keyboard shortcuts
+used to spawn the scratchpads.
+
+```java
+  SCRATCHKEYS(XK_w, spcmd1)
+  SCRATCHKEYS(XK_e, spcmd2)
+  SCRATCHKEYS(XK_r, spcmd3)
+```
+
+Refer to the [SCRATCHKEYS](Configuration#scratchkeys) macro for more details on that.
 
 ## Functions
 

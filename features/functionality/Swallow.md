@@ -40,4 +40,10 @@ OS-specific task.
 Only terminals created by local processes can swallow windows, and only windows created by local
 processes can be swallowed.
 
+As an example it is not possible to simply mark a file manager like Nautilus as being a terminal and
+expecting it to swallow windows when opening documents or other files using it. This is because in
+most cases file managers like this act as daemons which means that new windows opened will not be
+descendants of the file manager. In other words the file manager will not be the parent process
+of the new window, hence the swallow mechanism will not work.
+
 Back to [Functionality](Functionality).

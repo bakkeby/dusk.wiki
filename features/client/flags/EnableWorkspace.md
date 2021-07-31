@@ -2,7 +2,7 @@ A client can be set to start on a specific workspace using client [rules](Client
 firefox is to start on workspace 9:
 
 ```c
-RULE(.class = "firefox", .workspace = "9", .flags = AttachMaster|EnableWorkspace)
+   { .class = "firefox", .workspace = "9", .flags = AttachMaster|EnableWorkspace },
 ```
 
 The `EnableWorkspace` flag tells the window manager to automatically enable workspace 9 in addition

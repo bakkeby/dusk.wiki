@@ -2,7 +2,7 @@ A client can be set to start on a specific workspace using client [rules](Client
 QtPass is to start on workspace 3:
 
 ```c
-RULE(.class = "QtPass", .workspace = "3", .flags = AttachMaster|EnableWorkspace|RevertWorkspace)
+   { .class = "QtPass", .workspace = "3", .flags = AttachMaster|EnableWorkspace|RevertWorkspace },
 ```
 
 The `EnableWorkspace` flag tells the window manager to automatically enable workspace 3 in addition

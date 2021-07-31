@@ -151,7 +151,7 @@ Here is an example using using floatpos to center the GTK File Chooser Dialog in
 workspace.
 
 ```c
-   RULE(.role = "GtkFileChooserDialog", .floatpos = "50% 50%", .flags = AlwaysOnTop|Floating)
+   { .role = "GtkFileChooserDialog", .floatpos = "50% 50%", .flags = AlwaysOnTop|Floating },
 ```
 
 Alternatively the same rule but with a traditional struct table.

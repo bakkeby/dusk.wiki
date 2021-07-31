@@ -36,7 +36,7 @@ firefox spawns as the new master instead of what the default attach method is se
 ```c
 static const Rule clientrules[] = {
 	...
-	RULE(.class = "firefox", .workspace = "8", .flags = AttachMaster)
+	{ .class = "firefox", .workspace = "8", .flags = AttachMaster },
 	...
 ```
 

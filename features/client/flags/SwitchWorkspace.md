@@ -2,7 +2,7 @@ A client can be set to start on a specific workspace using client [rules](Client
 gimp is to start on workspace 5:
 
 ```c
-RULE(.class = "Gimp", .workspace = "5", .flags = Floating|SwitchWorkspace)
+   { .class = "Gimp", .workspace = "5", .flags = Floating|SwitchWorkspace },
 ```
 
 The `SwitchWorkspace` flag tells the window manager to automatically switch to workspace 5 when
