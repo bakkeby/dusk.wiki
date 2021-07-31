@@ -41,4 +41,4 @@ monitor (as you'd expect) whereas in **dusk** the saved float positions are rela
 available to the workspace. The difference is only noticeable when you view two workspaces at once
 and all the floating windows are positioned within their respective workspace.
 
-![save_floats.gif](features/save_floats/save_floats.gif)
+![save_floats.gif](features/topics/save_floats/save_floats.gif)

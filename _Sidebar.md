@@ -1,30 +1,34 @@
 <ul>
+  <li><a href="Concepts">Concepts</a></li>
+  <li><a href="Installation">Installation</a></li>
   <li>
-  	<a href="https://github.com/bakkeby/dusk/wiki">dusk</a>
+    <a href="Configuration">Configuration</a>
     <ul>
-      <li><a href="Concepts">Concepts</a></li>
-      <li>
-      	<a href="Features">Features</a>
-        <ul>
-          <li>
-            <span>Mouse Actions</span>
-            <ul>
-              <li><a href="dragcfact">dragcfact</a></li>
-              <li><a href="dragmfact">dragmfact</a></li>
-              <li><a href="movemouse">movemouse</a></li>
-              <li><a href="moveorplace">moveorplace</a></li>
-              <li><a href="placemouse">placemouse</a></li>
-              <li><a href="resizemouse">resizemouse</a></li>
-              <li><a href="resizeorcfacts">resizeorcfacts</a></li>
-              <li><a href="rioresize">rioresize</a></li>
-              <li><a href="riospawn">riospawn</a></li>
-            </ul>
-          </li>
-          <li><a href="save_floats">Save Floats</a></li>
-          <li><a href="shiftview">shiftview</a></li>
-          <li><a href="togglefloating">togglefloating</a></li>
-        </ul>
-      </li>
+      <li><a href="Client_Rules">Client Rules</a></li>
     </ul>
   </li>
+
+  <li>
+      <a href="Features">Features</a>
+      <ul>
+        <li><a href="Flags">Flags</a></li>
+        <li><a href="Functionality">Functionality</a></li>
+        <li><a href="Functions">Functions</a></li>
+      </ul>
+  </li>
+  <li>
+      <a href="Bar">Bar</a></li>
+      <ul>
+        <li><a href="Bar_Placement">Bar Placement</a></li>
+        <li><a href="Bar_Modules">Bar Modules</a></li>
+        <li><a href="Bar_Rules">Bar Rules</a></li>
+        <li><a href="Bar_Indicators">Bar Indicators</a></li>
+        <li><a href="status2d">status2d</a></li>
+      </ul>
+  </li>
+  <li><a href="System">System</a></li>
+  <li><a href="EWMH">EWMH</a></li>
+  <li><a href="Scratchpads">Scratchpads</a></li>
+  <li><a href="Workspaces">Workspaces</a></li>
+  <li><a href="Layout">Layout</a></li>
 </ul>
