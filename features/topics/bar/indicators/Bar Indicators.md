@@ -2,7 +2,6 @@ Bar indicators are used to highlight workspace icons or window titles that are i
 
 ## Indicators
 
-
 Here is a preview of the built-in indicators.
 
 | Indicator | Preview |

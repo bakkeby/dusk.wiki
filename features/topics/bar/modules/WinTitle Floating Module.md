@@ -1,1 +1,37 @@
-Quotation forthcoming
+The WinTitle Floating module shows window titles for floating windows in the bar.
+
+By default window titles for floating windows show up on a secondary bar at the bottom of the
+screen.
+
+![wintitle_floating](features/topics/bar/modules/wintitle_floating.jpg)
+
+## Configuration
+
+The module is controled by this entry in the `barrules` array in [config.h](Configuration#barrules).
+
+```c
+{ -1, 1, 0, 0, 0, 0, BAR_ALIGN_LEFT, size_wintitle_floating, draw_wintitle_floating, click_wintitle_floating, "wintitle_floating" },
+```
+
+The above can be removed if not required. Refer to the [Bar Rules](Bar_Rules) page for general
+information on rules configuration.
+
+Floating windows can also be shown in the top bar along with other (tiled) windows by setting the
+[weight](Configuration#flexwintitle-weights) of floating windows to a positive value.
+
+```c
+static int flexwintitle_floatweight = 0;  // floating window title weight, set to 0 to not show floating windows
+```
+
+The indicator for floating windows can be controlled by the `floatindicatortype` setting in
+[config.h](Configuration#indicator-types)
+
+```c
+static int floatindicatortype = INDICATOR_TOP_LEFT_LARGER_SQUARE;
+```
+
+Refer to the [Bar Indicators](Bar_Indicators) page for options.
+
+---
+
+Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
