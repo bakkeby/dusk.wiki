@@ -77,10 +77,15 @@ Refer to the `layoutsymb` and `tilesymb` arrays in
 
 The two arrays map to the layout arrangements (split) and tile arrangement enums respectively.
 
-## status2d
+## Colours
 
-It should be noted that the LtSymbol bar module do support [status2d](status2d) markup which could
-be used if custom colours or some basic drawn symbols are needed.
+There are no predefined and dedicated colour schemes for the layout symbol module.
+
+If needed a new colour scheme can be added and set as the `scheme` value for the module in the
+`barrules` array.
+
+The layout symbol module supports [status2d](status2d) markup which could be used if custom colours
+or basic drawn symbols are needed.
 
 ---
 

@@ -26,6 +26,21 @@ static int flexwintitle_hiddenweight = 0;  // hidden window title weight, set to
 There are no separate indicators for hidden clients. The indicator used will depend on other states
 such as whether the client is tiled or floating.
 
+### Colours
+
+The module piggy-backs on the [FlexWinTitle](FlexWinTitle_Module) module hence it uses the Flex
+colour schemes for floating windows.
+
+| Colour Scheme          | Description                                                             |
+|------------------------|-------------------------------------------------------------------------|
+| SchemeHidNorm          | The window is hidden                                                    |
+| SchemeHidSel           | The window is hidden, but selected                                      |
+
+The `SchemeHidSel` scheme is a special case to highlight clients that are hidden but are still
+selected using keyboard shortcuts. Refer to the [focusstack](focusstack) function for more on this.
+
+Also refer to the [Xresources](Xresources) page.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).

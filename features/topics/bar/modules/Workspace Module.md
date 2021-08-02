@@ -1,1 +1,122 @@
-Quotation forthcoming
+The Workspace module shows icons for workspaces that are associated with the monitor the bar is on.
+
+![workspaces.jpg](features/topics/bar/modules/workspaces.jpg)
+
+## Configuration
+
+The module is controlled by this entry in the `barrules` array in [config.h](Configuration#barrules).
+
+```c
+{ -1, 0, 0, 0, 5, 0, BAR_ALIGN_LEFT, size_workspaces, draw_workspaces, click_workspaces, "workspaces" },
+```
+
+By default the workspace module appears on the first bar on all monitors.
+
+Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
+
+### Icons
+
+The icons for each workspace is configured as part of the workspace rules:
+
+```c
+static const WorkspaceRule wsrules[] = {
+	/*                                                                     ------ icons ------
+	   name,  monitor,  pinned,  layout,  mfact,  nmaster,  nstack,  gaps, def,   vac,  occ,  */
+	{  "1",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟣",   "",   "𝟭", },
+	{  "2",   -1,       0,       9,       .80,   -1,       -1,      -1,    "𝟤",   "",   "𝟮", },
+	{  "3",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟥",   "",   "𝟯", },
+	{  "4",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟦",   "",   "𝟰", },
+	{  "5",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟧",   "",   "𝟱", },
+	{  "6",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟨",   "",   "𝟲", },
+	{  "7",   -1,       0,       10,      .75,   -1,       -1,      -1,    "𝟩",   "",   "𝟳", },
+	{  "8",   -1,       0,       1,       -1,    -1,       -1,      -1,    "𝟪",   "",   "𝟴", },
+	{  "9",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟫",   "",   "𝟵", },
+};
+```
+
+The `def`(ault), `vac`(ant) and `occ`(upied) strings directly control the icons that are shown in
+the bar module.
+
+The workspace `name` is specifically used as a reference to the workspace when it comes to key
+bindings. Optionally the name can be shown in the bar via the [AltWorkspaceIcons](AltWorkspaceIcons)
+functionality.
+
+The `def` icon is shown by default when a workspace is not occupied by any clients.
+
+This can be set to an empty string if empty workspaces are not to be shown in the bar.
+This behaviour will be similar to that of the hide vacant tags patch for dwm.
+
+The `occ` icon is shown when a workspace is occupied by clients.
+
+The `vac` icon is used in the special case where a workspace that is not occupied by any clients is
+selected and the `def` icon is an empty string. One may think of it as an icon for selected vacant
+workspaces.
+
+Example configuration:
+
+```c
+------ icons ------
+def,  vac,  occ,
+"",   "a",  "A",
+"",   "b",  "B",
+"",   "c",  "C",
+"",   "d",  "D",
+"",   "e",  "E",
+"",   "f",  "F",
+"",   "g",  "G",
+"",   "h",  "H",
+"",   "i",  "I",
+```
+
+Here vacant workspaces are not shown by default, but if they are selected then they will show
+characters `a` through `i` and if the workspace has clients then the character will be in upper
+case.
+
+If workspace icons are set to `NULL` then they will fall back to using the workspace name for
+display purposes.
+
+### Indicators
+
+The workspace module has two indicators defined in [config.h](Configuration#indicator-types).
+
+```c
+static int wsindicatortype       = INDICATOR_BOTTOM_BAR_SLIM;
+static int wspinnedindicatortype = INDICATOR_TOP_RIGHT_PIN;
+```
+
+The `wsindicatortype` is an indicator highlighting that the workspace has clients on it. This can
+be used in addition to or instead of occupied workspace icons.
+
+The `wspinnedindicatortype` is an indicator highlighting that the workspace is pinned to a monitor,
+which means that the workspace will not be moved between monitors when activated.
+
+Refer to the [Bar Indicators](Bar_Indicators) page for options.
+
+Also see the [togglepinnedws](togglepinnedws) function.
+
+### Colours
+
+There are a total of five colour schemes that may be used for the workspace module.
+
+These are, in order of preference:
+
+| Colour Scheme          | Description                                                             |
+|------------------------|-------------------------------------------------------------------------|
+| SchemeWsSel            | Used when the workspace is selected (active)                            |
+| SchemeWsVisible        | Used when the workspace is visible (i.e. selected, but not active)      |
+| SchemeUrg              | Used when a client on the workspace has the urgency bit set             |
+| SchemeWsOcc            | Used when the workspace is occupied by clients                          |
+| SchemeWsNorm           | Optional default colour scheme                                          |
+
+Some clarifications. The `SchemeWsVisible` colour scheme is used when viewing multiple workspaces
+simultaneously on one monitor.
+
+The `SchemeWsNorm` scheme is actually not used by default, but can be set as the `scheme` value
+for the workspace module in the `barrules` array. The scheme defaults to `0` which is the first
+element listed for the colour scheme enum in dusk.c, namely `SchemeNorm`.
+
+Also refer to the [Xresources](Xresources) page.
+
+---
+
+Back to [Bar](Bar) > [Bar Modules](Bar_Modules).

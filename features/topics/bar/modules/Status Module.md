@@ -10,10 +10,11 @@ areas as you want (by default there are 10) and each status is updated independe
 The benefit of this is that:
 * each status area (or block) is updated independently
 * status areas are updated asynchronously
-* there is no need for special markers indicating which status block is used and
+* there is no need to include special markers indicating which status block is which
 * there is no need for complex calculations to work out which of the statuses the user clicked on
 * updates to one status area does not affect other areas
 * click handling of one area does not affect the updating of other areas
+* you can place each individual status anywhere you want on the bar
 
 Combined this gives a very smooth and stable experience.
 
@@ -104,13 +105,16 @@ done
 All statuses have support for the [status2d](status2d) markup which allows for control of text
 foreground and background colours as well as simple drawing mechanisms.
 
+Additionally custom colour schemes can be created and set as the `scheme` value
+for the workspace modules in the `barrules` array (defaults to `SchemeNorm`).
+
 ## Handling button clicks
 
 Status button clicks are handles by a single external script that can delegate to other scripts
 based on environment variables that indicate which status was clicked and which mouse button was
 clicked.
 
-Refer to the [statusclick](statusclick) function writeup that goes into this in depth.
+Refer to the [statusclick](statusclick) function write-up that goes into this in depth.
 
 ## Can I still use dwmblocks?
 

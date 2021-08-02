@@ -14,10 +14,10 @@ on which of the two window managers is used.
 | SchemeNorm             | normfgcolor            | normbgcolor            | normbordercolor        |
 | SchemeSel              | selfgcolor             | selbgcolor             | selbordercolor         |
 | SchemeTitleNorm        | titlenormfgcolor       | titlenormbgcolor       | titlenormbordercolor   |
-| SchemeTitleSel         | titlenormbordercolor   | titlenormbordercolor   | titlenormbordercolor   |
-| SchemeWsNorm           | scratchnormbordercolor | scratchnormbordercolor | scratchnormbordercolor |
-| SchemeWsVisible        | wsnormfgcolor          | wsnormbgcolor          | wsvisfgcolor           |
-| SchemeWsSel            | wsvisbgcolor           | wsselfgcolor           | wsselbgcolor           |
+| SchemeTitleSel         | titleselfgcolor        | titleselbgcolor        | titleselbordercolor    |
+| SchemeWsNorm           | wsnormfgcolor          | wsnormbgcolor          |                        |
+| SchemeWsVisible        | wsvisbgcolor           | wsselfgcolor           |                        |
+| SchemeWsSel            | wsselfgcolor           | wsselfgcolor           |                        |
 | SchemeWsOcc            | wsoccfgcolor           | wsoccbgcolor           |                        |
 | SchemeHidNorm          | hidnormfgcolor         | hidnormbgcolor         | hidnormbordercolor     |
 | SchemeHidSel           | hidselfgcolor          | hidselbgcolor          | hidselbordercolor      |

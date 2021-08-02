@@ -32,6 +32,19 @@ static int floatindicatortype = INDICATOR_TOP_LEFT_LARGER_SQUARE;
 
 Refer to the [Bar Indicators](Bar_Indicators) page for options.
 
+### Colours
+
+The module piggy-backs on the [FlexWinTitle](FlexWinTitle_Module) module hence it uses the Flex
+colour schemes for floating windows.
+
+| Colour Scheme          | Description                                                             |
+|------------------------|-------------------------------------------------------------------------|
+| SchemeFlexActFloat     | Floating window is on the active workspace area                         |
+| SchemeFlexInaFloat     | Floating window is on an inactive workspace area                        |
+| SchemeFlexSelFloat     | The floating window is selected                                         |
+
+Also refer to the [Xresources](Xresources) page.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
