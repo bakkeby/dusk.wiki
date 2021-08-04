@@ -3,11 +3,12 @@ The WinTitle Hidden module shows window titles for hidden windows in the bar.
 By default window titles for hidden windows show up on a secondary bar at the bottom of the
 screen.
 
-![wintitle_hidden](features/topics/bar/modules/wintitle_hidden.jpg)
+![wintitle_hidden.jpg](features/topics/bar/modules/wintitle_hidden.jpg)
 
 ## Configuration
 
-The module is controled by this entry in the `barrules` array in [config.h](Configuration#barrules).
+The module is controlled by this entry in the `barrules` array in
+[config.h](Configuration#barrules).
 
 ```c
 { -1, 1, 0, 0, 0, 0, BAR_ALIGN_RIGHT_RIGHT, size_wintitle_hidden, draw_wintitle_hidden, click_wintitle_hidden, "wintitle_hidden" },

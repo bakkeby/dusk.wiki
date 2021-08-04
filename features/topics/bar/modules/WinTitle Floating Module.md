@@ -3,11 +3,12 @@ The WinTitle Floating module shows window titles for floating windows in the bar
 By default window titles for floating windows show up on a secondary bar at the bottom of the
 screen.
 
-![wintitle_floating](features/topics/bar/modules/wintitle_floating.jpg)
+![wintitle_floating.jpg](features/topics/bar/modules/wintitle_floating.jpg)
 
 ## Configuration
 
-The module is controled by this entry in the `barrules` array in [config.h](Configuration#barrules).
+The module is controlled by this entry in the `barrules` array in
+[config.h](Configuration#barrules).
 
 ```c
 { -1, 1, 0, 0, 0, 0, BAR_ALIGN_LEFT, size_wintitle_floating, draw_wintitle_floating, click_wintitle_floating, "wintitle_floating" },

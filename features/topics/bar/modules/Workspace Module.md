@@ -4,7 +4,8 @@ The Workspace module shows icons for workspaces that are associated with the mon
 
 ## Configuration
 
-The module is controlled by this entry in the `barrules` array in [config.h](Configuration#barrules).
+The module is controlled by this entry in the `barrules` array in
+[config.h](Configuration#barrules).
 
 ```c
 { -1, 0, 0, 0, 5, 0, BAR_ALIGN_LEFT, size_workspaces, draw_workspaces, click_workspaces, "workspaces" },
@@ -120,3 +121,38 @@ Also refer to the [Xresources](Xresources) page.
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Quotation forthcoming
