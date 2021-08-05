@@ -25,7 +25,7 @@ The status areas that are available are defined by these entries in the `barrule
 
 ```c
 static const BarRule barrules[] = {
-  /* monitor  bar scheme lpad rpad value  alignment         widthfunc   drawfunc     clickfunc     name */
+  /* monitor  bar scheme lpad rpad value  alignment        sizefunc     drawfunc     clickfunc     name */
   ...
   {  0,       0,  0,     10,  0,   0,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status0" },
   {  0,       0,  0,     10,  0,   1,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status1" },

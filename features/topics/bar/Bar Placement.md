@@ -118,4 +118,6 @@ functionality and as such you do not need to take that into account here when it
 positioning. Also see the `vertpad` and `sidepad` settings in
 [config.h](Configuration#bar-padding-outer).
 
+---
+
 Back to [Bar](Bar).

@@ -4,7 +4,7 @@ Refer to the [Bar Placement](Bar_Placement) page for details on how to create ad
 
 ```c
 static const BarRule barrules[] = {
-	/* monitor  bar    scheme   lpad rpad value  alignment               widthfunc                 drawfunc                 clickfunc                 name */
+	/* monitor  bar    scheme   lpad rpad value  alignment               sizefunc                  drawfunc                 clickfunc                 name */
 	{ -1,       0,     0,       0,   5,   0,     BAR_ALIGN_LEFT,         size_workspaces,          draw_workspaces,         click_workspaces,         "workspaces" },
 	{ 'A',      0,     0,       5,   5,   0,     BAR_ALIGN_RIGHT,        size_systray,             draw_systray,            click_systray,            "systray" },
 	{ -1,       0,     0,       0,   0,   0,     BAR_ALIGN_LEFT,         size_ltsymbol,            draw_ltsymbol,           click_ltsymbol,           "layout" },
@@ -33,7 +33,7 @@ static const BarRule barrules[] = {
 | rpad        | Adds artificial spacing (in pixels) on the right hand side of the module |
 | value       | An arbitrary value where the interpretation is module specific           |
 | alignment   | Determines where on the bar the module will be placed                    |
-| widthfunc   | Function providing the width of the module                               |
+| sizefunc    | Function providing the width (or height) of the module                   |
 | drawfunc    | Function providing the drawing of the module                             |
 | clickfunc   | Function providing the button click handling of the module               |
 | name        | Does nothing, intended as a visual clue and for logging or debugging     |
@@ -110,7 +110,7 @@ The `BAR_ALIGN_NONE` alignment is primarily a visual clue to the user and in pra
 the module to the left. This is typically used for modules that take up the remaining space, e.g.
 modules that draw window titles.
 
-### widthfunc, drawfunc and clickfunc
+### sizefunc, drawfunc and clickfunc
 
 These are individual functions that:
    - returns the width of the module (as in how much space does it require) and
