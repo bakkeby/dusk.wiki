@@ -5,6 +5,13 @@ The systray module adds a system tray in the bar.
 
 ## Configuration
 
+The module is controlled by this entry in the `barrules` array in
+[config.h](Configuration#barrules).
+
+```c
+{ 'A', 0, 0, 5, 5, 0, BAR_ALIGN_RIGHT, size_systray, draw_systray, click_systray, "systray" },
+```
+
 The spacing between systray icons can be changed via the `systrayspacing` configuration item in
 [config.h](Configuration#systrayspacing).
 
@@ -12,6 +19,12 @@ The system tray can be explicitly disabled by commenting out the [Systray](Systr
 in the `functionality` settings in [config.h](Configuration#functionality).
 
 For positioning the systray on the bar refer to the [Bar Rules](Bar_Rules) page.
+
+### Clicks
+
+There is no handling of clicks on the systray module within the window manager.
+
+Any handling of clicks on systray icons will be application specific.
 
 ## Compositors
 

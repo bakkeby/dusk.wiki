@@ -195,7 +195,8 @@ As such the function is expected to return one of the click enum values in dusk.
 `ClkLtSymbol`). A new click enum value can be added if needed, e.g. `ClkNameOfModule`.
 
 The `arg` reference will be passed to the function called if there is a button binding that matches
-both the mouse click and the click type returned by the click function.
+both the mouse click and the click type returned by the click function. This is true as long as the
+button binding itself does not explicitly pass in an argument.
 
 This means that the click function can set the `arg` value to something that the function for the
 button binding will take into account.

@@ -17,6 +17,28 @@ The module is controlled by this entry in the `barrules` array in
 
 Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
 
+### Clicks
+
+Clicks on the workspace module will result in a `ClkWinTitle` click type that can be filtered
+on in the button bindings.
+
+Example bindings as per the default configuration:
+
+```c
+{ ClkWinTitle, ..., focuswin,       {0} }, // focus on the given client
+{ ClkWinTitle, ..., showhideclient, {0} }, // hide the currently selected client (or show if hidden)
+{ ClkWinTitle, ..., zoom,           {0} }, // moves the currently focused window to/from the master area (for tiled layouts)
+```
+
+When the argument for the button bindings is `{0}` then the bar module will set the argument based
+on which of the window titles the user clicked on. If the argument is explicitly set then that
+argument takes precedence.
+
+This means that functions handling clicks on the window title module must be able to handle client
+references.
+
+Also see the [Button Bindings](Button_Bindings) page.
+
 ### Weights
 
 The size of window titles relative to other window titles are determined by the weight of the group

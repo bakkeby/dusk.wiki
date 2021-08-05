@@ -49,6 +49,27 @@ If you are adding more statuses than the default 10 above then you also have to 
 
 Refer to the [Bar Rules](Bar_Rules) page for general information on configuring rules.
 
+### Clicks
+
+Clicks on the status module will result in a `ClkStatusText` click type that can be filtered
+on in the button bindings.
+
+Example bindings as per the default configuration:
+
+```c
+{ ClkStatusText, 0, Button1, statusclick, {.i = 1 } }, // sends mouse button presses to statusclick script when clicking on status modules
+{ ClkStatusText, 0, Button2, statusclick, {.i = 2 } },
+{ ClkStatusText, 0, Button3, statusclick, {.i = 3 } },
+...
+```
+Status button clicks are handles by a single external script that can delegate to other scripts
+based on environment variables that indicate which status was clicked and which mouse button was
+clicked.
+
+Refer to the [statusclick](statusclick) function write-up that goes into this in depth.
+
+Also see the [Button Bindings](Button_Bindings) page.
+
 ## Updating the status
 
 The status is updated via external commands that refer to the status to update, e.g.
@@ -107,14 +128,6 @@ foreground and background colours as well as simple drawing mechanisms.
 
 Additionally custom colour schemes can be created and set as the `scheme` value
 for the workspace modules in the `barrules` array (defaults to `SchemeNorm`).
-
-## Handling button clicks
-
-Status button clicks are handles by a single external script that can delegate to other scripts
-based on environment variables that indicate which status was clicked and which mouse button was
-clicked.
-
-Refer to the [statusclick](statusclick) function write-up that goes into this in depth.
 
 ## Can I still use dwmblocks?
 

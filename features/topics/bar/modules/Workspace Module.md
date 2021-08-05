@@ -118,6 +118,32 @@ element listed for the colour scheme enum in dusk.c, namely `SchemeNorm`.
 
 Also refer to the [Xresources](Xresources) page.
 
+### Clicks
+
+Clicks on the workspace module will result in a `ClkWorkspaceBar` click type that can be filtered
+on in the button bindings.
+
+Example bindings as per the default configuration:
+
+```c
+{ ClkWorkspaceBar, ..., viewws,         {0} }, // view the workspace by clicking on workspace icon
+{ ClkWorkspaceBar, ..., movews,         {0} }, // sends (moves) the currently focused client to given workspace
+{ ClkWorkspaceBar, ..., swapws,         {0} }, // swaps all clients on current workspace with that of the given workspace
+{ ClkWorkspaceBar, ..., enablews,       {0} }, // enables the workspace in addition to other workspaces
+{ ClkWorkspaceBar, ..., viewwsdir,      {.i = +2 } }, // view the next workspace right of current workspace that has clients (on the current monitor)
+{ ClkWorkspaceBar, ..., viewwsdir,      {.i = -2 } }, // view the next workspace left of current workspace that has clients (on the current monitor)
+{ ClkWorkspaceBar, ..., togglepinnedws, {0} }, // toggles the pinning of a workspace to the current monitor
+```
+
+When the argument for the button bindings is `{0}` then the bar module will set the argument based
+on which of the workspaces the user clicked on. If the argument is explicitly set, as in the case
+for the [viewwsdir](viewwsdir) function above, then that argument takes precedence.
+
+This means that functions handling clicks on the workspace module must be able to handle workspace
+references.
+
+Also see the [Button Bindings](Button_Bindings) page.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).

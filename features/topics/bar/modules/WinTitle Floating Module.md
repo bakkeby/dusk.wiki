@@ -17,12 +17,22 @@ The module is controlled by this entry in the `barrules` array in
 The above can be removed if not required. Refer to the [Bar Rules](Bar_Rules) page for general
 information on rules configuration.
 
+### Clicks
+
+Refer to the clicks section of the [FlexWinTitle](FlexWinTitle_Module#clicks) module.
+
+### Weights
+
 Floating windows can also be shown in the top bar along with other (tiled) windows by setting the
 [weight](Configuration#flexwintitle-weights) of floating windows to a positive value.
 
 ```c
 static int flexwintitle_floatweight = 0;  // floating window title weight, set to 0 to not show floating windows
 ```
+
+Also refer to the weights section of the [FlexWinTitle](FlexWinTitle_Module#weights) module.
+
+### Indicators
 
 The indicator for floating windows can be controlled by the `floatindicatortype` setting in
 [config.h](Configuration#indicator-types)

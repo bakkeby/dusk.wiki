@@ -8,6 +8,37 @@ The above shows the default symbol for the tile layout.
 The symbols for predefined layouts are specified in the `layouts` array in
 [config.h](Configuration#layouts).
 
+## Configuration
+
+The module is controlled by this entry in the `barrules` array in
+[config.h](Configuration#barrules).
+
+```c
+{ -1, 0, 0, 0, 0, 0, BAR_ALIGN_LEFT, size_ltsymbol, draw_ltsymbol, click_ltsymbol, "layout" },
+```
+
+By default the layout symbol is shown on the first bar on every monitor.
+
+Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
+
+### Clicks
+
+Clicks on the layout symbol module will result in a `ClkLtSymbol` click type that can be filtered
+on in the button bindings.
+
+Example bindings as per the default configuration:
+
+```c
+{ ClkLtSymbol, ..., setlayout,   {0} }, // toggles between current and previous layout
+{ ClkLtSymbol, ..., cyclelayout, {.i = +1 } }, // cycle through the available layouts
+{ ClkLtSymbol, ..., cyclelayout, {.i = -1 } }, // cycle through the available layouts (in reverse)
+```
+
+The module does not set an explicit argument for click handling, so the arguments passed via the
+button bindings are the ones that the functions will use.
+
+Also see the [Button Bindings](Button_Bindings) page.
+
 ## Symbol functions
 
 Optionally predefined layouts can also specify a separate function that is used to generate the
