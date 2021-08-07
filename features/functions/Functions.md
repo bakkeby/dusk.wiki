@@ -33,6 +33,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Bar](Bar) | [togglebarpadding](togglebarpadding) | Helper function to toggle the bar padding on and off |
 | [Bar](Bar) | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
+| [Bar](Bar) | [setstatus](setstatus) | Used externally to set custom statuses |
 | [Bar](Bar) | [statusclick](statusclick) | Handles button clicks for statuses on the bar |
 | [Flags](Flags) | [toggleflag](toggleflag) | Manually toggle client flags for testing purposes |
 | [Floating](Floating) | [floatpos](floatpos) | Used to control the size and position of floating windows |

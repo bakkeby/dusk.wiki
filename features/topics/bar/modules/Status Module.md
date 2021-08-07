@@ -72,7 +72,8 @@ Also see the [Button Bindings](Button_Bindings) page.
 
 ## Updating the status
 
-The status is updated via external commands that refer to the status to update, e.g.
+The status is updated via external commands that refer to the status to update via the
+[setstatus](setstatus) function, e.g.
 
 ```sh
 $ duskc run_command setstatus 0 "hello world"  # sets status 0 to "hello world"

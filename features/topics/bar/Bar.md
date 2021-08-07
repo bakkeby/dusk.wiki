@@ -73,6 +73,7 @@ Here is a list of functions that are related to the bar.
 | [togglebarpadding](togglebarpadding) | Helper function to toggle the bar padding on and off |
 | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
+| [setstatus](setstatus) | Used externally to set custom statuses |
 | [statusclick](statusclick) | Handles button clicks for statuses on the bar |
 
 ### Functionality
