@@ -11,6 +11,9 @@ There are four axes to consider:
    - the arrangement for the primary stack area (3)
    - the arrangement for the secondary stack area (4)
 
+You may think of this as four wheels on a slot machine where each wheel can be turned for different
+outcomes.
+
 ## The layout split
 
 The default tile layout is split vertically - you have the master window on the left and the stack
@@ -24,35 +27,16 @@ own arrangement.
 
 The possible splits are:
 
-| Split                       | Description                                   |
-|-----------------------------|-----------------------------------------------|
-| No split                    | A no master and stack layout                  |
-| Vertical                    | Master stack vertical split                   |
-| Horizontal                  | Master stack horizontal split                 |
-| Centered vertical           | Centered master vertical split                |
-| Centered horizontal         | Centered master horizontal split              |
-| Vertical dual stack         | Master stack vertical split with dual stack   |
-| Horizontal dual stack       | Master stack vertical split with dual stack   |
-| Floating master             | Fake floating master                          |
-
-By default the layout splits will reduce if there are not enough clients to cover all areas.
-What this means is that if a vertical split is used, as in the default tile layout for example, and
-there is only one client then that client, or more more specifically the *master* area, will take up
-the entire workspace.
-
-Similarly if a centered master layout is used that has three areas (master, primary stack and
-secondary stack) and there are only two clients then the layout will reduce to a vertical split with
-only a master and stack area.
-
-If the number of clients in the master area, controlled by the [nmaster](Configuration#nmaster)
-value, is 0 then the layout will reduce to a "no split" layout only showing the (primary) stack
-area. See the [incnmaster](incnmaster) function for more information on `nmaster`.
-
-Then there are **fixed** versions of the above splits which do not reduce regardless of the number
-of clients.
-
 | Split                       | Description                                         |
 |-----------------------------|-----------------------------------------------------|
+| No split                    | A no master and stack layout                        |
+| Vertical                    | Master stack vertical split                         |
+| Horizontal                  | Master stack horizontal split                       |
+| Centered vertical           | Centered master vertical split                      |
+| Centered horizontal         | Centered master horizontal split                    |
+| Vertical dual stack         | Master stack vertical split with dual stack         |
+| Horizontal dual stack       | Master stack vertical split with dual stack         |
+| Floating master             | Fake floating master                                |
 | Fixed vertical              | Fixed master stack vertical split                   |
 | Fixed horizontal            | Fixed master stack horizontal split                 |
 | Fixed centered vertical     | Fixed centered master vertical split                |
@@ -61,8 +45,8 @@ of clients.
 | Fixed horizontal dual stack | Fixed master stack vertical split with dual stack   |
 | Fixed floating master       | Fixed fake floating master                          |
 
-These are primarily intended for superwide monitors where it may be a disadvantage to have a master
-window take up the entirety of the screen when it first opens.
+Splits automatically reduce if there are not enough clients to fill all areas. Refer to the
+[Layout](Layout#splits) page for more information on that.
 
 | Default keybindings        | Description                                                         |
 |----------------------------|---------------------------------------------------------------------|
