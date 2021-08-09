@@ -17,7 +17,8 @@ Refer to the [Bar Rules](Bar_Rules) page for general information on rules config
 
 ### Icons
 
-The icons for each workspace is configured as part of the workspace rules:
+The icons for each workspace is configured as part of the
+[workspace rules](Workspaces#configuration):
 
 ```c
 static const WorkspaceRule wsrules[] = {

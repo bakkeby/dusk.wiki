@@ -61,9 +61,9 @@ Below is the list of available flags:
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window manager | [Window](Window) |
 | [Lower](Lower) | The window is to be placed below all other windows, only used in combinaton with `Unmanaged` | [Window](Window) |
 | [Raise](Raise) | The window is to be placed above all other windows, only used in combinaton with `Unmanaged` | [Window](Window) |
-| [SwitchWorkspace](SwitchWorkspace) | Automatically moves you to the workspace of the newly opened application | [Workspace](Workspaces) |
-| [EnableWorkspace](EnableWorkspace) | Enables the workspace of the newly opened application in addition to your existing viewed workspaces | [Workspace](Workspaces) |
-| [RevertWorkspace](RevertWorkspace) | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously | [Workspace](Workspaces) |
+| [SwitchWorkspace](SwitchWorkspace) | Automatically moves you to the workspace of the newly opened application | [Workspaces](Workspaces) |
+| [EnableWorkspace](EnableWorkspace) | Enables the workspace of the newly opened application in addition to your existing viewed workspaces | [Workspaces](Workspaces) |
+| [RevertWorkspace](RevertWorkspace) | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously | [Workspaces](Workspaces) |
 
 Internal flags are flags that are set by the window manager when certain actions are performed.
 
