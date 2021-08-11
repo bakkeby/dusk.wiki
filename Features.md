@@ -5,7 +5,7 @@ This wiki tries to organise features into three main groups:
 * [Flags](Flags) - features that can be enabled on a per window basis
 * [Functions](Functions) - actionable features that can be triggered via keybindings or via external commands
 
-Then there are concepts referred to as *topics* that span all of the above:
+Then there are concepts referred to as *topics* that may span all of the above:
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Configuration](Configuration)
