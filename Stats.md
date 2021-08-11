@@ -11,8 +11,8 @@ Stats for the dusk wiki.
 
 <!-- START STATS 2 -->
 ````
-Total number of words: 63176
-Last tallied: 2021-08-10 19:28:19
+Total number of words: 62187
+Last tallied: 2021-08-11 15:39:56
 ````
 <!-- END STATS 2 -->
 

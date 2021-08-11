@@ -5,7 +5,13 @@ This wiki tries to organise features into three main groups:
 * [Flags](Flags) - features that can be enabled on a per window basis
 * [Functions](Functions) - actionable features that can be triggered via keybindings or via external commands
 
-Then there are some concepts that span all of the above which are referred to as *topics*:
+Then there are concepts referred to as *topics* that span all of the above:
+* [Concepts](Concepts)
+* [Installation](Installation)
+* [Configuration](Configuration)
+   * [Client Rules](Client_Rules)
+   * [Button Bindings](Button_Bindings)
+   * [Key Bindings](Key_Bindings)
 * [Monitor](Monitor)
 * [Bar](Bar)
    * [Bar Placement](Bar_Placement)
@@ -15,7 +21,7 @@ Then there are some concepts that span all of the above which are referred to as
    * [status2d](status2d)
 * [Workspaces](Workspaces)
 * [Layout](Layout)
-    [Gaps](Gaps)
+   * [Gaps](Gaps)
 * [Window](Window)
    * [Floating](Floating)
       * [Save_Floats](Save_Floats)
@@ -26,9 +32,4 @@ Then there are some concepts that span all of the above which are referred to as
    * [Fullscreen](Fullscreen)
 * [EWMH](EWMH)
 * [System](System)
-   * [Concepts](Concepts)
    * [autostart](autostart)
-   * [Installation](Installation)
-   * [Configuration](Configuration)
-      * [Button Bindings](Button_Bindings)
-      * [Key Bindings](Key_Bindings)

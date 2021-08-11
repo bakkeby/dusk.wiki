@@ -831,7 +831,10 @@ window manager and want them callable by the dusk client.
 The `IPCCOMMAND` macro needs to know what function is to be called and what argument type is.
 
 The function signature is expected to be the same as that for normal [keybindings](#keys), i.e.
-   - `void <function>(const Arg *arg)`.
+
+```c
+void <function>(const Arg *arg)
+```
 
 The argument type is needed for parsing and validation reasons.
 
@@ -842,7 +845,10 @@ is very limited.
 
 It should be noted that the signature for such a function is perhaps different to what one might
 naturally expect:
-   - `void <function>(const Arg args[], int num_args)`
+
+```c
+void <function>(const Arg args[], int num_args)
+```
 
 This means that there is a list of arguments and an integer indicating the number of arguments in
 this list. Arguments can then be referenced for example via `args[2].i` or be extracted from the
