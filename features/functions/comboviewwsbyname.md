@@ -16,6 +16,9 @@ If the mouse cursor is resting on the bar or is on another monitor then the sele
 be the last one that was enabled. I.e. `Super+7+9` would result in workspace 9 to be the selected
 one whereas `Super+9+7` would let workspace 7 have focus.
 
+If the user then does `Super+8` then the view will change to workspace 8. If the user runs `Super+8`
+a second time then the view will revert to the previous view, workspace 7 and 9 in this case.
+
 There are no external commands for this function.
 
 Back to [Functions](Functions) > [Workspace](Workspace).

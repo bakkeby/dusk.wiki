@@ -18,6 +18,9 @@ workspace of the currently selected client into view (see [viewselws](viewselws)
 The [gaps](Gaps) between workspaces will be twice that of the outer gaps as gaps are retained in
 this view.
 
+Triggering the keybinding a second time will bring the user back to the previously selected
+workspaces on the current monitor.
+
 External command:
 
 ```sh
