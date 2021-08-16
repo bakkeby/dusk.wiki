@@ -116,7 +116,7 @@ if the functionality is disabled.
 
 An window icon will be shown on the left of the window title if the application provides one.
 
-At the time of writing there is no option to turn this feature off.
+The display of icons can be enabled via the [WinTitleIcons](WinTitleIcons) functionality.
 
 The size of the icon is determined by the `ICONSIZE` macro in [config.h](Configuration#icon-size).
 

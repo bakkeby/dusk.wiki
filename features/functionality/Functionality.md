@@ -40,6 +40,7 @@ Here is the list of options:
 | [ColorEmoji](ColorEmoji) | Enables color emoji support (removes Xft workaround) | [Bar](Bar) |
 | [Status2DNoAlpha](Status2DNoAlpha) | Option to not use alpha when drawing status2d text | [Bar](Bar) |
 | [Systray](Systray) | Enables a systray in the bar | [Bar](Bar) |
+| [WinTitleIcons](WinTitleIcons) | Enables icons next to window titles in the bar | [Bar](Bar) |
 | [DecorationHints](DecorationHints) | Omit drawing the window border if the applications asks not to | [EWMH](EWMH) |
 | [ResizeHints](ResizeHints) | Respect size hints also when windows are tiled | [EWMH](EWMH) |
 | [FocusOnNetActive](FocusOnNetActive) | Allow windows demanding attention to receive focus automatically | [Focus](Focus) |
