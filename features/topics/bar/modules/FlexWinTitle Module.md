@@ -118,17 +118,15 @@ An window icon will be shown on the left of the window title if the application 
 
 The display of icons can be enabled via the [WinTitleIcons](WinTitleIcons) functionality.
 
-The size of the icon is determined by the `ICONSIZE` macro in [config.h](Configuration#icon-size).
+The size of the icon is determined by the `iconsize` variable in
+[config.h](Configuration#icon-size).
 
 ```c
-#define ICONSIZE 20    /* icon size */
-#define ICONSPACING 5  /* space between icon and title */
+static const int iconsize    = 16;  /* icon size */
+static const int iconspacing = 5;   /* space between icon and title */
 ```
 
-The spacing between the icon and the window title is determined by the `ICONSPACING` macro.
-
-The reason why these are macros instead of static const variables has to do with how the internal
-arrays used to store the icon is defined during compile time rather than at runtime.
+The spacing between the icon and the window title is determined by the `iconspacing` variable.
 
 ### Colours
 

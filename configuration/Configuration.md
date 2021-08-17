@@ -97,8 +97,8 @@ edge of the monitor if the [BarPadding](BarPadding) functionality is enabled.
 ### icon size
 
 ```c
-#define ICONSIZE 20    /* icon size */
-#define ICONSPACING 5  /* space between icon and title */
+static const int iconsize    = 16;  /* icon size */
+static const int iconspacing = 5;   /* space between icon and title */
 ```
 
 These define the window title icon size and the distance between the icon and the window title text.
