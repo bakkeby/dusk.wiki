@@ -212,13 +212,15 @@ Also refer to the [Button Bindings](Button_Bindings) page.
 **Signature**:
 
 ```c
-static int hover_<module>(Bar *bar, BarArg *a);
+static int hover_<module>(Bar *bar, BarArg *a, XMotionEvent *ev);
 ```
 
 This function is optional and can be `NULL` in the bar rules configuration.
 
-The hover function does not know the mouse coordinates of the hover event, but this can be derived
-based on the `a->x` and `a->y` combined with `bar->bx` and `bar->by` if need be.
+The `a->x` and `a->y` coordinates refer to the mouse position relative to the bar module.
+
+The XMotionEvent `ev->x` and `ev->y` coordinates are relative to the bar *window*. To get
+absolute mouse pointer coordinates take `bar->bx` and `bar->by` into account as well.
 
 This function will be triggered if a user hovers the mouse over the given module.
 
