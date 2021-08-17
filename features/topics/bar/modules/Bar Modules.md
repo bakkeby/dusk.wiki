@@ -35,9 +35,9 @@ The bar rules are checked in the order they are defined in the `barrules` array 
 
 ```c
 static const BarRule barrules[] = {
-	/* monitor bar scheme lpad rpad value alignment        sizefunc         drawfunc         clickfunc         name */
-	{ -1,      0,  0,     0,   5,   0,    BAR_ALIGN_LEFT,  size_workspaces, draw_workspaces, click_workspaces, "workspaces" },
-	{ 'A',     0,  0,     5,   5,   0,    BAR_ALIGN_RIGHT, size_systray,    draw_systray,    click_systray,    "systray" },
+	/* monitor bar scheme lpad rpad value alignment        sizefunc         drawfunc         clickfunc         hoverfunc         name */
+	{ -1,      0,  0,     0,   5,   0,    BAR_ALIGN_LEFT,  size_workspaces, draw_workspaces, click_workspaces, hover_workspaces, "workspaces" },
+	{ 'A',     0,  0,     5,   5,   0,    BAR_ALIGN_RIGHT, size_systray,    draw_systray,    click_systray,    NULL,             "systray" },
 	...
 };
 ```
@@ -46,9 +46,9 @@ If the bar index as well as the monitor matches that of the current bar then the
 
 Refer to the [Bar Rules](Bar_Rules) page for further setup details on this.
 
-A bar argument will be passed to the functions (`sizefunc`, `drawfunc`, `clickfunc`) that belong
-to the bar module and this argument will hold several values indicating where the module is to
-be drawn and how much space is available.
+A bar argument will be passed to the functions (`sizefunc`, `drawfunc`, `clickfunc`, `hoverfunc`)
+that belong to the bar module and this argument will hold several values indicating where the
+module is to be drawn and how much space is available.
 
 Here is the struct for said argument:
 
@@ -206,6 +206,23 @@ window title was clicked. Another example would be the workspace module setting 
 reference to the workspace that was clicked.
 
 Also refer to the [Button Bindings](Button_Bindings) page.
+
+### hoverfunc
+
+**Signature**:
+
+```c
+static int hover_<module>(Bar *bar, BarArg *a);
+```
+
+This function is optional and can be `NULL` in the bar rules configuration.
+
+The hover function does not know the mouse coordinates of the hover event, but this can be derived
+based on the `a->x` and `a->y` combined with `bar->bx` and `bar->by` if need be.
+
+This function will be triggered if a user hovers the mouse over the given module.
+
+For an example implementation refer to the [WorkspacePreview](WorkspacePreview) functionality.
 
 ---
 

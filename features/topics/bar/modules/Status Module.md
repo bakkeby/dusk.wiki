@@ -25,17 +25,17 @@ The status areas that are available are defined by these entries in the `barrule
 
 ```c
 static const BarRule barrules[] = {
-  /* monitor  bar scheme lpad rpad value  alignment        sizefunc     drawfunc     clickfunc     name */
+  /* monitor  bar scheme lpad rpad value  alignment        sizefunc     drawfunc     clickfunc     hoverfunc, name */
   ...
-  {  0,       0,  0,     10,  0,   0,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status0" },
-  {  0,       0,  0,     10,  0,   1,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status1" },
-  {  0,       0,  0,     10,  0,   2,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status2" },
-  {  0,       0,  0,     10,  0,   3,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status3" },
-  {  0,       0,  0,     10,  0,   4,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status4" },
-  {  0,       0,  0,     10,  0,   5,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status5" },
-  {  0,       0,  0,     10,  0,   6,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status6" },
-  {  0,       0,  0,     10,  0,   7,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status7" },
-  {  0,       0,  0,     10,  0,   8,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status8" },
+  {  0,       0,  0,     10,  0,   0,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status0" },
+  {  0,       0,  0,     10,  0,   1,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status1" },
+  {  0,       0,  0,     10,  0,   2,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status2" },
+  {  0,       0,  0,     10,  0,   3,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status3" },
+  {  0,       0,  0,     10,  0,   4,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status4" },
+  {  0,       0,  0,     10,  0,   5,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status5" },
+  {  0,       0,  0,     10,  0,   6,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status6" },
+  {  0,       0,  0,     10,  0,   7,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status7" },
+  {  0,       0,  0,     10,  0,   8,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, NULL,      "status8" },
   ...
   { 'A',      1,  0,     10,  10,  9,     BAR_ALIGN_RIGHT, size_status, draw_status, click_status, "status9" },
 ```

@@ -437,9 +437,9 @@ Refer to the [Bar](Bar) topic and the [Bar Placement](Bar_Placement) page.
 
 ```c
 static const BarRule barrules[] = {
-	/* monitor  bar    scheme   lpad rpad value  alignment               sizefunc                  drawfunc                 clickfunc                 name */
-	{ -1,       0,     0,       0,   5,   0,     BAR_ALIGN_LEFT,         size_workspaces,          draw_workspaces,         click_workspaces,         "workspaces" },
-	{ 'A',      0,     0,       5,   5,   0,     BAR_ALIGN_RIGHT,        size_systray,             draw_systray,            click_systray,            "systray" },
+	/* monitor  bar    scheme   lpad rpad value  alignment        sizefunc         drawfunc         clickfunc         hoverfunc         name */
+	{ -1,       0,     0,       0,   5,   0,     BAR_ALIGN_LEFT,  size_workspaces, draw_workspaces, click_workspaces, hover_workspaces, "workspaces" },
+	{ 'A',      0,     0,       5,   5,   0,     BAR_ALIGN_RIGHT, size_systray,    draw_systray,    click_systray,    NULL,             "systray" },
 	...
 };
 ```

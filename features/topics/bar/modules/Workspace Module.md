@@ -145,6 +145,11 @@ references.
 
 Also see the [Button Bindings](Button_Bindings) page.
 
+### Hover
+
+If the [WorkspacePreview](WorkspacePreview) functionality is enabled then hovering over occupied
+workspace icons will reveal a preview image of the given workspace.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
