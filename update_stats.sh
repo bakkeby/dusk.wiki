@@ -3,6 +3,12 @@
 SCRIPT_DIR=$(dirname $(readlink -f "$0"))
 cd "$SCRIPT_DIR"
 
+QUIET=0
+if [ "$1" = "--quiet" ]; then
+	QUIET=1
+fi
+
+
 NUM_MD=$(find . -name "*.md" -not -name "_*.md" | wc -l)
 NUM_OUTSTANDING=$(grep -rl Quotation . --exclude=*.sh --exclude-dir=".git" | wc -l)
 WORDS=$(find . -name "*.md" -print0 | xargs -0 cat | wc -w)
@@ -52,7 +58,9 @@ awk \
 	' Stats.md > _Stats.md
 
 if [ $? -eq 0 ]; then
-	echo "Updated Stats.md"
-	diff Stats.md _Stats.md
+	if [ ${QUIET} = 0 ]; then
+		echo "Updated Stats.md"
+		diff Stats.md _Stats.md
+	fi
 	mv _Stats.md Stats.md
 fi
