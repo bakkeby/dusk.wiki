@@ -1,5 +1,5 @@
-The term `Flag` in the context of dusk and dawn refers to features that can be enabled on a per
-window basis via client [rules](Client_Rules).
+The term `Flag` in the context of this window manager refers to features that can be enabled on a
+per window basis via client [rules](Client_Rules).
 
 The idea of flags stems from the many patches for that introduce new rule options, often storing a
 new value in the Client struct.

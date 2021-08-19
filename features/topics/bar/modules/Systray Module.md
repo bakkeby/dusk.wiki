@@ -31,7 +31,7 @@ Any handling of clicks on systray icons will be application specific.
 If you are using a compositor that renders shadows then it is recommended to avoid rendering
 shadows beneath the systray.
 
-The class hint for the systray for both dusk and dawn is simply "systray" and here is an example
+The class hint for the systray for the window manager is simply "systray" and here is an example
 configuration for picom:
 
 ```c

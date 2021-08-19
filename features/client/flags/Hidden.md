@@ -1,8 +1,8 @@
 A client that is `Hidden` is in a special "state" which means that it is not to be displayed along
 with other client on the same workspace.
 
-This is primarily a flag that is used internally within dusk / dawn, but the flag can also be set
-via client [rules](Client_Rules) if the intention is that the window should start as hidden.
+This is primarily a flag that is used internally within the window manager, but the flag can also
+be set via client [rules](Client_Rules) if the intention is that the window should start as hidden.
 
 In terms of dwm the [awesomebar](https://dwm.suckless.org/patches/awesomebar/) patch introduces
 support for hidden windows and allows users to hide and unhide windows by left clicking on the
@@ -13,9 +13,9 @@ minor side effect such as not being able to actually focus on hidden windows usi
 shortcuts (e.g. one could get dwm to select the hidden window, but the last terminal that had focus
 would still have an active cursor).
 
-To work around this and other few nitpicks the implementation within dusk / dawn is different in
-that hidden windows are simply moved out of view in the same way windows on inactive workspaces
-are moved out of view. A hidden client is considered as not being visible.
+To work around this and other few nitpicks the implementation within this window manager is
+different in that hidden windows are simply moved out of view in the same way windows on inactive
+workspaces are moved out of view. A hidden client is considered as not being visible.
 
 Notable features:
    - a client window can be hidden using the [showhideclient](showhideclient) function with the
