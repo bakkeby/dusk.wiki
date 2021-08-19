@@ -12,13 +12,13 @@ fi
 NUM_MD=$(find . -name "*.md" -not -name "_*.md" | wc -l)
 NUM_OUTSTANDING=$(grep -rl Quotation . --exclude=*.sh --exclude-dir=".git" | wc -l)
 WORDS=$(find . -name "*.md" -print0 | xargs -0 cat | wc -w)
-
-# echo "${NUM_OUTSTANDING} / ${NUM_MD} outstanding pages found"
+SIZE=$(du -hs . --exclude .git | cut -f1)
 
 awk \
 	-vWORDS="$WORDS"\
 	-vTOT="$NUM_MD"\
 	-vNUM="$NUM_OUTSTANDING"\
+	-vSIZE="$SIZE"\
 	-vDATE="$(date +%Y-%m-%d\ %H:%M:%S)"\
 	'
 	BEGIN {
@@ -40,6 +40,7 @@ awk \
 		print $0
 		print "````"
 		printf "Total number of words: %d\n", WORDS
+		printf "Size: %s\n", SIZE
 		printf "Last tallied: %s\n", DATE
 		print "````"
 		do_print=0
