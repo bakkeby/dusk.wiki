@@ -22,6 +22,7 @@ typedef struct {
 	const char *floatpos;
 	const char scratchkey;
 	const char *workspace;
+	int resume;
 } Rule;
 ```
 
@@ -35,9 +36,9 @@ The first option is to include all the fields when creating the rules, e.g.
 
 ```c
 static const Rule clientrules[] = {
-	// class      role      instance  title  wintype  opacity   flags   floatpos   scratchkey   workspace
-	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "4"        },
-	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "9"        },
+	// class      role      instance  title  wintype  opacity   flags   floatpos   scratchkey   workspace   resume
+	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "4"         0 },
+	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "9"         0 },
 	...
 ```
 
@@ -160,6 +161,22 @@ scratchpad. Refer to the [Scratchpads](Scratchpads) topic for more information o
 The `workspace` attribute specifies which workspace the window is to start on and is matched based
 on the workspace *name*. Refer to the [wsrules](Configuration#wsrules) configuration and the
 [Workspaces](Workspaces) topic for more details.
+
+## Resume
+
+By default the first rule to match a window is the rule that applies for the client.
+
+Optionally `.resume = 1` can be added to a rule to allow for other rules that matches the window to
+be applied as well.
+
+Note that in the case that two rules matches the window then the outcome will be a combination of
+those two rules.
+
+Attribute fields of the last rule will take precedence if they are set except for the `flags`
+attribute which will result in a union of the two rules. What this means is that if the first rule
+say that the client is floating then the second rule can't override that.
+
+The practical use cases for this is very limited.
 
 ---
 
