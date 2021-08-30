@@ -5,7 +5,7 @@ It is entirely optional and is not included in the default configuration. The sc
 
 Here is a demonstration holding down `Super+Alt` and right-clicking on a client window:
 
-![clientmenu.jpg](features/functions/toggleflag/clientmenu.jpg)
+![clientmenu.jpg](features/functions/toggleclientflag/clientmenu.jpg)
 
 ## Setup
 
@@ -75,7 +75,7 @@ bind_clientmenu() {
 
         {
             gsub(/^  |"|,/, "");
-            print "#INDENT#" $1 ": " $2 "\t#IPCCMD# run_command toggleflag " $1
+            print "#INDENT#" $1 ": " $2 "\t#IPCCMD# run_command toggleclientflag " $1
         }
     ' | sed -e "s/#INDENT#/$1/" -e "s/#IPCCMD#/${IPCCMD}/"
 }
@@ -93,4 +93,4 @@ selected monitor.
 Then further details for the client are pulled out and a menu is formatted based on the flags
 returned.
 
-Back to [Functions](Functions) > [toggleflag](toggleflag).
+Back to [Functions](Functions) > [toggleclientflag](toggleclientflag).

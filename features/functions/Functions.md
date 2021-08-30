@@ -35,7 +35,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
 | [Bar](Bar) | [setstatus](setstatus) | Used externally to set custom statuses |
 | [Bar](Bar) | [statusclick](statusclick) | Handles button clicks for statuses on the bar |
-| [Flags](Flags) | [toggleflag](toggleflag) | Manually toggle client flags for testing purposes |
+| [Flags](Flags) | [toggleclientflag](toggleclientflag) | Manually toggle client flags for testing purposes |
 | [Floating](Floating) | [floatpos](floatpos) | Used to control the size and position of floating windows |
 | [Floating](Floating) | [movemouse](movemouse) | Move floating windows around using the mouse |
 | [Floating](Floating) | [moveorplace](moveorplace) | Move or place the window depending on whether it is floating or not |

@@ -21,7 +21,7 @@ static const Rule clientrules[] = {
 
 ```
 
-Client flags can also be changed externally using the [toggleflag](toggleflag) function.
+Client flags can also be changed externally using the [toggleclientflag](toggleclientflag) function.
 
 Below is the list of available flags:
 
