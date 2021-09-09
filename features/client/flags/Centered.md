@@ -31,6 +31,10 @@ a [floatpos](floatpos) rule like this:
 .floatpos = "50% 50%"
 ```
 
+If a rule includes `Centered` flag, but does not include the [Floating](Floating_(flag)) flag (i.e.
+the window will start as tiled), then the centered position will be saved and will come into effect
+when floating layout is used or [togglefloating](togglefloating) is applied.
+
 As per the default configuration the following window types are by default both centered and
 floating:
    - dialog

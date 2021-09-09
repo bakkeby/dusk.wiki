@@ -36,6 +36,10 @@ As a practical example the string of `"50% 50% 800W 800H"` would place the windo
 the workspace and resize it to 800x800 pixels. More precisely the string is saying to center
 the window on both the x and the y axis and specifying a *fixed* height and width of 800 pixels.
 
+If a rule includes floatpos attribute, but does not include the [Floating](Floating_(flag)) flag
+(i.e. the window will start as tiled), then the float position will be saved and will come into
+effect when floating layout is used or [togglefloating](togglefloating) is applied.
+
 ### Coordinates char meaning
 
 * `A` - absolute position in the drawable area (this spans all monitors)
