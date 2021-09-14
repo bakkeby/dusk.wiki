@@ -327,6 +327,9 @@ instead of `size` in the font string.
 
 Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable coloured emoji in the bar.
 
+Refer to the fontconfig page for details when it comes to system configuration:
+* https://freedesktop.org/software/fontconfig/fontconfig-user.html
+
 ### colour variables
 
 ```c
