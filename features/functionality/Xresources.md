@@ -16,8 +16,8 @@ on which of the two window managers is used.
 | SchemeTitleNorm        | titlenormfgcolor       | titlenormbgcolor       | titlenormbordercolor   |
 | SchemeTitleSel         | titleselfgcolor        | titleselbgcolor        | titleselbordercolor    |
 | SchemeWsNorm           | wsnormfgcolor          | wsnormbgcolor          |                        |
-| SchemeWsVisible        | wsvisbgcolor           | wsselfgcolor           |                        |
-| SchemeWsSel            | wsselfgcolor           | wsselfgcolor           |                        |
+| SchemeWsVisible        | wsvisfgcolor           | wsvisbgcolor           |                        |
+| SchemeWsSel            | wsselfgcolor           | wsselbgcolor           |                        |
 | SchemeWsOcc            | wsoccfgcolor           | wsoccbgcolor           |                        |
 | SchemeHidNorm          | hidnormfgcolor         | hidnormbgcolor         | hidnormbordercolor     |
 | SchemeHidSel           | hidselfgcolor          | hidselbgcolor          | hidselbordercolor      |
@@ -38,8 +38,8 @@ on which of the two window managers is used.
 | SchemeFlexActDWDLC     |                        | normDWDLCbgcolor       |                        |
 | SchemeFlexActSPRL      |                        | normSPRLbgcolor        |                        |
 | SchemeFlexActSPRLC     |                        | normSPRLCbgcolor       |                        |
-| SchemeFlexActTTMI      |                        | normSTTMIbgcolor       |                        |
-| SchemeFlexActTTMIC     |                        | normSTTMICbgcolor      |                        |
+| SchemeFlexActTTMI      |                        | normTTMIbgcolor        |                        |
+| SchemeFlexActTTMIC     |                        | normTTMICbgcolor       |                        |
 | SchemeFlexActFloat     |                        | normfloatbgcolor       |                        |
 | SchemeFlexInaTTB       |                        | actTTBbgcolor          |                        |
 | SchemeFlexInaLTR       |                        | actLTRbgcolor          |                        |
