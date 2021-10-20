@@ -120,6 +120,11 @@ if you are using more than one theme, e.g.
 
 [![dusk_gruvbox_theme.jpg](features/functionality/Xresources/dusk_gruvbox_theme.jpg)](https://gist.github.com/bakkeby/36990dc4d02a3b30a66e09bab815f2be)
 
+#### Dracula theme
+
+[![dusk_dracula_theme.jpg](features/functionality/Xresources/dusk_dracula_theme.jpg)](https://gist.github.com/bakkeby/dc8ab85a76bd7629e39195f7470fa56e)
+
+
 ---
 
 For general information about Xresources refer to:
