@@ -101,6 +101,23 @@ Here is the list of resources read and their corresponding status2d markup:
 
 X resources can also be reloaded during runtime by using the [xrdb](xrdb) function.
 
+---
+
+### Example setup
+
+Note that you can use `#include` in your .Xresources file which will make it easier to maintain
+if you are using more than one theme, e.g.
+
+```c
+#include "/path/to/theme.txt"
+```
+
+#### Nord Theme
+
+[![dusk_nord_theme.jpg](features/functionality/Xresources/dusk_nord_theme.jpg)](https://gist.github.com/bakkeby/2a6359ab18ca3141da371bad82a6345a)
+
+---
+
 For general information about Xresources refer to:
    - https://wiki.archlinux.org/title/X_resources
 
