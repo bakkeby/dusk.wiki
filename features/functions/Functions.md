@@ -7,7 +7,8 @@ Not all functions have default keybindings, but these can be added in the `keys`
 of the [config.h](Configuration) file if need be. Alternatively such functions can be called by
 external commands.
 
-In general external commands are triggered with the `run_command` subcommand like this:
+Not _all_ functions can be called by external commands, but for functions where this is supported
+they are generally triggered with the `run_command` subcommand like this:
 
 ```sh
 $ duskc run_command <function> <?arg?>
