@@ -124,6 +124,10 @@ if you are using more than one theme, e.g.
 
 [![dusk_dracula_theme.jpg](features/functionality/Xresources/dusk_dracula_theme.jpg)](https://gist.github.com/bakkeby/dc8ab85a76bd7629e39195f7470fa56e)
 
+#### dwm theme
+
+[![dusk_dwm_theme.jpg](features/functionality/Xresources/dusk_dwm_theme.jpg)](https://gist.github.com/bakkeby/63eaec4652a302efb0eeff709c220b15)
+
 
 ---
 
