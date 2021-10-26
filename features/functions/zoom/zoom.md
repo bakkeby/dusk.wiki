@@ -1,6 +1,6 @@
 | Function      | Expected argument     | Default keybinding         |
 |---------------|-----------------------|----------------------------|
-| zoom          | N/A                   | `Super+Alt+m`              |
+| zoom          | N/A                   | `Super+n`                  |
 
 The `zoom` function moves the currently selected client to become the new master.
 
