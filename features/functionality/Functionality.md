@@ -34,6 +34,7 @@ Here is the list of options:
 |-----------------|---------------|----------------|
 | [AltWorkspaceIcons](AltWorkspaceIcons) | Show workspace names instead of icons | [Bar](Bar) |
 | [BarActiveGroupBorderColor](BarActiveGroupBorderColor) | Use border color of the active window group for the bar | [Bar](Bar) |
+| [BarMasterGroupBorderColor](BarMasterGroupBorderColor) | Use border color of the master window group for the bar | [Bar](Bar) |
 | [BarBorder](BarBorder) | Draw a border around the bar | [Bar](Bar) |
 | [BarPadding](BarPadding) | Enables bar padding (adds space between the monitor edge and bar) | [Bar](Bar) |
 | [CenteredWindowName](CenteredWindowName) | Center the window name in the bar | [Bar](Bar) |

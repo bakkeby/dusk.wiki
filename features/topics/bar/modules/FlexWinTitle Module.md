@@ -87,6 +87,12 @@ If the [BarActiveGroupBorderColor](BarActiveGroupBorderColor) functionality is e
 colour of the bar separator will be the same as that of the currently active area, which means that
 the colour may change when focus moves between master and stack areas.
 
+If the [BarMasterGroupBorderColor](BarMasterGroupBorderColor) functionality is enabled then the
+colour of the bar separator will be the same as the master group of the current layout.
+
+If both functionalities are disabled then the bar separator colour will be that of the
+`SchemeTitleNorm` colour scheme.
+
 ### Indicators
 
 The indicator for floating windows can be controlled by the `tiledindicatortype` and

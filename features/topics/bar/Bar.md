@@ -84,6 +84,7 @@ Here is a list of functionality that are related to the bar itself or individual
 |-----------------|---------------|
 | [AltWorkspaceIcons](AltWorkspaceIcons) | Show workspace names instead of icons |
 | [BarActiveGroupBorderColor](BarActiveGroupBorderColor) | Use border color of the active window group for the bar |
+| [BarMasterGroupBorderColor](BarMasterGroupBorderColor) | Use border color of the master window group for the bar |
 | [BarBorder](BarBorder) | Draw a border around the bar |
 | [BarPadding](BarPadding) | Enables bar padding (adds space between the monitor edge and bar) |
 | [CenteredWindowName](CenteredWindowName) | Center the window name in the bar |

@@ -10,6 +10,12 @@ If the [BarActiveGroupBorderColor](BarActiveGroupBorderColor) functionality is e
 colour of the bar border will be the same as that of the currently active area, which means that
 the colour may change when focus moves between master and stack areas.
 
+If the [BarMasterGroupBorderColor](BarMasterGroupBorderColor) functionality is enabled then the
+colour of the bar border will be the same as the master group of the current layout.
+
+If both of the above is disabled then the bar border colour will be that of the `SchemeTitleNorm`
+colour scheme.
+
 If the `BarBorder` functionality is turned off then the bar is drawn without the border.
 
 ![BarBorder_off.jpg](features/functionality/BarBorder_off.jpg)
