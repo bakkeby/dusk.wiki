@@ -25,60 +25,59 @@ on which of the two window managers is used.
 | SchemeMarked           | markedfgcolor          | markedbgcolor          | markedbordercolor      |
 | SchemeScratchNorm      | scratchnormcolor       | scratchnormbgcolor     | scratchnormbordercolor |
 | SchemeScratchSel       | scratchselcolor        | scratchselbgcolor      | scratchselbordercolor  |
-| SchemeFlexActTTB       |                        | normTTBbgcolor         |                        |
-| SchemeFlexActLTR       |                        | normLTRbgcolor         |                        |
-| SchemeFlexActMONO      |                        | normMONObgcolor        |                        |
-| SchemeFlexActGRID      |                        | normGRIDbgcolor        |                        |
-| SchemeFlexActGRIDC     |                        | normGRIDCbgcolor       |                        |
-| SchemeFlexActGRD1      |                        | normGRD1bgcolor        |                        |
-| SchemeFlexActGRD2      |                        | normGRD2bgcolor        |                        |
-| SchemeFlexActGRDM      |                        | normGRDMbgcolor        |                        |
-| SchemeFlexActHGRD      |                        | normHGRDbgcolor        |                        |
-| SchemeFlexActDWDL      |                        | normDWDLbgcolor        |                        |
-| SchemeFlexActDWDLC     |                        | normDWDLCbgcolor       |                        |
-| SchemeFlexActSPRL      |                        | normSPRLbgcolor        |                        |
-| SchemeFlexActSPRLC     |                        | normSPRLCbgcolor       |                        |
-| SchemeFlexActTTMI      |                        | normTTMIbgcolor        |                        |
-| SchemeFlexActTTMIC     |                        | normTTMICbgcolor       |                        |
-| SchemeFlexActFloat     |                        | normfloatbgcolor       |                        |
-| SchemeFlexInaTTB       |                        | actTTBbgcolor          |                        |
-| SchemeFlexInaLTR       |                        | actLTRbgcolor          |                        |
-| SchemeFlexInaMONO      |                        | actMONObgcolor         |                        |
-| SchemeFlexInaGRID      |                        | actGRIDbgcolor         |                        |
-| SchemeFlexInaGRIDC     |                        | actGRICDbgcolor        |                        |
-| SchemeFlexInaGRD1      |                        | actGRD1bgcolor         |                        |
-| SchemeFlexInaGRD2      |                        | actGRD2bgcolor         |                        |
-| SchemeFlexInaGRDM      |                        | actGRDMbgcolor         |                        |
-| SchemeFlexInaHGRD      |                        | actHGRDbgcolor         |                        |
-| SchemeFlexInaDWDL      |                        | actDWDLbgcolor         |                        |
-| SchemeFlexInaDWDLC     |                        | actDWDCLbgcolor        |                        |
-| SchemeFlexInaSPRL      |                        | actSPRLbgcolor         |                        |
-| SchemeFlexInaSPRLC     |                        | actSPRCLbgcolor        |                        |
-| SchemeFlexInaTTMI      |                        | actTTMILbgcolor        |                        |
-| SchemeFlexInaTTMIC     |                        | actTTMICLbgcolor       |                        |
-| SchemeFlexInaFloat     |                        | actfloatbgcolor        |                        |
-| SchemeFlexSelTTB       |                        | selTTBbgcolor          |                        |
-| SchemeFlexSelLTR       |                        | selLTRbgcolor          |                        |
-| SchemeFlexSelMONO      |                        | selMONObgcolor         |                        |
-| SchemeFlexSelGRID      |                        | selGRIDbgcolor         |                        |
-| SchemeFlexSelGRIDC     |                        | selGRICDbgcolor        |                        |
-| SchemeFlexSelGRD1      |                        | selGRD1bgcolor         |                        |
-| SchemeFlexSelGRD2      |                        | selGRD2bgcolor         |                        |
-| SchemeFlexSelGRDM      |                        | selGRDMbgcolor         |                        |
-| SchemeFlexSelHGRD      |                        | selHGRDbgcolor         |                        |
-| SchemeFlexSelDWDL      |                        | selDWDLbgcolor         |                        |
-| SchemeFlexSelDWDLC     |                        | selDWDCLbgcolor        |                        |
-| SchemeFlexSelSPRL      |                        | selSPRLbgcolor         |                        |
-| SchemeFlexSelSPRLC     |                        | selSPRCLbgcolor        |                        |
-| SchemeFlexSelTTMI      |                        | selTTMILbgcolor        |                        |
-| SchemeFlexSelTTMIC     |                        | selTTMICLbgcolor       |                        |
-| SchemeFlexSelFloat     |                        | selfloatbgcolor        |                        |
+| SchemeFlexInaTTB       | normTTBfgcolor         | normTTBbgcolor         |                        |
+| SchemeFlexInaLTR       | normLTRfgcolor         | normLTRbgcolor         |                        |
+| SchemeFlexInaMONO      | normMONOfgcolor        | normMONObgcolor        |                        |
+| SchemeFlexInaGRID      | normGRIDfgcolor        | normGRIDbgcolor        |                        |
+| SchemeFlexInaGRIDC     | normGRIDCfgcolor       | normGRIDCbgcolor       |                        |
+| SchemeFlexInaGRD1      | normGRD1fgcolor        | normGRD1bgcolor        |                        |
+| SchemeFlexInaGRD2      | normGRD2fgcolor        | normGRD2bgcolor        |                        |
+| SchemeFlexInaGRDM      | normGRDMfgcolor        | normGRDMbgcolor        |                        |
+| SchemeFlexInaHGRD      | normHGRDfgcolor        | normHGRDbgcolor        |                        |
+| SchemeFlexInaDWDL      | normDWDLfgcolor        | normDWDLbgcolor        |                        |
+| SchemeFlexInaDWDLC     | normDWDLCfgcolor       | normDWDLCbgcolor       |                        |
+| SchemeFlexInaSPRL      | normSPRLfgcolor        | normSPRLbgcolor        |                        |
+| SchemeFlexInaSPRLC     | normSPRLCfgcolor       | normSPRLCbgcolor       |                        |
+| SchemeFlexInaTTMI      | normTTMIfgcolor        | normTTMIbgcolor        |                        |
+| SchemeFlexInaTTMIC     | normTTMICfgcolor       | normTTMICbgcolor       |                        |
+| SchemeFlexInaFloat     | normFloatfgcolor       | normFloatbgcolor       |                        |
+| SchemeFlexActTTB       | actTTBfgcolor          | actTTBbgcolor          |                        |
+| SchemeFlexActLTR       | actLTRfgcolor          | actLTRbgcolor          |                        |
+| SchemeFlexActMONO      | actMONOfgcolor         | actMONObgcolor         |                        |
+| SchemeFlexActGRID      | actGRIDfgcolor         | actGRIDbgcolor         |                        |
+| SchemeFlexActGRIDC     | actGRIDCfgcolor        | actGRIDCbgcolor        |                        |
+| SchemeFlexActGRD1      | actGRD1fgcolor         | actGRD1bgcolor         |                        |
+| SchemeFlexActGRD2      | actGRD2fgcolor         | actGRD2bgcolor         |                        |
+| SchemeFlexActGRDM      | actGRDMfgcolor         | actGRDMbgcolor         |                        |
+| SchemeFlexActHGRD      | actHGRDfgcolor         | actHGRDbgcolor         |                        |
+| SchemeFlexActDWDL      | actDWDLfgcolor         | actDWDLbgcolor         |                        |
+| SchemeFlexActDWDLC     | actDWDLCfgcolor        | actDWDLCbgcolor        |                        |
+| SchemeFlexActSPRL      | actSPRLfgcolor         | actSPRLbgcolor         |                        |
+| SchemeFlexActSPRLC     | actSPRLCfgcolor        | actSPRLCbgcolor        |                        |
+| SchemeFlexActTTMI      | actTTMIfgcolor         | actTTMIbgcolor         |                        |
+| SchemeFlexActTTMIC     | actTTMICfgcolor        | actTTMICbgcolor        |                        |
+| SchemeFlexActFloat     | actFloatfgcolor        | actFloatbgcolor        |                        |
+| SchemeFlexSelTTB       | selTTBfgcolor          | selTTBbgcolor          |                        |
+| SchemeFlexSelLTR       | selLTRfgcolor          | selLTRbgcolor          |                        |
+| SchemeFlexSelMONO      | selMONOfgcolor         | selMONObgcolor         |                        |
+| SchemeFlexSelGRID      | selGRIDfgcolor         | selGRIDbgcolor         |                        |
+| SchemeFlexSelGRIDC     | selGRIDCfgcolor        | selGRIDCbgcolor        |                        |
+| SchemeFlexSelGRD1      | selGRD1fgcolor         | selGRD1bgcolor         |                        |
+| SchemeFlexSelGRD2      | selGRD2fgcolor         | selGRD2bgcolor         |                        |
+| SchemeFlexSelGRDM      | selGRDMfgcolor         | selGRDMbgcolor         |                        |
+| SchemeFlexSelHGRD      | selHGRDfgcolor         | selHGRDbgcolor         |                        |
+| SchemeFlexSelDWDL      | selDWDLfgcolor         | selDWDLbgcolor         |                        |
+| SchemeFlexSelDWDLC     | selDWDLCfgcolor        | selDWDLCbgcolor        |                        |
+| SchemeFlexSelSPRL      | selSPRLfgcolor         | selSPRLbgcolor         |                        |
+| SchemeFlexSelSPRLC     | selSPRLCfgcolor        | selSPRLCbgcolor        |                        |
+| SchemeFlexSelTTMI      | selTTMIfgcolor         | selTTMIbgcolor         |                        |
+| SchemeFlexSelTTMIC     | selTTMICfgcolor        | selTTMICbgcolor        |                        |
+| SchemeFlexSelFloat     | selFloatfgcolor        | selFloatbgcolor        |                        |
 
 Additionally basic terminal colors are read and used by the [status2d](status2d) functionality when
 the `C` or `B` markup symbols are used.
 
 Here is the list of resources read and their corresponding status2d markup:
-
 
 | \<terminal color\> | set foreground   | set background  |
 |--------------------|------------------|-----------------|
