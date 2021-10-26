@@ -40,7 +40,7 @@ on which of the two window managers is used.
 | SchemeFlexInaSPRLC     | normSPRLCfgcolor       | normSPRLCbgcolor       |                        |
 | SchemeFlexInaTTMI      | normTTMIfgcolor        | normTTMIbgcolor        |                        |
 | SchemeFlexInaTTMIC     | normTTMICfgcolor       | normTTMICbgcolor       |                        |
-| SchemeFlexInaFloat     | normFloatfgcolor       | normFloatbgcolor       |                        |
+| SchemeFlexInaFloat     | normfloatfgcolor       | normfloatbgcolor       |                        |
 | SchemeFlexActTTB       | actTTBfgcolor          | actTTBbgcolor          |                        |
 | SchemeFlexActLTR       | actLTRfgcolor          | actLTRbgcolor          |                        |
 | SchemeFlexActMONO      | actMONOfgcolor         | actMONObgcolor         |                        |
@@ -56,7 +56,7 @@ on which of the two window managers is used.
 | SchemeFlexActSPRLC     | actSPRLCfgcolor        | actSPRLCbgcolor        |                        |
 | SchemeFlexActTTMI      | actTTMIfgcolor         | actTTMIbgcolor         |                        |
 | SchemeFlexActTTMIC     | actTTMICfgcolor        | actTTMICbgcolor        |                        |
-| SchemeFlexActFloat     | actFloatfgcolor        | actFloatbgcolor        |                        |
+| SchemeFlexActFloat     | actfloatfgcolor        | actfloatbgcolor        |                        |
 | SchemeFlexSelTTB       | selTTBfgcolor          | selTTBbgcolor          |                        |
 | SchemeFlexSelLTR       | selLTRfgcolor          | selLTRbgcolor          |                        |
 | SchemeFlexSelMONO      | selMONOfgcolor         | selMONObgcolor         |                        |
@@ -72,7 +72,7 @@ on which of the two window managers is used.
 | SchemeFlexSelSPRLC     | selSPRLCfgcolor        | selSPRLCbgcolor        |                        |
 | SchemeFlexSelTTMI      | selTTMIfgcolor         | selTTMIbgcolor         |                        |
 | SchemeFlexSelTTMIC     | selTTMICfgcolor        | selTTMICbgcolor        |                        |
-| SchemeFlexSelFloat     | selFloatfgcolor        | selFloatbgcolor        |                        |
+| SchemeFlexSelFloat     | selfloatfgcolor        | selfloatbgcolor        |                        |
 
 Additionally basic terminal colors are read and used by the [status2d](status2d) functionality when
 the `C` or `B` markup symbols are used.
