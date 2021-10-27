@@ -79,24 +79,24 @@ the `C` or `B` markup symbols are used.
 
 Here is the list of resources read and their corresponding status2d markup:
 
-| \<terminal color\> | set foreground   | set background  |
-|--------------------|------------------|-----------------|
-| color0             | ^C0^             | ^B0^            |
-| color1             | ^C1^             | ^B1^            |
-| color2             | ^C2^             | ^B2^            |
-| color3             | ^C3^             | ^B3^            |
-| color4             | ^C4^             | ^B4^            |
-| color5             | ^C5^             | ^B5^            |
-| color6             | ^C6^             | ^B6^            |
-| color7             | ^C7^             | ^B7^            |
-| color8             | ^C8^             | ^B8^            |
-| color9             | ^C9^             | ^B9^            |
-| color10            | ^C10^            | ^B10^           |
-| color11            | ^C11^            | ^B11^           |
-| color12            | ^C12^            | ^B12^           |
-| color13            | ^C13^            | ^B13^           |
-| color14            | ^C14^            | ^B14^           |
-| color15            | ^C15^            | ^B15^           |
+| dusk.\<terminal color\> | set foreground   | set background  |
+|-------------------------|------------------|-----------------|
+| color0                  | ^C0^             | ^B0^            |
+| color1                  | ^C1^             | ^B1^            |
+| color2                  | ^C2^             | ^B2^            |
+| color3                  | ^C3^             | ^B3^            |
+| color4                  | ^C4^             | ^B4^            |
+| color5                  | ^C5^             | ^B5^            |
+| color6                  | ^C6^             | ^B6^            |
+| color7                  | ^C7^             | ^B7^            |
+| color8                  | ^C8^             | ^B8^            |
+| color9                  | ^C9^             | ^B9^            |
+| color10                 | ^C10^            | ^B10^           |
+| color11                 | ^C11^            | ^B11^           |
+| color12                 | ^C12^            | ^B12^           |
+| color13                 | ^C13^            | ^B13^           |
+| color14                 | ^C14^            | ^B14^           |
+| color15                 | ^C15^            | ^B15^           |
 
 X resources can also be reloaded during runtime by using the [xrdb](xrdb) function.
 
