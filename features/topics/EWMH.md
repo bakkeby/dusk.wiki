@@ -361,6 +361,15 @@ This is what makes the maximise button in GTK applications work.
 If the client window is already in a maximized state when receiving this message then the window
 will revert back to what it was previous to being maximised.
 
+
+## \_NET\_WM\_STATE\_SKIP\_TASKBAR
+
+This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client
+window.
+
+A client receiving this will get the [SkipTaskbar](SkipTaskbar) flag set which prevents the client
+window title from being shown in the bar.
+
 ## \_NET\_WM\_STATE\_STAYS\_ON\_TOP
 
 This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client

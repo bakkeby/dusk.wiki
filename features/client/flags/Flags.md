@@ -41,6 +41,7 @@ Below is the list of available flags:
 | [IgnoreMinimumSizeHints](IgnoreMinimumSizeHints) | While respecting size hints in general ignore the minimum size restrictions to avoid overlapping windows | [EWMH](EWMH) |
 | [IgnoreDecorationHints](IgnoreDecorationHints) | Ignore decoration hints for client | [EWMH](EWMH) |
 | [RespectSizeHints](RespectSizeHints) | Respect size hints for this client when ResizeHints is globally disabled | [EWMH](EWMH) |
+| [SkipTaskbar](SkipTaskbar) | Prevents the client window title from being shown in the bar | [EWMH](EWMH) |
 | [AlwaysOnTop](AlwaysOnTop) | Client window is intended to always display on top (even above floating windows) | [Floating](Floating) |
 | [Floating](Floating_(flag)) | The client is floating (i.e. not tiled) | [Floating](Floating) |
 | [FullScreen](FullScreen_(flag)) | Indicates that the client is in fullscreen mode | [Fullscreen](Fullscreen) |
