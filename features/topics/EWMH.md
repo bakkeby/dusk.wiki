@@ -217,7 +217,7 @@ manager supports.
 _NET_SUPPORTED(ATOM) = _NET_ACTIVE_WINDOW, _NET_CLIENT_LIST, _NET_CLIENT_LIST_STACKING, _NET_CLOSE_WINDOW,
 _NET_CURRENT_DESKTOP, _NET_DESKTOP_NAMES, _NET_DESKTOP_VIEWPORT, _NET_NUMBER_OF_DESKTOPS, _NET_SUPPORTED,
 _NET_SYSTEM_TRAY_S0, _NET_SYSTEM_TRAY_OPCODE, _NET_SYSTEM_TRAY_ORIENTATION, _NET_SYSTEM_TRAY_ORIENTATION_HORZ,
-_NET_SYSTEM_TRAY_VISUAL, _NET_WM_ALLOWED_ACTIONS, _NET_SUPPORTING_WM_CHECK, _NET_WM_DEMANDS_ATTENTION,
+_NET_SYSTEM_TRAY_VISUAL, _NET_WM_ALLOWED_ACTIONS, _NET_SUPPORTING_WM_CHECK, _NET_WM_STATE_DEMANDS_ATTENTION,
 _NET_WM_DESKTOP, _NET_WM_FULL_PLACEMENT, _NET_WM_STATE_FULLSCREEN, _NET_WM_ICON, _NET_WM_NAME, _NET_WM_STATE,
 WM_COLORMAP_WINDOWS, _NET_WM_STATE_MAXIMIZED_VERT, _NET_WM_STATE_MAXIMIZED_HORZ, _NET_WM_STATE_STAYS_ON_TOP,
 _NET_WM_STATE_STICKY, _NET_WM_WINDOW_OPACITY, _NET_WM_WINDOW_TYPE, _NET_WM_WINDOW_TYPE_DOCK,
@@ -283,13 +283,6 @@ _NET_SUPPORTING_WM_CHECK(WINDOW): window id # 0x60002b
 
 Refer to https://specifications.freedesktop.org/wm-spec/1.4/ar01s03.html.
 
-## \_NET\_WM\_DEMANDS\_ATTENTION
-
-This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client
-window.
-
-A client receiving this will be marked as [urgent](Urgent).
-
 ## \_NET\_WM\_DESKTOP
 
 This is a property that the window manager sets on client windows to indicate which workspace they
@@ -323,6 +316,13 @@ This is property that windows use to provide the desired icon for display purpos
 If the atom is received via a property notification then the icon for the client will be updated.
 
 Refer to the [FlexWinTitle](FlexWinTitle_Module#icons) bar module for more details.
+
+## \_NET\_WM\_STATE\_DEMANDS\_ATTENTION
+
+This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client
+window.
+
+A client receiving this will be marked as [urgent](Urgent).
 
 ## \_NET\_WM\_STATE\_MAXIMIZED\_VERT
 
