@@ -54,6 +54,9 @@ colour schemes for floating windows.
 | SchemeFlexInaFloat     | Floating window is on an inactive workspace area                        |
 | SchemeFlexSelFloat     | The floating window is selected                                         |
 
+
+TODO fix the above ^^^^
+
 Also refer to the [Xresources](Xresources) page.
 
 ---

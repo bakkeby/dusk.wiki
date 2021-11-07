@@ -42,10 +42,10 @@ such as whether the client is tiled or floating.
 The module piggy-backs on the [FlexWinTitle](FlexWinTitle_Module) module hence it uses the Flex
 colour schemes for floating windows.
 
-| Colour Scheme          | Description                                                             |
-|------------------------|-------------------------------------------------------------------------|
-| SchemeHidNorm          | The window is hidden                                                    |
-| SchemeHidSel           | The window is hidden, but selected                                      |
+| Colour Scheme                  | Description                                                     |
+|--------------------------------|-----------------------------------------------------------------|
+| [SchemeHidNorm](SchemeHidNorm) | The window is hidden                                            |
+| [SchemeHidSel](SchemeHidSel)   | The window is hidden, but selected                              |
 
 The `SchemeHidSel` scheme is a special case to highlight clients that are hidden but are still
 selected using keyboard shortcuts. Refer to the [focusstack](focusstack) function for more on this.

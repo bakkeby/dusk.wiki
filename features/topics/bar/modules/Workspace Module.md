@@ -102,20 +102,20 @@ There are a total of five colour schemes that may be used for the workspace modu
 
 These are, in order of preference:
 
-| Colour Scheme          | Description                                                             |
-|------------------------|-------------------------------------------------------------------------|
-| SchemeWsSel            | Used when the workspace is selected (active)                            |
-| SchemeWsVisible        | Used when the workspace is visible (i.e. selected, but not active)      |
-| SchemeUrg              | Used when a client on the workspace has the urgency bit set             |
-| SchemeWsOcc            | Used when the workspace is occupied by clients                          |
-| SchemeWsNorm           | Optional default colour scheme                                          |
+| Colour Scheme                      | Description                                                             |
+|------------------------------------|-------------------------------------------------------------------------|
+| [SchemeWsSel](SchemeWsSel)         | Used when the workspace is selected (active)                            |
+| [SchemeWsVisible](SchemeWsVisible) | Used when the workspace is visible (i.e. selected, but not active)      |
+| [SchemeUrg](SchemeUrg)             | Used when a client on the workspace has the urgency bit set             |
+| [SchemeWsOcc](SchemeWsOcc)         | Used when the workspace is occupied by clients                          |
+| [SchemeWsNorm](SchemeWsNorm)       | Optional default colour scheme                                          |
 
 Some clarifications. The `SchemeWsVisible` colour scheme is used when viewing multiple workspaces
 simultaneously on one monitor.
 
-The `SchemeWsNorm` scheme is actually not used by default, but can be set as the `scheme` value
-for the workspace module in the `barrules` array. The scheme defaults to `0` which is the first
-element listed for the colour scheme enum in dusk.c, namely `SchemeNorm`.
+The `SchemeWsNorm` scheme is actually not referenced internally directly, but is set as the `scheme`
+value  for the workspace module in the `barrules` array. The scheme defaults to `4` which is the
+fifth element listed for the colour scheme enum in dusk.c, namely `SchemeWsNorm`.
 
 Also refer to the [Xresources](Xresources) page.
 

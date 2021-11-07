@@ -139,56 +139,56 @@ The spacing between the icon and the window title is determined by the `iconspac
 The FlexWinTitle module utilises many colour schemes, three for each of the different arrangement
 options provided by the flextile-deluxe layout.
 
-| Colour Scheme          | Description                                                             |
-|------------------------|-------------------------------------------------------------------------|
-| SchemeFlexActTTB       | Top to bottom (active)                                                  |
-| SchemeFlexInaTTB       | Top to bottom (inactive)                                                |
-| SchemeFlexSelTTB       | Top to bottom (selected)                                                |
-| SchemeFlexActLTR       | Left to right (active)                                                  |
-| SchemeFlexInaLTR       | Left to right (inactive)                                                |
-| SchemeFlexSelLTR       | Left to right (selected)                                                |
-| SchemeFlexActMONO      | Monocle (active)                                                        |
-| SchemeFlexInaMONO      | Monocle (inactive)                                                      |
-| SchemeFlexSelMONO      | Monocle (selected)                                                      |
-| SchemeFlexActGRID      | Grid (active)                                                           |
-| SchemeFlexInaGRID      | Grid (inactive)                                                         |
-| SchemeFlexSelGRID      | Grid (selected)                                                         |
-| SchemeFlexActGRIDC     | Grid (cfacts) (active)                                                  |
-| SchemeFlexInaGRIDC     | Grid (cfacts) (inactive)                                                |
-| SchemeFlexSelGRIDC     | Grid (cfacts) (selected)                                                |
-| SchemeFlexActGRD1      | Grid Alternative 1 (active)                                             |
-| SchemeFlexInaGRD1      | Grid Alternative 1 (inactive)                                           |
-| SchemeFlexSelGRD1      | Grid Alternative 1 (selected)                                           |
-| SchemeFlexActGRD2      | Grid Alternative 2 (active)                                             |
-| SchemeFlexInaGRD2      | Grid Alternative 2 (inactive)                                           |
-| SchemeFlexSelGRD2      | Grid Alternative 2 (selected)                                           |
-| SchemeFlexActGRDM      | Gridmode (active)                                                       |
-| SchemeFlexInaGRDM      | Gridmode (inactive)                                                     |
-| SchemeFlexSelGRDM      | Gridmode (selected)                                                     |
-| SchemeFlexActHGRD      | Horizontal Grid (active)                                                |
-| SchemeFlexInaHGRD      | Horizontal Grid (inactive)                                              |
-| SchemeFlexSelHGRD      | Horizontal Grid (selected)                                              |
-| SchemeFlexActDWDL      | Fibonacci Dwindle (active)                                              |
-| SchemeFlexInaDWDL      | Fibonacci Dwindle (inactive)                                            |
-| SchemeFlexSelDWDL      | Fibonacci Dwindle (selected)                                            |
-| SchemeFlexActDWDLC     | Fibonacci Dwindle (cfacts) (active)                                     |
-| SchemeFlexInaDWDLC     | Fibonacci Dwindle (cfacts) (inactive)                                   |
-| SchemeFlexSelDWDLC     | Fibonacci Dwindle (cfacts) (selected)                                   |
-| SchemeFlexActSPRL      | Fibonacci Spiral (active)                                               |
-| SchemeFlexInaSPRL      | Fibonacci Spiral (inactive)                                             |
-| SchemeFlexSelSPRL      | Fibonacci Spiral (selected)                                             |
-| SchemeFlexActSPRLC     | Fibonacci Spiral (cfacts) (active)                                      |
-| SchemeFlexInaSPRLC     | Fibonacci Spiral (cfacts) (inactive)                                    |
-| SchemeFlexSelSPRLC     | Fibonacci Spiral (cfacts) (selected)                                    |
-| SchemeFlexActTTMI      | Tatami (active)                                                         |
-| SchemeFlexInaTTMI      | Tatami (inactive)                                                       |
-| SchemeFlexSelTTMI      | Tatami (selected)                                                       |
-| SchemeFlexActTTMIC     | Tatami (cfacts) (active)                                                |
-| SchemeFlexInaTTMIC     | Tatami (cfacts) (inactive)                                              |
-| SchemeFlexSelTTMIC     | Tatami (cfacts) (selected)                                              |
-| SchemeFlexActFloat     | Floating window (active)                                                |
-| SchemeFlexInaFloat     | Floating window (inactive)                                              |
-| SchemeFlexSelFloat     | Floating window (selected)                                              |
+| Colour Scheme                            | Description                                                             |
+|------------------------------------------|-------------------------------------------------------------------------|
+| [SchemeFlexActTTB](SchemeFlexActTTB)     | Top to bottom (active)                                                  |
+| [SchemeFlexInaTTB](SchemeFlexInaTTB)     | Top to bottom (inactive)                                                |
+| [SchemeFlexSelTTB](SchemeFlexSelTTB)     | Top to bottom (selected)                                                |
+| [SchemeFlexActLTR](SchemeFlexActLTR)     | Left to right (active)                                                  |
+| [SchemeFlexInaLTR](SchemeFlexInaLTR)     | Left to right (inactive)                                                |
+| [SchemeFlexSelLTR](SchemeFlexSelLTR)     | Left to right (selected)                                                |
+| [SchemeFlexActMONO](SchemeFlexActMONO)   | Monocle (active)                                                        |
+| [SchemeFlexInaMONO](SchemeFlexInaMONO)   | Monocle (inactive)                                                      |
+| [SchemeFlexSelMONO](SchemeFlexSelMONO)   | Monocle (selected)                                                      |
+| [SchemeFlexActGRID](SchemeFlexActGRID)   | Grid (active)                                                           |
+| [SchemeFlexInaGRID](SchemeFlexInaGRID)   | Grid (inactive)                                                         |
+| [SchemeFlexSelGRID](SchemeFlexSelGRID)   | Grid (selected)                                                         |
+| [SchemeFlexActGRIDC](SchemeFlexActGRIDC) | Grid (cfacts) (active)                                                  |
+| [SchemeFlexInaGRIDC](SchemeFlexInaGRIDC) | Grid (cfacts) (inactive)                                                |
+| [SchemeFlexSelGRIDC](SchemeFlexSelGRIDC) | Grid (cfacts) (selected)                                                |
+| [SchemeFlexActGRD1](SchemeFlexActGRD1)   | Grid Alternative 1 (active)                                             |
+| [SchemeFlexInaGRD1](SchemeFlexInaGRD1)   | Grid Alternative 1 (inactive)                                           |
+| [SchemeFlexSelGRD1](SchemeFlexSelGRD1)   | Grid Alternative 1 (selected)                                           |
+| [SchemeFlexActGRD2](SchemeFlexActGRD2)   | Grid Alternative 2 (active)                                             |
+| [SchemeFlexInaGRD2](SchemeFlexInaGRD2)   | Grid Alternative 2 (inactive)                                           |
+| [SchemeFlexSelGRD2](SchemeFlexSelGRD2)   | Grid Alternative 2 (selected)                                           |
+| [SchemeFlexActGRDM](SchemeFlexActGRDM)   | Gridmode (active)                                                       |
+| [SchemeFlexInaGRDM](SchemeFlexInaGRDM)   | Gridmode (inactive)                                                     |
+| [SchemeFlexSelGRDM](SchemeFlexSelGRDM)   | Gridmode (selected)                                                     |
+| [SchemeFlexActHGRD](SchemeFlexActHGRD)   | Horizontal Grid (active)                                                |
+| [SchemeFlexInaHGRD](SchemeFlexInaHGRD)   | Horizontal Grid (inactive)                                              |
+| [SchemeFlexSelHGRD](SchemeFlexSelHGRD)   | Horizontal Grid (selected)                                              |
+| [SchemeFlexActDWDL](SchemeFlexActDWDL)   | Fibonacci Dwindle (active)                                              |
+| [SchemeFlexInaDWDL](SchemeFlexInaDWDL)   | Fibonacci Dwindle (inactive)                                            |
+| [SchemeFlexSelDWDL](SchemeFlexSelDWDL)   | Fibonacci Dwindle (selected)                                            |
+| [SchemeFlexActDWDLC](SchemeFlexActDWDLC) | Fibonacci Dwindle (cfacts) (active)                                     |
+| [SchemeFlexInaDWDLC](SchemeFlexInaDWDLC) | Fibonacci Dwindle (cfacts) (inactive)                                   |
+| [SchemeFlexSelDWDLC](SchemeFlexSelDWDLC) | Fibonacci Dwindle (cfacts) (selected)                                   |
+| [SchemeFlexActSPRL](SchemeFlexActSPRL)   | Fibonacci Spiral (active)                                               |
+| [SchemeFlexInaSPRL](SchemeFlexInaSPRL)   | Fibonacci Spiral (inactive)                                             |
+| [SchemeFlexSelSPRL](SchemeFlexSelSPRL)   | Fibonacci Spiral (selected)                                             |
+| [SchemeFlexActSPRLC](SchemeFlexActSPRLC) | Fibonacci Spiral (cfacts) (active)                                      |
+| [SchemeFlexInaSPRLC](SchemeFlexInaSPRLC) | Fibonacci Spiral (cfacts) (inactive)                                    |
+| [SchemeFlexSelSPRLC](SchemeFlexSelSPRLC) | Fibonacci Spiral (cfacts) (selected)                                    |
+| [SchemeFlexActTTMI](SchemeFlexActTTMI)   | Tatami (active)                                                         |
+| [SchemeFlexInaTTMI](SchemeFlexInaTTMI)   | Tatami (inactive)                                                       |
+| [SchemeFlexSelTTMI](SchemeFlexSelTTMI)   | Tatami (selected)                                                       |
+| [SchemeFlexActTTMIC](SchemeFlexActTTMIC) | Tatami (cfacts) (active)                                                |
+| [SchemeFlexInaTTMIC](SchemeFlexInaTTMIC) | Tatami (cfacts) (inactive)                                              |
+| [SchemeFlexSelTTMIC](SchemeFlexSelTTMIC) | Tatami (cfacts) (selected)                                              |
+| [SchemeFlexActFloat](SchemeFlexActFloat) | Floating window (active)                                                |
+| [SchemeFlexInaFloat](SchemeFlexInaFloat) | Floating window (inactive)                                              |
+| [SchemeFlexSelFloat](SchemeFlexSelFloat) | Floating window (selected)                                              |
 
 Which colour schemes are used depends on whether the currently focused client is in the given area
 or not. For example let's say that a master and stack layout is used where clients in the master
