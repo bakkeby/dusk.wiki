@@ -47,6 +47,7 @@ Below is the list of available flags:
 | [FullScreen](FullScreen_(flag)) | Indicates that the client is in fullscreen mode | [Fullscreen](Fullscreen) |
 | [FakeFullScreen](FakeFullScreen) | Indicates that the client is in fake fullscreen mode | [Fullscreen](Fullscreen) |
 | [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled | [Scratchpads](Scratchpads) |
+| [SemiScratchpad](SemiScratchpad) | A window that switches between being a normal window and a scratchpad window | [Scratchpads](Scratchpads) |
 | [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow | [Swallow](Swallow) |
 | [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal | [Swallow](Swallow) |
 | [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn | [Spawn](Spawn) |
