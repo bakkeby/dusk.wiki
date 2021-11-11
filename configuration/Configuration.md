@@ -600,10 +600,10 @@ key.
 ### SCRATCHKEYS
 
 ```c
-#define SCRATCHKEYS(KEY,CMD) \
-	{ KeyPress,   MODKEY,                      KEY,      togglescratch,     {.v = CMD } }, \
-	{ KeyPress,   MODKEY|Ctrl,                 KEY,      setscratch,        {.v = CMD } }, \
-	{ KeyPress,   MODKEY|Ctrl|Shift,           KEY,      removescratch,     {.v = CMD } }, \
+#define SCRATCHKEYS(MOD,KEY,CMD) \
+	{ KeyPress,   MOD,                      KEY,      togglescratch,     {.v = CMD } }, \
+	{ KeyPress,   MOD|Ctrl,                 KEY,      setscratch,        {.v = CMD } }, \
+	{ KeyPress,   MOD|Ctrl|Shift,           KEY,      removescratch,     {.v = CMD } }, \
 ```
 
 The `SCRATCHKEYS` macro makes it easier to set up repeating keybindings that are to be the same
@@ -612,9 +612,9 @@ for all scratchpads.
 This is used in the [keys](#keys) section.
 
 ```java
-	SCRATCHKEYS(XK_w, spcmd1)
-	SCRATCHKEYS(XK_e, spcmd2)
-	SCRATCHKEYS(XK_r, spcmd3)
+	SCRATCHKEYS(MODKEY, XK_w, spcmd1)
+	SCRATCHKEYS(MODKEY, XK_e, spcmd2)
+	SCRATCHKEYS(MODKEY, XK_r, spcmd3)
 ```
 
 The three calls above will each set up the three keybindings as shown in the macro giving a total
@@ -625,21 +625,22 @@ Refer to the [Scratchpads](Scratchpads) topic for general information about scra
 ### WSKEYS
 
 ```c
-#define WSKEYS(KEY,NAME) \
-	{ KeyPress,   MODKEY,                      KEY,      comboviewwsbyname, {.v = NAME} }, \
-	{ KeyPress,   MODKEY|Shift,                KEY,      movetowsbyname,    {.v = NAME} }, \
-	{ KeyPress,   MODKEY|Ctrl|Shift,           KEY,      movealltowsbyname, {.v = NAME} }, \
-	{ KeyPress,   MODKEY|Ctrl,                 KEY,      swapwsbyname,      {.v = NAME} }, \
-	{ KeyPress,   MODKEY|Alt,                  KEY,      enablewsbyname,    {.v = NAME} }, \
+#define WSKEYS(MOD,KEY,NAME) \
+	{ KeyPress,   MOD,                      KEY,      comboviewwsbyname, {.v = NAME} }, \
+	{ KeyPress,   MOD|Shift,                KEY,      movetowsbyname,    {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl|Shift,           KEY,      movealltowsbyname, {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl,                 KEY,      swapwsbyname,      {.v = NAME} }, \
+	{ KeyPress,   MOD|Alt,                  KEY,      enablewsbyname,    {.v = NAME} }, \
 ```
 The `WSKEYS` macro makes it easier to set up repeating keybindings that are to be the same
 for all workspaces.
 
 This is used in the [keys](#keys) section to set up keybindings for nine workspaces.
-```
-	WSKEYS(XK_1, "1")
-	WSKEYS(XK_2, "2")
-	WSKEYS(XK_3, "3")
+
+```java
+	WSKEYS(MODKEY, XK_1, "1")
+	WSKEYS(MODKEY, XK_2, "2")
+	WSKEYS(MODKEY, XK_3, "3")
 	...
 ```
 

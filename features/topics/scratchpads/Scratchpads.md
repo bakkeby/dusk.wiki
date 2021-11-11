@@ -71,9 +71,9 @@ For ease of reference the scratchpad characters used here are the same as the ke
 used to spawn the scratchpads.
 
 ```java
-  SCRATCHKEYS(XK_w, spcmd1)
-  SCRATCHKEYS(XK_e, spcmd2)
-  SCRATCHKEYS(XK_r, spcmd3)
+  SCRATCHKEYS(MODKEY, XK_w, spcmd1)
+  SCRATCHKEYS(MODKEY, XK_e, spcmd2)
+  SCRATCHKEYS(MODKEY, XK_r, spcmd3)
 ```
 
 Refer to the [SCRATCHKEYS](Configuration#scratchkeys) macro for more details on that.
