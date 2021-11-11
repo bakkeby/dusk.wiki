@@ -119,6 +119,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Workspaces](Workspaces) | [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
 | [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
 | [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
+| [Workspaces](Workspaces) | [moveallfromwsbyname](moveallfromwsbyname) | Moves all windows from a workspace with a given name to the current workspace |
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |

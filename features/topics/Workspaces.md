@@ -91,6 +91,7 @@ Here is a list of functions relating to workspaces.
 | [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
 | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
 | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
+| [moveallfromwsbyname](moveallfromwsbyname) | Moves all windows from a workspace with a given name to the current workspace |
 | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
 | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |

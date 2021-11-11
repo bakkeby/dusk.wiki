@@ -626,11 +626,12 @@ Refer to the [Scratchpads](Scratchpads) topic for general information about scra
 
 ```c
 #define WSKEYS(MOD,KEY,NAME) \
-	{ KeyPress,   MOD,                      KEY,      comboviewwsbyname, {.v = NAME} }, \
-	{ KeyPress,   MOD|Shift,                KEY,      movetowsbyname,    {.v = NAME} }, \
-	{ KeyPress,   MOD|Ctrl|Shift,           KEY,      movealltowsbyname, {.v = NAME} }, \
-	{ KeyPress,   MOD|Ctrl,                 KEY,      swapwsbyname,      {.v = NAME} }, \
-	{ KeyPress,   MOD|Alt,                  KEY,      enablewsbyname,    {.v = NAME} }, \
+	{ KeyPress,   MOD,                      KEY,      comboviewwsbyname,   {.v = NAME} }, \
+	{ KeyPress,   MOD|Shift,                KEY,      movetowsbyname,      {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl|Shift,           KEY,      movealltowsbyname,   {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl|Alt,             KEY,      moveallfromwsbyname, {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl,                 KEY,      swapwsbyname,        {.v = NAME} }, \
+	{ KeyPress,   MOD|Alt,                  KEY,      enablewsbyname,      {.v = NAME} }, \
 ```
 The `WSKEYS` macro makes it easier to set up repeating keybindings that are to be the same
 for all workspaces.

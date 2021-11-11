@@ -86,7 +86,7 @@ workspace names and icons.
 How to set up additional modifiers would be a topic for another guide, but in short you can do this
 using `xmodmap`.
 
-Here is an example repurposing the right control key into a mod5.
+Here is an example repurposing the right control key into a mod3.
 
 ```sh
 $ cat ~/.Xmodmap
@@ -209,7 +209,8 @@ $ xdotool set_desktop 10
 ## How to move my windows to a hidden workspace
 
 If you have set up keybindings for the extra workspaces then you can use the
-[movetowsbyname](movetowsbyname), [movealltowsbyname](movealltowsbyname) or
+[movetowsbyname](movetowsbyname), [movealltowsbyname](movealltowsbyname),
+[moveallfromwsbyname](moveallfromwsbyname) or
 [swapwsbyname](swapwsbyname) using those.
 
 If you did not set up keybindings then you can still use e.g. `Super+Ctrl+7` to swap the clients
@@ -222,6 +223,11 @@ windows on the current workspace to our new "E2" workspace.
 $ duskc run_command movealltowsbyname 11
 {"result":"success"}
 ```
+
+You can also use the [moveallfromwsbyname](moveallfromwsbyname) function to move all the windows
+from, e.g. workspace 7, to the current workspace. This can be done by moving to the "E2" workspace
+as an example and then using the default keybinding of `Super+Ctrl+Alt+7` to move the windows
+across. This is also available via the dusk client.
 
 ---
 
