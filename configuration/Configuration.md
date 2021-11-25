@@ -267,6 +267,19 @@ These are custom indicators that are using the [status2d](status2d) markup for s
 
 Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
 
+### workspace labels
+
+```c
+/* The below are only used if the WorkspaceLabels functionality is enabled */
+static char *occupied_workspace_label_format = "%s: %s"; /* format of a workspace label */
+static char *vacant_workspace_label_format = "%s";       /* format of an empty / vacant workspace */
+static int lowercase_workspace_labels = 1;               /* whether to change workspace labels to lower case */
+```
+
+These settings influence how workspace labels are presented.
+
+Refer to the [WorkspaceLabels](WorkspaceLabels) functionality page for more details.
+
 ### functionality
 
 ```c

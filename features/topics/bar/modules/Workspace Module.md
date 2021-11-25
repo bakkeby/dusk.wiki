@@ -150,6 +150,11 @@ Also see the [Button Bindings](Button_Bindings) page.
 If the [WorkspacePreview](WorkspacePreview) functionality is enabled then hovering over occupied
 workspace icons will reveal a preview image of the given workspace.
 
+### Labels
+
+If the [WorkspaceLabels](WorkspaceLabels) functionality is enabled then the workspace icon will be
+accompanied with a label indicating the primary client window on that workspace.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
