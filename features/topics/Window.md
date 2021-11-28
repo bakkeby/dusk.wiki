@@ -37,6 +37,7 @@ Here is a list of flags that related to windows.
 |--------|---------------|
 | [Urgent](Urgent) | Indicates that the client urgently needs attention |
 | [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch |
+| [Disallowed](Disallowed) | Indicates that the window is disallowed in the window manager and will be forcibly killed on launch |
 | [Permanent](Permanent) | If a client is permanent, then the client can't be killed |
 | [Hidden](Hidden) | Indicates that the client is hidden |
 | [Sticky](Sticky) | Makes the client sticky |
