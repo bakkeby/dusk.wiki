@@ -1,8 +1,8 @@
 The `WorkspaceLabels` functionality, if enabled, will allow for the workspace icon on the bar to be
 accompanied with a label indicating the primary client window on that workspace.
 
-The client label is based on the window class of the first tiled window (i.e. the master window).
-If there are no tiled windows then the window class of the last focused floating window is used.
+The workspace label is based on the label of the first tiled window (i.e. the master window) and
+if there are no tiled windows then the label of the last focused floating window is used.
 
 **WorkspaceLabels off**
 
@@ -11,6 +11,9 @@ If there are no tiled windows then the window class of the last focused floating
 **WorkspaceLabels on**
 
 ![WorkspaceLabels_on.jpg](features/functionality/WorkspaceLabels/WorkspaceLabels_on.jpg)
+
+The client label is by default based on the window class, but this can be specified via client
+[rules](Client_Rules) by including the .label option.
 
 ---
 

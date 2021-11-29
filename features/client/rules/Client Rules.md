@@ -22,6 +22,7 @@ typedef struct {
 	const char *floatpos;
 	const char scratchkey;
 	const char *workspace;
+	const char *label;
 	int resume;
 } Rule;
 ```
@@ -36,17 +37,17 @@ The first option is to include all the fields when creating the rules, e.g.
 
 ```c
 static const Rule clientrules[] = {
-	// class      role      instance  title  wintype  opacity   flags   floatpos   scratchkey   workspace   resume
-	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "4"         0 },
-	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "9"         0 },
+	// class      role      instance  title  wintype  opacity   flags   floatpos   scratchkey   workspace   label       resume
+	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "4"         NULL,       0 },
+	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "9"         NULL,       0 },
 	...
 ```
 
 The benefit of this is that the user can see the values of all the fields and can easily make
 changes if need be.
 
-On the other hand a setup like this often result in a lot spacing maintenance to make sure that the
-columns are aligned.
+On the other hand a setup like this often result in a lot maintenance with regards to spacing to
+make sure that the columns are aligned.
 
 Also for the rule that places the gimp application on workspace 4 there is a lot of irrelevant
 information which can affect readability, more so if the columns are misaligned.
@@ -60,7 +61,7 @@ static const Rule clientrules[] = {
 	...
 ```
 
-The benefit of this is that you only see what is relevant. On the other hand you do need to know
+The benefit of this is that you only see what is relevant. That said this way you do need to know
 the names of the `struct` fields and to include these names when setting the fields.
 
 The rules are configured in the `clientrules` list in [config.h](Configuration#clientrules).
@@ -142,6 +143,7 @@ The client rule has five attributes:
 * `floatpos`
 * `scratchkey`
 * `workspace`
+* `label`
 
 The first sets the opacity / transparency level of the client. For example `.opacity = 0.80` would
 make the window 80% opaque. This depends on a compositor that takes the \_NET\_WM\_WINDOW\_OPACITY
@@ -161,6 +163,9 @@ scratchpad. Refer to the [Scratchpads](Scratchpads) topic for more information o
 The `workspace` attribute specifies which workspace the window is to start on and is matched based
 on the workspace *name*. Refer to the [wsrules](Configuration#wsrules) configuration and the
 [Workspaces](Workspaces) topic for more details.
+
+The `label` attribute specifies the label of the client which is used to decorate the workspace
+icon in the bar if the [WorkspaceLabels](WorkspaceLabels) functionality is enabled.
 
 ## Resume
 
