@@ -64,6 +64,7 @@ Here is the list of options:
 | [AllowNoModifierButtons](AllowNoModifierButtons) | Allow some window operations, like move and resize, to work without having to hold down a modifier key | [Window](Window) |
 | [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows | [Window](Window) |
 | [NoBorders](NoBorders) | Show no window border when only one client is shown | [Window](Window) |
+| [SnapToWindows](SnapToWindows) | Allows a floating window to snap to other floating windows when moved | [Window](Window) |
 | [ViewOnWs](ViewOnWs) | Follow a window to the workspace it is being moved to | [Workspaces](Workspaces) |
 | [GreedyMonitor](GreedyMonitor) | Disables swap of workspaces between monitors | [Workspaces](Workspaces) |
 | [Xresources](Xresources) | Add support for changing colours via Xresources | [Xresources](Xresources) |

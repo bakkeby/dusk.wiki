@@ -1,6 +1,6 @@
 | Function      | Expected argument            | Default keybinding         |
 |---------------|------------------------------|----------------------------|
-| movemouse     | N/A                          | `Super+Shift+left click`   |
+| movemouse     | N/A (or 11)                  | `Super+Shift+left click`   |
 
 One of the basic features is being able to move a floating window using the mouse.
 
@@ -21,6 +21,9 @@ window area, which is the screen real estate less the space used by the bar(s), 
 will snap to that edge.
 
 ![snap.gif](features/functions/movemouse/snap.gif)
+
+If the [SnapToWindows](SnapToWindows) functionality is enabled then the client window border will
+snap to other floating client windows as well.
 
 Optionally the client being moved can have a different transparency level, controlled by the
 `moveopacity` setting in [config.h](Configuration#moveopacity).

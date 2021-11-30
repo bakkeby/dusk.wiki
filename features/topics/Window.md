@@ -28,6 +28,7 @@ Here is a list of functionality that is related to windows.
 | [AllowNoModifierButtons](AllowNoModifierButtons) | Allow some window operations, like move and resize, to work without having to hold down a modifier key |
 | [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows |
 | [NoBorders](NoBorders) | Show no window border when only one client is shown |
+| [SnapToWindows](SnapToWindows) | Allows a floating window to snap to other floating windows when moved |
 
 ## Flags
 

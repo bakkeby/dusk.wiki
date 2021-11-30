@@ -54,6 +54,14 @@ Here is a list of functions relating to floating windows.
 | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
 | [togglesticky](togglesticky) | Toggles the Sticky flag for the selected client |
 
+## Functionality
+
+Here is a list of functionality that is directly related to floating windows.
+
+| Functionality  | Description  |
+|----------------|--------------|
+| [SnapToWindows](SnapToWindows) | Allows a floating window to snap to other floating windows when moved |
+
 ## Flags
 
 Here is a list of client flags relating to floating windows.
