@@ -14,7 +14,8 @@ itself rather than in the center of the monitor.
 A [transient](Transient) window will have the TRANSIENT_FOR window management hint set by the parent
 window but keep in mind that not all applications will set this.
 
-It should also be noted that transient windows automatically get the `Centered` flag set.
+It should also be noted that transient windows automatically get the `Centered` flag set unless the
+window is subject to client [rules](Client_Rules).
 
 **2) non-swallowed windows launched via a terminal are centered within the geometry of the terminal**
 

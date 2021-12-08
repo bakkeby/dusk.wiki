@@ -22,14 +22,14 @@ location for future reference as you may need to recompile them to apply configu
 - extra/yajl
 
 ```sh
-$ sudo pacman -S base-devel extra/git extra/libx11 extra/libxcb extra/libxinerama extra/libxft extra/imlib2 extra/yajl
+sudo pacman -S base-devel extra/git extra/libx11 extra/libxcb extra/libxinerama extra/libxft extra/imlib2 extra/yajl
 ```
 
 If you find yourself missing a library then this can usually be found by searching for the file name
 using pacman:
 
 ```sh
-$ pacman -F Xlib-xcb.h
+pacman -F Xlib-xcb.h
 extra/libx11 1.6.12-1 [installed: 1.7.2-1]
     usr/include/X11/Xlib-xcb.h
 ```
@@ -48,14 +48,14 @@ extra/libx11 1.6.12-1 [installed: 1.7.2-1]
 - libyajl-dev
 
 ```sh
-$ sudo apt install build-essential git libx11-dev libx11-xcb-dev libxcb-res0-dev libxinerama-dev libxft-dev libimlib2-dev libyajl-dev
+sudo apt install build-essential git libx11-dev libx11-xcb-dev libxcb-res0-dev libxinerama-dev libxft-dev libimlib2-dev libyajl-dev
 ```
 
 It is worth checking the version of gcc on debian based systems as they may come with older
 implementations that can result in compilation errors.
 
 ```sh
-$ gcc --version
+gcc --version
 ```
 
 You would expect at least v8.x or above here.
@@ -69,6 +69,14 @@ $ sudo apt-file update
 $ apt-file search xcb/res.h
 libxcb-res0-dev: /usr/include/xcb/res.h
 ```
+
+# Void Linux
+
+```
+xbps-install -Su base-devel libX11-devel libXft-devel libXinerama-devel freetype-devel fontconfig-devel libxcb-devel yajl imlib2
+```
+
+TODO
 
 ## Installing dmenu
 

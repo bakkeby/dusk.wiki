@@ -17,8 +17,9 @@ typedef struct {
 	const char *instance;
 	const char *title;
 	const char *wintype;
-	double opacity;
-	unsigned long flags;
+	const int transient;
+	const double opacity;
+	const unsigned long flags;
 	const char *floatpos;
 	const char scratchkey;
 	const char *workspace;
@@ -37,9 +38,9 @@ The first option is to include all the fields when creating the rules, e.g.
 
 ```c
 static const Rule clientrules[] = {
-	// class      role      instance  title  wintype  opacity   flags   floatpos   scratchkey   workspace   label       resume
-	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "4"         NULL,       0 },
-	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,      NULL,      NULL,        "9"         NULL,       0 },
+	// class      role      instance  title  wintype  transient opacity   flags   floatpos   scratchkey   workspace   label       resume
+	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,        0,      NULL,      NULL,        "4"         NULL,       0 },
+	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,        0,      NULL,      NULL,        "9"         NULL,       0 },
 	...
 ```
 
@@ -68,12 +69,13 @@ The rules are configured in the `clientrules` list in [config.h](Configuration#c
 
 ## Rule matching
 
-The client rule has five filters:
+The client rule has six filters:
 * `class`
 * `role`
 * `instance`
 * `title`
 * `wintype`
+* `transient`
 
 The values for these can be found using the `xprop` tool which lists X property atoms for a window.
 
@@ -84,6 +86,7 @@ WM_CLASS(STRING) = instance, class
 WM_NAME(STRING) = title
 WM_WINDOW_ROLE(STRING) = role
 _NET_WM_WINDOW_TYPE(ATOM) = wintype
+WM_TRANSIENT_FOR(WINDOW): window id # 0x4c00024
 ```
 
 Here is a practical example:
@@ -126,12 +129,19 @@ window type filter is primarily for special window types like "DESKTOP", "SPLASH
 
 If a filter is `NULL` (or not set) then it does not apply.
 
+You can generally ignore the `transient` filter as it will default to 0 and thus the rule will only
+apply to normal windows. By default client rules do not apply to [transient](Transient) windows,
+but if you add a rule that has `.transient = 1` then that rule will apply to transient windows and
+transient windows only. It is recommended to avoid specifying the workspace in client rules that
+apply to transient windows because such windows are expected to show up on the same workspace as the
+parent window.
+
 Rules are checked in the order they are set in the `clientrules` array.
 
 If all filters of a rule matches that of the client window then the rule applies and values /
 attributes are set.
 
-Only a single rule will match a client window.
+Only a single rule will match a client window (unless the client has the `resume` flag set).
 
 ## Rule attributes
 
