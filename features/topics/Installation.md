@@ -29,7 +29,7 @@ If you find yourself missing a library then this can usually be found by searchi
 using pacman:
 
 ```sh
-pacman -F Xlib-xcb.h
+$ pacman -F Xlib-xcb.h
 extra/libx11 1.6.12-1 [installed: 1.7.2-1]
     usr/include/X11/Xlib-xcb.h
 ```
@@ -70,13 +70,31 @@ $ apt-file search xcb/res.h
 libxcb-res0-dev: /usr/include/xcb/res.h
 ```
 
-# Void Linux
+## Void Linux
 
-```
-xbps-install -Su base-devel libX11-devel libXft-devel libXinerama-devel freetype-devel fontconfig-devel libxcb-devel yajl imlib2
+### Dependencies
+
+- base-devel
+- libX11-devel
+- libXft-devel
+- libXinerama-devel
+- freetype-devel
+- fontconfig-devel
+- libxcb-devel
+- yajl-devel
+- imlib2-devel
+
+```sh
+xbps-install -Su base-devel libX11-devel libXft-devel libXinerama-devel freetype-devel fontconfig-devel libxcb-devel yajl-devel imlib2-devel
 ```
 
-TODO
+If you find yourself missing a library then this can usually be found by searching for the file name
+using xlocate, a tool that have to be installed separately via the xtools package:
+
+```sh
+$ xlocate yajl/yajl_gen.h
+yajl-devel-2.1.0._4      /usr/include/yajl/yajl_gen.h
+```
 
 ## Installing dmenu
 
@@ -91,13 +109,13 @@ it from scratch as it will make it easier should you want to apply customisation
 Clone the repository.
 
 ```sh
-$ git clone https://git.suckless.org/dmenu
+git clone https://git.suckless.org/dmenu
 ```
 
 or
 
 ```sh
-$ git clone https://github.com/bakkeby/dmenu-flexipatch.git dmenu
+git clone https://github.com/bakkeby/dmenu-flexipatch.git dmenu
 ```
 
 Then run make compile and install.
@@ -127,13 +145,13 @@ Clone the repository.
 
 
 ```sh
-$ git clone https://git.suckless.org/st
+git clone https://git.suckless.org/st
 ```
 
 or
 
 ```sh
-$ git clone https://github.com/bakkeby/st-flexipatch.git st
+git clone https://github.com/bakkeby/st-flexipatch.git st
 ```
 
 ```sh
