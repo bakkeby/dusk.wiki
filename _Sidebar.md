@@ -1,6 +1,7 @@
 <ul>
   <li><a href="Concepts">Concepts</a></li>
   <li><a href="Installation">Installation</a></li>
+  <li><a href="Guides">Guides</a></li>
   <li>
     <a href="Configuration">Configuration</a>
     <ul>

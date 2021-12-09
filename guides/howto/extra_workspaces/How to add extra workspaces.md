@@ -236,3 +236,5 @@ to implement, but that has some implications like not having keybindings for the
 they would all end up having generic icons and generic arrangements.
 
 ---
+
+Back to [Guides](Guides).

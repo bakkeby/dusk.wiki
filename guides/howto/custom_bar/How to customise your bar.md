@@ -58,7 +58,7 @@ BAR_ALIGN_RIGHT_RIGHT, BAR_ALIGN_LEFT_RIGHT, etc. alignment indicators for posit
 There is something called powerline separators which add a visual transition between bar modules,
 leave these for the end and focus on where to place information for now.
 
-How about having the systray icons on the far left hand side? Lets try that.
+How about having the systray icons on the far left hand side? Let's try that.
 
 ```c
 static const BarRule barrules[] = {
@@ -72,7 +72,7 @@ Note the use of BAR_ALIGN_LEFT_LEFT here.
 
 ![bar_02.jpg](guides/howto/custom_bar/bar_02.jpg)
 
-Lets add the layout symbol right after the systray, that is bound to look good.
+Let's add the layout symbol right after the systray, that is bound to look good.
 
 ```c
 static const BarRule barrules[] = {
@@ -126,7 +126,7 @@ static const BarRule barrules[] = {
 ![bar_05.jpg](guides/howto/custom_bar/bar_05.jpg)
 
 Now to add powerline separators you go through the same order and make sure to add one in between
-bar modules
+each of the bar modules
 
 ```c
 static const BarRule barrules[] = {
@@ -207,3 +207,8 @@ static const BarRule barrules[] = {
 ```
 
 ![bar_08.jpg](guides/howto/custom_bar/bar_08.jpg)
+
+
+---
+
+Back to [Guides](Guides).
