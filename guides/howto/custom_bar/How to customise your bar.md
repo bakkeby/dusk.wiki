@@ -15,7 +15,7 @@ static const BarDef bars[] = {
 ```
 
 Now we will start with an empty bar, so remove the existing `barrules` settings. If you are unsure
-of what the different columns are then refer to the [Bar Rules]](Bar_Rules) page.
+of what the different columns are then refer to the [Bar Rules](Bar_Rules) page.
 
 
 ```c
@@ -46,7 +46,7 @@ static const BarRule barrules[] = {
 };
 ```
 
-Note the use of the BAR_ALIGN_CENTER aligntment here.
+Note the use of the BAR_ALIGN_CENTER alignment here.
 
 ![bar_01.jpg](guides/howto/custom_bar/bar_01.jpg)
 
@@ -208,6 +208,38 @@ static const BarRule barrules[] = {
 
 ![bar_08.jpg](guides/howto/custom_bar/bar_08.jpg)
 
+
+## Split top bar(s)
+
+This adds three small bars at the top.
+
+```c
+static const BarDef bars[] = {
+	/* monitor idx  vert   x     y      w     h     name  */
+	{  0,      0,   0,    "0%    0%     30%  -1h ", "Primary left" },
+	{  0,      1,   0,    "100%  0%     30%  -1h ", "Primary right" },
+	{  0,      2,   0,    "50%   0%     16%  -1h ", "Primary center" },
+};
+```
+
+```c
+static const BarRule barrules[] = {
+	/* monitor  bar    scheme   lpad rpad value             alignment               sizefunc                  drawfunc                 clickfunc                 hoverfunc                 name */
+	{  0,       0,     6,       5,   5,   0,                BAR_ALIGN_LEFT,         size_systray,             draw_systray,            click_systray,            NULL,                     "systray" },
+	{  0,       0,     0,       0,   0,   PwrlRightArrow,   BAR_ALIGN_LEFT,         size_powerline,           draw_powerline,          NULL,                     NULL,                     "powerline join" },
+	{  0,       0,     5,       0,   0,   0,                BAR_ALIGN_LEFT,         size_ltsymbol,            draw_ltsymbol,           click_ltsymbol,           NULL,                     "layout" },
+	{  0,       0,     0,       0,   0,   PwrlRightArrow,   BAR_ALIGN_LEFT,         size_powerline,           draw_powerline,          NULL,                     NULL,                     "powerline join" },
+	{  0,       0,     0,       5,   5,   0,                BAR_ALIGN_LEFT,         size_status,              draw_status,             click_status,             NULL,                     "status0" },
+	{  0,       0,     0,       0,   0,   PwrlRightArrow,   BAR_ALIGN_LEFT,         size_powerline,           draw_powerline,          NULL,                     NULL,                     "powerline join" },
+ 	{  0,       0,     0,       0,   0,   PwrlRightArrow,   BAR_ALIGN_NONE,         size_wintitle_floating,   draw_wintitle_floating,  click_wintitle_floating,  NULL,                     "wintitle_floating" },
+
+	{  0,       1,     0,       0,   0,   PwrlLeftArrow,    BAR_ALIGN_NONE,         size_flexwintitle,        draw_flexwintitle,       click_flexwintitle,       NULL,                     "flexwintitle" },
+
+	{  0,       2,     4,       0,   0,   PwrlForwardSlash, BAR_ALIGN_CENTER,       size_workspaces,          draw_workspaces,         click_workspaces,         hover_workspaces,         "workspaces" },
+};
+```
+
+![bar_09.jpg](guides/howto/custom_bar/bar_09.jpg)
 
 ---
 
