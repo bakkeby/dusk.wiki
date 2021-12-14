@@ -78,6 +78,87 @@ keybindings for additional workspaces.
 Refer to the [Workspace](Workspace_Module#clicks) module for instructions for how to change button
 bindings to handle clicks on workspace icons in the bar.
 
+## Monitor distribution
+
+This section documents some special features when it comes to how workspaces are distributed across
+the available monitors in a multi-monitor setup.
+
+To give a more complete picture the examples provided here assumes a three [monitor](Monitor) setup
+with indices of 0, 1 and 2.
+
+### Scenario 1) - Startup
+
+Workspaces are created based on the workspace rules listed earlier. If the `monitor` attribute
+matches the index of an existing monitor then the workspace will be assigned to that monitor.
+
+Example cases:
+   - `-1` - the workspace will be distributed evenly
+   - `2` - the workspace will be assigned to the monitor with index 2
+   - `3` - the workspace will be distributed evenly as no monitor with index 3 exists
+
+It should be noted that the `pinned` attribute is only taken into account if the workspace is
+directly assigned to a monitor via workspace rules.
+
+Once all the workspaces have been created the remaining workspaces that have not yet been assigned
+to a monitor will be evenly distributed. How many workspaces that have already been assigned to a
+monitor via workspace rules do not influence the distribution of the remaining workspaces.
+
+The remaining workspaces are distributed to each monitor in order, i.e. monitor 0 will get the first
+workspace, monitor 1 will get the next, monitor 2 will get the one after that, then it goes back to
+0.
+
+If all nine workspaces are distributed this way then you will end up with:
+   - monitor 0 having workspaces 1, 4 and 7
+   - monitor 1 having workspaces 2, 5 and 8
+   - monitor 2 having workspaces 3, 6 and 9
+
+### Scenario 2) - Removing monitor 2 (hotplugging)
+
+If a monitor is removed or deactivated via `xrandr` then all workspaces that were assigned to
+monitor 2 will be moved to monitor 0 and marked as not being shown / active.
+
+The rationale behind this is that:
+   - monitor 0 and monitor 1 should already have workspaces that are shown and
+   - dumping all the workspaces that were on monitor 2 on monitor 0 seems more intuitive than
+     evenly distributing the workspaces across the remaining monitors
+
+If any of the workspaces being moved were pinned to monitor 2 then those workspaces will lose their
+pinned status. The rationale here is that the workspace was pinned specifically to workspace 2 and
+not to the monitor it is being moved to.
+
+---
+
+It is worth noting that dusk does not auto-detect an HDMI cable being inserted for example so simply
+removing a display cable would not trigger the above scenario. Run in the new `xrandr` configuration
+for the above to come into effect.
+
+If you are looking for auto-detection of display changes then refer to
+[autorandr](https://github.com/phillipberndt/autorandr) or look up guides for setting up udev rules
+to do this.
+
+---
+
+### Scenario 3) - Adding monitor 2 again (hotplugging)
+
+If a monitor is added or activated via `xrandr` then workspaces will be subject to redistribution
+across the available monitors.
+
+The redistribution is subject to the following rules:
+   - if a workspace is pinned then it remains where it is
+   - if the workspace rule for the workspace had a `monitor` attribute that matches that of the
+     new monitor then that workspace will be assigned to that monitor - if the workspace rule also
+     had a `pinned` attribute then the workspace will be pinned to the new monitor
+   - if the workspace rule has a `monitor` attribute that is less than that of the new monitor, then
+     they remain where they are
+   - the remaining workspaces are subject to be redistributed evenly across the available monitors
+
+The distribution of the remaining workspaces happens as outlined in scenario 1.
+
+### Scenario 4) - Restarting
+
+When doing a live [restart](restart) of dusk the workspaces will remain associated with the same
+monitors that they were assigned to before the restart took place.
+
 ## Functions
 
 Here is a list of functions relating to workspaces.
