@@ -34,9 +34,9 @@ it is managed.
 Example configuration:
 
 ```c
-static const char *spcmd1[] = {"w", "st", "-n", "spterm (w)", "-g", "120x34", NULL };
-static const char *spcmd2[] = {"e", "st", "-n", "spterm (e)", "-g", "120x34", NULL };
-static const char *spcmd3[] = {"r", "st", "-n", "spfm (r)", "-g", "144x41", "-e", "ranger", NULL };
+static const char *spcmd_w[] = {"w", "st", "-n", "spterm (w)", "-g", "120x34", NULL };
+static const char *spcmd_e[] = {"e", "st", "-n", "spterm (e)", "-g", "120x34", NULL };
+static const char *spcmd_r[] = {"r", "st", "-n", "spfm (r)", "-g", "144x41", "-e", "ranger", NULL };
 ```
 
 Here the scratch keys of "w", "e" and "r" are set for three spawn commands.
@@ -71,9 +71,9 @@ For ease of reference the scratchpad characters used here are the same as the ke
 used to spawn the scratchpads.
 
 ```java
-  SCRATCHKEYS(MODKEY, XK_w, spcmd1)
-  SCRATCHKEYS(MODKEY, XK_e, spcmd2)
-  SCRATCHKEYS(MODKEY, XK_r, spcmd3)
+  SCRATCHKEYS(MODKEY, XK_w, spcmd_w)
+  SCRATCHKEYS(MODKEY, XK_e, spcmd_e)
+  SCRATCHKEYS(MODKEY, XK_r, spcmd_r)
 ```
 
 Refer to the [SCRATCHKEYS](Configuration#scratchkeys) macro for more details on that.
