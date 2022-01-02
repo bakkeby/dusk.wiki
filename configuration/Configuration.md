@@ -105,7 +105,7 @@ These define the window title icon size and the distance between the icon and th
 
 Not all applications provide an icon.
 
-Refer to the [flexwintitle](flexwintitle) page for more details.
+Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
 
 ### floatpos default grid size
 
@@ -315,7 +315,7 @@ title of a master client to be bigger than that of stack clients as an example.
 
 The `flexwintitle_separator` value controls the amount of space between window titles in the bar.
 
-Refer to the [flexwintitle](flexwintitle) page for more details.
+Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
 
 ### fonts
 

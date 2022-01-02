@@ -41,6 +41,6 @@ set the weight of hidden windows to `1`.
 static int flexwintitle_hiddenweight = 0;  // hidden window title weight
 ```
 
-See [flexwintitle](flexwintitle) for more details.
+See [flexwintitle](FlexWinTitle_Module) for more details.
 
 Back to [Features](Features) > [Flags](Flags).
