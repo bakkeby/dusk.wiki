@@ -15,6 +15,47 @@ By default the workspace module appears on the first bar on all monitors.
 
 Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
 
+### Schemes
+
+The colour scheme used for workspace icons is configured as part of the
+[workspace rules](Workspaces#configuration):
+
+```c
+static const WorkspaceRule wsrules[] = {
+   /*     ------------------------------- schemes -------------------------------
+          default,          visible,          selected,         occupied,         */
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+   {  ... SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
+};
+```
+
+A workspace icon be presented in five different colour schemes depending on context. These are, in
+order of prescedence, as follows:
+
+| Colour Scheme                      | Context                                                                 |
+|------------------------------------|-------------------------------------------------------------------------|
+| [SchemeWsSel](SchemeWsSel)         | Used when the workspace is selected (active)                            |
+| [SchemeWsVisible](SchemeWsVisible) | Used when the workspace is visible (i.e. selected, but not active)      |
+| [SchemeUrg](SchemeUrg)             | Used when a client on the workspace has the [urgency](Urgent) bit set   |
+| [SchemeWsOcc](SchemeWsOcc)         | Used when the workspace is occupied by clients                          |
+| [SchemeWsNorm](SchemeWsNorm)       | The default workspace icon colour scheme                                |
+
+The `SchemeWsVisible` colour scheme is used when viewing multiple workspaces simultaneously on one
+monitor and the scheme is used for the workspaces that currently do not have focus.
+
+The colour schemes used (besides the urgent scheme) are defined as part of the workspace rules. As
+per the default configuration all workspace icons use the same colour schemes, but changes can be
+made here if it is desireable to have different colours per workspace icon.
+
+Also refer to the [Xresources](Xresources) page.
+
 ### Icons
 
 The icons for each workspace is configured as part of the
@@ -22,17 +63,17 @@ The icons for each workspace is configured as part of the
 
 ```c
 static const WorkspaceRule wsrules[] = {
-	/*                                                                     ------ icons ------
-	   name,  monitor,  pinned,  layout,  mfact,  nmaster,  nstack,  gaps, def,   vac,  occ,  */
-	{  "1",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟣",   "",   "𝟭", },
-	{  "2",   -1,       0,       9,       .80,   -1,       -1,      -1,    "𝟤",   "",   "𝟮", },
-	{  "3",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟥",   "",   "𝟯", },
-	{  "4",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟦",   "",   "𝟰", },
-	{  "5",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟧",   "",   "𝟱", },
-	{  "6",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟨",   "",   "𝟲", },
-	{  "7",   -1,       0,       10,      .75,   -1,       -1,      -1,    "𝟩",   "",   "𝟳", },
-	{  "8",   -1,       0,       1,       -1,    -1,       -1,      -1,    "𝟪",   "",   "𝟴", },
-	{  "9",   -1,       0,       0,       -1,    -1,       -1,      -1,    "𝟫",   "",   "𝟵", },
+	/*     ------ icons ------
+	       def,   vac,  occ,  */
+	{  ... "1",   "",   "[1]", },
+	{  ... "2",   "",   "[2]", },
+	{  ... "3",   "",   "[3]", },
+	{  ... "4",   "",   "[4]", },
+	{  ... "5",   "",   "[5]", },
+	{  ... "6",   "",   "[6]", },
+	{  ... "7",   "",   "[7]", },
+	{  ... "8",   "",   "[8]", },
+	{  ... "9",   "",   "[9]", },
 };
 ```
 
@@ -95,29 +136,6 @@ which means that the workspace will not be moved between monitors when activated
 Refer to the [Bar Indicators](Bar_Indicators) page for options.
 
 Also see the [togglepinnedws](togglepinnedws) function.
-
-### Colours
-
-There are a total of five colour schemes that may be used for the workspace module.
-
-These are, in order of preference:
-
-| Colour Scheme                      | Description                                                             |
-|------------------------------------|-------------------------------------------------------------------------|
-| [SchemeWsSel](SchemeWsSel)         | Used when the workspace is selected (active)                            |
-| [SchemeWsVisible](SchemeWsVisible) | Used when the workspace is visible (i.e. selected, but not active)      |
-| [SchemeUrg](SchemeUrg)             | Used when a client on the workspace has the urgency bit set             |
-| [SchemeWsOcc](SchemeWsOcc)         | Used when the workspace is occupied by clients                          |
-| [SchemeWsNorm](SchemeWsNorm)       | Optional default colour scheme                                          |
-
-Some clarifications. The `SchemeWsVisible` colour scheme is used when viewing multiple workspaces
-simultaneously on one monitor.
-
-The `SchemeWsNorm` scheme is actually not referenced internally directly, but is set as the `scheme`
-value  for the workspace module in the `barrules` array. The scheme defaults to `4` which is the
-fifth element listed for the colour scheme enum in dusk.c, namely `SchemeWsNorm`.
-
-Also refer to the [Xresources](Xresources) page.
 
 ### Clicks
 
