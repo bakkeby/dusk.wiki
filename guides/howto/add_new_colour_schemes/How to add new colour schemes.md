@@ -58,7 +58,7 @@ of 36 new colour schemes. For brevity this guide will only demonstrate adding ne
 for the workspace icons. Adding colour schemes for visible, selected and occupied workspaces will be
 left as an exercise for the reader.
 
-The default colour scheme that is used for workspace icons is `SchemeWsNorm`, to make that unique
+The default colour scheme that is used for workspace icons is `SchemeWsNorm`. To make that unique
 per workspace we will just append a number to it and add it to the list.
 
 We then end up with:
@@ -118,8 +118,8 @@ not be loaded via Xresources. Refer to the [Xresources](Xresources) functionalit
 ## Adding the alpha values
 
 Similar to adding default colours we also add the alpha values for our new colour schemes. Unless
-you want these colours to be less (or more) transparent than the rest then just copy from the
-others.
+you want these colours to be less (or more) transparent than the rest then just follow the same
+pattern.
 
 ```c
 static const unsigned int alphas[SchemeLast][3] = {
