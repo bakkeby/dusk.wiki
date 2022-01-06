@@ -164,6 +164,10 @@ if you are using more than one theme, e.g.
 
 [![dusk_fjord_theme.jpg](features/functionality/Xresources/dusk_fjord_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.fjord_theme.txt)
 
+#### One dark theme
+
+[![dusk_one_dark_theme.jpg](features/functionality/Xresources/dusk_one_dark_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.one_dark_theme.txt)
+
 
 The above themes are available via:
    - https://github.com/bakkeby/dusk.resources/tree/master/themes
