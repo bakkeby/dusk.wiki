@@ -39,6 +39,7 @@ Here is the list of options:
 | [BarPadding](BarPadding) | Enables bar padding (adds space between the monitor edge and bar) | [Bar](Bar) |
 | [CenteredWindowName](CenteredWindowName) | Center the window name in the bar | [Bar](Bar) |
 | [ColorEmoji](ColorEmoji) | Enables color emoji support (removes Xft workaround) | [Bar](Bar) |
+| [FlexWinBorders](FlexWinBorders) | Use the SchemeFlex\* color schemes, falls back to SchemeTitle\* if disabled | [Bar](Bar) |
 | [Status2DNoAlpha](Status2DNoAlpha) | Option to not use alpha when drawing status2d text | [Bar](Bar) |
 | [Systray](Systray) | Enables a systray in the bar | [Bar](Bar) |
 | [WinTitleIcons](WinTitleIcons) | Enables icons next to window titles in the bar | [Bar](Bar) |
