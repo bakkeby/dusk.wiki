@@ -343,19 +343,6 @@ Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable colour
 Refer to the fontconfig page for details when it comes to system configuration:
 * https://freedesktop.org/software/fontconfig/fontconfig-user.html
 
-### colour variables
-
-```c
-static char normfgcolor[]                = "#C6BDBD";
-static char normbgcolor[]                = "#180A13";
-static char normbordercolor[]            = "#444444";
-...
-```
-
-These are variables that define the colours that are used for the various colour schemes.
-
-These variables are overridden by [Xresources](Xresources) if that functionality is enabled.
-
 ### alpha
 
 ```c
@@ -381,25 +368,26 @@ The foreground colour is used for text and these are always opaque.
 ### colors
 
 ```c
-static char *colors[][ColCount] = {
-	/*                       fg                bg                  border                  */
-	[SchemeNorm]         = { normfgcolor,      normbgcolor,        normbordercolor,        },
-	[SchemeSel]          = { selfgcolor,       selbgcolor,         selbordercolor,         },
+static char *colors[SchemeLast][ColCount] = {
+	/*                       fg         bg         border     resource prefix */
+	[SchemeNorm]         = { "#BE89AE", "#180A13", "#444444", "norm" },
+	[SchemeSel]          = { "#FFF7D4", "#440000", "#440000", "sel" },
 	...
 };
 ```
 
-The `colors` array defines the colours used for each colour scheme based on the
-[colour variables](#colour-variables) seen earlier in the configuration file.
+The `colors` array defines the colours used in the bar and in the window border.
 
 Each colour scheme consists of a foreground colour which is used for text, a background colour that
 is used for the background in the bar, and a border colour that is used for the border around
 windows.
 
-Should you need to add your own custom colour schemes then you can do so by expanding on the
-corresponding enum in dusk.c (or dawn.c), just search for "SchemeNorm".
+The resource prefix is used in relation to loading / overwriting the colour schemes via Xresources,
+refer to the [Xresources](Xresources) functionality for more information on that.
 
-Also refer to the [Xresources](Xresources) functionality.
+Should you need to add your own custom colour schemes then you can do so by expanding on the
+corresponding enum in dusk.c. Start by searching for "SchemeNorm". There is also a
+[guide](How_to_add_new_colour_schemes) that will walk you through that.
 
 ### autostart
 
