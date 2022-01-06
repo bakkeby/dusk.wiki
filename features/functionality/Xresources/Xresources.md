@@ -146,20 +146,27 @@ if you are using more than one theme, e.g.
 
 #### Nord theme
 
-[![dusk_nord_theme.jpg](features/functionality/Xresources/dusk_nord_theme.jpg)](https://gist.github.com/bakkeby/2a6359ab18ca3141da371bad82a6345a)
+[![dusk_nord_theme.jpg](features/functionality/Xresources/dusk_nord_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.nord_theme.txt)
 
 #### Gruvbox theme
 
-[![dusk_gruvbox_theme.jpg](features/functionality/Xresources/dusk_gruvbox_theme.jpg)](https://gist.github.com/bakkeby/36990dc4d02a3b30a66e09bab815f2be)
+[![dusk_gruvbox_theme.jpg](features/functionality/Xresources/dusk_gruvbox_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.gruvbox_theme.txt)
 
 #### Dracula theme
 
-[![dusk_dracula_theme.jpg](features/functionality/Xresources/dusk_dracula_theme.jpg)](https://gist.github.com/bakkeby/dc8ab85a76bd7629e39195f7470fa56e)
+[![dusk_dracula_theme.jpg](features/functionality/Xresources/dusk_dracula_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.dracula_theme.txt)
 
 #### dwm theme
 
-[![dusk_dwm_theme.jpg](features/functionality/Xresources/dusk_dwm_theme.jpg)](https://gist.github.com/bakkeby/63eaec4652a302efb0eeff709c220b15)
+[![dusk_dwm_theme.jpg](features/functionality/Xresources/dusk_dwm_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.dwm_theme.txt)
 
+#### Fjord theme
+
+[![dusk_fjord_theme.jpg](features/functionality/Xresources/dusk_fjord_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.fjord_theme.txt)
+
+
+The above themes are available via:
+   - https://github.com/bakkeby/dusk.resources/tree/master/themes
 
 ---
 
