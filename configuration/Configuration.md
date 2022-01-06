@@ -343,6 +343,20 @@ Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable colour
 Refer to the fontconfig page for details when it comes to system configuration:
 * https://freedesktop.org/software/fontconfig/fontconfig-user.html
 
+### dmenu colours
+
+The dmenu colours define the colours used when opening dmenu from within the window manager.
+
+```c
+static char dmenunormfgcolor[] = "#BE89AE";
+static char dmenunormbgcolor[] = "#180A13";
+static char dmenuselfgcolor[] = "#FFF7D4";
+static char dmenuselbgcolor[] = "#440000";
+```
+
+These variables are used in the [dmenucmd](#commands) command and can be overwritten using
+[Xresources](Xresources).
+
 ### alpha
 
 ```c
@@ -725,10 +739,10 @@ static const char *dmenucmd[] = {
 	NULL,
 	"dmenu_run",
 	"-fn", dmenufont,
-	"-nb", normbgcolor,
-	"-nf", normfgcolor,
-	"-sb", selbgcolor,
-	"-sf", selfgcolor,
+	"-nb", dmenunormbgcolor,
+	"-nf", dmenunormfgcolor,
+	"-sb", dmenuselbgcolor,
+	"-sf", dmenuselfgcolor,
 	NULL
 };
 ```

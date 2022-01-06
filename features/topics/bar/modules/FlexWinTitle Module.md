@@ -208,10 +208,6 @@ If the focus then changes to the first client in the master area we have that:
    - the `SchemeFlexInaTTB` colour scheme is used for all clients in the stack area because the
      area is not active
 
-The colour schemes used for the window titles are also the same colour schemes that are used for
-the the window borders. By default the background colour for these schemes are used for the border
-colour as well, hence border colours are not defined separately in the configuration file.
-
 Also refer to the [Xresources](Xresources) page.
 
 ---

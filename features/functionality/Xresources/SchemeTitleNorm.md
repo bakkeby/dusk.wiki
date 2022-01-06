@@ -8,6 +8,4 @@ The scheme is also used for the bar border colour unless the
 [BarActiveGroupBorderColor](BarActiveGroupBorderColor) or the
 [BarMasterGroupBorderColor](BarMasterGroupBorderColor) functionality is enabled.
 
-In principle this may end up being removed in favour of `SchemeFlexInaTTB`.
-
 Back to [Xresources](Xresources).

@@ -108,6 +108,13 @@ static char *colors[SchemeLast][ColCount] = {
 };
 ```
 
+The resource prefix of "wsnorm1", "wsnorm2", etc. are there in case you want to override these
+colours using Xresources down the line.
+
+These can then be overridden with the resource strings of "dusk.wsnorm1fgcolor",
+"dusk.wsnorm1bgcolor", "dusk.wsnorm2fgcolor", etc. If you omit these then the colours will simply
+not be loaded via Xresources. Refer to the [Xresources](Xresources) functionality for more details.
+
 ## Adding the alpha values
 
 Similar to adding default colours we also add the alpha values for our new colour schemes. Unless
@@ -151,6 +158,9 @@ static const WorkspaceRule wsrules[] = {
    {  ... SchemeWsNorm9,    SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      ...
 };
 ```
+
+If a new colour scheme were to be used for a status as an example then you would use this in the
+`scheme` column of the [barrules](Bar_Rules) config.
 
 ## Result
 
