@@ -774,7 +774,7 @@ Refer to the [Scratchpads](Scratchpads) topic for further configuration details.
 ### statusclickcmd
 
 ```c
-static const char *statusclickcmd[] = { NULL, "/path/to/statusclick", NULL };
+static const char *statusclickcmd[] = { NULL, "bin/statusbar/statusclick.sh", NULL };
 ```
 
 Button clicks that fall on top of statuses on the bar are forwarded to an external script defined

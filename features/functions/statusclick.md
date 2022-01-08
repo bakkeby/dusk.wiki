@@ -11,7 +11,7 @@ Status clicks are handled by a single external script that is defined by the `st
 variable in [config.h](Configuration#statusclickcmd):
 
 ```c
-static const char *statusclickcmd[] = { NULL, "/path/to/statusclick", NULL };
+static const char *statusclickcmd[] = { NULL, "/path/to/statusclick.sh", NULL };
 ```
 
 This script is essentially called (spawned) every time the user clicks on any of the statuses.
@@ -84,6 +84,10 @@ case $BLOCK_BUTTON in
     *) notify-send -t 2000 "clock $BLOCK_BUTTON" & ;;
 esac
 ```
+
+More example scripts can be found under the
+[dusk.resources](https://github.com/bakkeby/dusk.resources/tree/master/scripts/statusbar)
+repository.
 
 There are no external commands for the `statusclick` function.
 

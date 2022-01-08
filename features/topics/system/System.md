@@ -85,6 +85,10 @@ static Button buttons[] = {
 You may also want to have a look at [pmenu](https://github.com/phillbush/pmenu) which provides a
 pie-chart like menu.
 
+Example context menu scripts can be found under the
+[dusk.resources](https://github.com/bakkeby/dusk.resources/tree/master/scripts/context_menu)
+repository.
+
 ## Desktop Icons
 
 It is possible to have icons on the desktop like some desktop environments do. In practice this is

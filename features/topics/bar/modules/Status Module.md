@@ -95,7 +95,7 @@ for pid in $(pidof -x "status_updater.sh"); do
 done
 
 # Add an artificial sleep to wait for the IPC handler to be ready to process requests
-sleep 0.2
+sleep 0.5
 
 SETSTATUS="duskc --ignore-reply run_command setstatus"
 
@@ -121,6 +121,10 @@ while true; do
     sleep 1
 done
 ```
+
+Refer to the
+[dusk.resources](https://github.com/bakkeby/dusk.resources/tree/master/scripts/statusbar)
+repository for more example scripts.
 
 ## Custom colours in the status
 
