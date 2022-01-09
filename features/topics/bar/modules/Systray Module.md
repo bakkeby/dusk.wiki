@@ -1,4 +1,3 @@
-
 The systray module adds a system tray in the bar.
 
 ![Systray.jpg](features/functionality/Systray/Systray.jpg)

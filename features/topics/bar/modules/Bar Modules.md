@@ -19,6 +19,7 @@ Here is a list of the modules that are available by default:
 | [status](Status_Module)                      | Shows user defined content on the bar             |
 | [wintitle_hidden](WinTitle_Hidden_Module)    | Shows window titles for clients that are hidden   |
 | [wintitle_floating](WinTitle_Floating_Module)| Shows window titles for clients that are floating |
+| [powerline](Powerline_Separator_Module)      | Adds powerline separators between bar modules     |
 
 Refer to the individual pages above for more information about configuration options and what
 features they provide.
