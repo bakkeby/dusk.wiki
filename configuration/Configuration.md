@@ -360,24 +360,36 @@ These variables are used in the [dmenucmd](#commands) command and can be overwri
 ### alpha
 
 ```c
-static const unsigned int baralpha = 0xc0;
-static const unsigned int borderalpha = OPAQUE;
-static const unsigned int alphas[][3] = {
-	/*                       fg      bg        border     */
-	[SchemeNorm]         = { OPAQUE, baralpha, borderalpha },
-	[SchemeSel]          = { OPAQUE, baralpha, borderalpha },
-	...
+static const unsigned int alphas[SchemeLast][3] = {
+	/*                       fg      bg      border */
+	[SchemeNorm]         = { OPAQUE, 0xd0,   OPAQUE },
 };
 ```
 
 The alpha configuration controls the transparency levels of colours used in the bar and this is
 defined on a per colour scheme basis.
 
-The `baralpha` variable control the transparency level of the background colour.
+If a colour scheme is not explicitly listed in the `alphas` array above then they will default to
+having an opaque foreground, a background opacity of `0xd0`, and an opaque client border.
 
-The `borderalpha` variable control the transparency level of the window border.
+In other words you do not need to add colour schemes here unless you want something that has more
+or less opacity than the defaults.
 
-The foreground colour is used for text and these are always opaque.
+`SchemeNorm` is listed here primarily as an example for how to configure this, but also because many
+compilers do not like empty initialisers.
+
+The foreground (fg) colour transparency is used for text and is by default opaque.
+
+The background (bg) colour transparency is by default `0xd0` (about 82% opacity).
+
+The client border colour transparency is by default opaque.
+
+Should you, for whatever reason, want to change the default alpha values then refer to the following
+variable in `drw.c`:
+
+```c
+static const unsigned int alpha_default[] = { 0xffU, 0xd0U, 0xffU };
+```
 
 ### colors
 

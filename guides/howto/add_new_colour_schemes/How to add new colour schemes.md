@@ -117,27 +117,18 @@ not be loaded via Xresources. Refer to the [Xresources](Xresources) functionalit
 
 ## Adding the alpha values
 
-Similar to adding default colours we also add the alpha values for our new colour schemes. Unless
-you want these colours to be less (or more) transparent than the rest then just follow the same
-pattern.
+If you want your new colour scheme to have a transparency level different to the
+[defaults](Connfiguration#alpha) then you can add custom transparency settings here.
 
 ```c
 static const unsigned int alphas[SchemeLast][3] = {
-	...
-	[SchemeFlexSelTTMI]  = { OPAQUE, baralpha, borderalpha },
-	[SchemeFlexSelTTMIC] = { OPAQUE, baralpha, borderalpha },
-	[SchemeFlexSelFloat] = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm1]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm2]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm3]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm4]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm5]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm6]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm7]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm8]      = { OPAQUE, baralpha, borderalpha },
-	[SchemeWsNorm9]      = { OPAQUE, baralpha, borderalpha },
+	/*                       fg      bg      border */
+	[SchemeNorm]         = { OPAQUE, 0xd0,   OPAQUE },
 };
 ```
+
+If you are fine with the default transparency levels, however, then you do not need to add anything
+above.
 
 ## Using the new colour schemes
 
