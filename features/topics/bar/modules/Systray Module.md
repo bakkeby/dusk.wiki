@@ -27,31 +27,28 @@ Any handling of clicks on systray icons will be application specific.
 
 ## Compositors
 
-If you are using a compositor that renders shadows then it is recommended to avoid rendering
-shadows beneath the systray.
+If you are using a compositor then it is recommended to avoid rendering shadows, rounded corners,
+and blur for the systray window (if the compositor supports those).
 
 The class hint for the systray for the window manager is simply "systray" and here is an example
 configuration for picom:
 
 ```c
-shadow-exclude = [
-  ...
   "class_g = 'systray'",
-  ...
-];
-
 ```
 
-Alternatively one can also exclude shadows based on the window type like this:
+Alternatively one can also exclude the systray based on the window type like this:
 
 ```c
-shadow-exclude = [
-   ...
-   "_NET_WM_WINDOW_TYPE@:32a *= '_NET_WM_WINDOW_TYPE_DOCK'",
-   ...
-];
-
+  "_NET_WM_WINDOW_TYPE@:32a *= '_NET_WM_WINDOW_TYPE_DOCK'",
 ```
+
+You should consider adding the systray to the following exclude options:
+  - `shadow-exclude`
+  - `blur-background-exclude`
+  - `rounded-corners-exclude`
+  - `fade-exclude`
+  - `focus-exclude`
 
 ## Compatibility
 
