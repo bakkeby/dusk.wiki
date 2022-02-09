@@ -43,6 +43,12 @@ Alternatively one can also exclude the systray based on the window type like thi
   "_NET_WM_WINDOW_TYPE@:32a *= '_NET_WM_WINDOW_TYPE_DOCK'",
 ```
 
+or in more recent versions of picom:
+
+```c
+  "window_type = 'dock'",
+```
+
 You should consider adding the systray to the following exclude options:
   - `shadow-exclude`
   - `blur-background-exclude`

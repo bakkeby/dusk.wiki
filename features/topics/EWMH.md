@@ -553,24 +553,14 @@ window to allow for a seamless experience when doing a live restart of the windo
 
 Refer to the [restart](restart) function for more details on this.
 
-## \_DUSK\_CLIENT\_FLAGS1
+## \_DUSK\_CLIENT\_FLAGS
 
 Custom property that is set on a client window so that it can retain client flags set across
-restarts. This contains the lower 32 bits of the 64 bit unsigned long value that stores client
-flags.
+restarts. The first value contains the lower 32 bits while the second value contains the upper 32
+bits of the 64 bit unsigned long value that stores client flags.
 
 ```c
-_DUSK_CLIENT_FLAGS1(CARDINAL) = 8454144
-```
-
-## \_DUSK\_CLIENT\_FLAGS2
-
-Custom property that is set on a client window so that it can retain client flags set across
-restarts. This contains the upper 32 bits of the 64 bit unsigned long value that stores client
-flags.
-
-```c
-_DUSK_CLIENT_FLAGS2(CARDINAL) = 536870912
+_DUSK_CLIENT_FLAGS(CARDINAL) = 8454144 536870912
 ```
 
 ## \_DUSK\_CLIENT\_FIELDS
@@ -583,12 +573,12 @@ relative to other client windows on the same workspace.
 _DUSK_CLIENT_FIELDS(CARDINAL) = 70
 ```
 
-## \_DUSK\_WORKSPACE\_\#
+## \_DUSK\_WORKSPACE
 
 Custom properties that are set on the root window to persist workspace information across restarts.
 
-One atom is set per workspace and the atom contains a 32 bit value that has a binary representation
-on the following form:
+This atom contains one item per workspace and each item contains a 32 bit value that has a binary
+representation on the following form:
 
 ```
 000|1|0|0000|0000|0001|0001|000|000|001|0|1
@@ -612,7 +602,7 @@ This means that the following will be retained following a restart:
 * whether the workspace was pinned to the monitor or not
 
 ```c
-_DUSK_WORKSPACE_8(CARDINAL) = 268437508
+_DUSK_WORKSPACE(CARDINAL) = 275810308 270536710 275120132 270536708 268992516 268992516 268474374 268992519 268992516
 ```
 
 ## \_DUSK\_FLOATPOS\_\#
