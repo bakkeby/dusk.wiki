@@ -51,6 +51,7 @@ Below is the list of available flags:
 | [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow | [Swallow](Swallow) |
 | [NoSwallow](NoSwallow) | Indicates that the client should never be swallowed if launched by a terminal | [Swallow](Swallow) |
 | [RioDrawNoMatchPID](RioDrawNoMatchPID) | Do not match PID for this client when spawning via riospawn | [Spawn](Spawn) |
+| [Debug](Debug_(flag)) | Enables debug logging on a per client basis | [Window](Window) |
 | [Urgent](Urgent) | Indicates that the client urgently needs attention | [Window](Window) |
 | [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch | [Window](Window) |
 | [Disallowed](Disallowed) | Indicates that the window is disallowed in the window manager and will be forcibly killed on launch | [Window](Window) |

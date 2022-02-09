@@ -36,6 +36,7 @@ Here is a list of flags that related to windows.
 
 | Flag   | Description   |
 |--------|---------------|
+| [Debug](Debug_(flag)) | Enables debug logging on a per client basis |
 | [Urgent](Urgent) | Indicates that the client urgently needs attention |
 | [Centered](Centered) | Indicates that the client, if floating, should be centered on the screen on launch |
 | [Disallowed](Disallowed) | Indicates that the window is disallowed in the window manager and will be forcibly killed on launch |
