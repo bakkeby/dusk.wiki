@@ -408,8 +408,8 @@ Each colour scheme consists of a foreground colour which is used for text, a bac
 is used for the background in the bar, and a border colour that is used for the border around
 windows.
 
-The resource prefix is used in relation to loading / overwriting the colour schemes via Xresources,
-refer to the [Xresources](Xresources) functionality for more information on that.
+The resource prefix is used in relation to loading / overwriting the colour schemes via Xresources.
+Refer to the [Xresources](Xresources) functionality for more information on that.
 
 Should you need to add your own custom colour schemes then you can do so by expanding on the
 corresponding enum in dusk.c. Start by searching for "SchemeNorm". There is also a
@@ -654,11 +654,12 @@ Refer to the [Scratchpads](Scratchpads) topic for general information about scra
 ```c
 #define WSKEYS(MOD,KEY,NAME) \
 	{ KeyPress,   MOD,                      KEY,      comboviewwsbyname,   {.v = NAME} }, \
+	{ KeyPress,   MOD|Alt,                  KEY,      enablewsbyname,      {.v = NAME} }, \
 	{ KeyPress,   MOD|Shift,                KEY,      movetowsbyname,      {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl,                 KEY,      sendtowsbyname,      {.v = NAME} }, \
 	{ KeyPress,   MOD|Ctrl|Shift,           KEY,      movealltowsbyname,   {.v = NAME} }, \
 	{ KeyPress,   MOD|Ctrl|Alt,             KEY,      moveallfromwsbyname, {.v = NAME} }, \
-	{ KeyPress,   MOD|Ctrl,                 KEY,      swapwsbyname,        {.v = NAME} }, \
-	{ KeyPress,   MOD|Alt,                  KEY,      enablewsbyname,      {.v = NAME} }, \
+	{ KeyPress,   MOD|Ctrl|Alt|Shift,       KEY,      swapwsbyname,        {.v = NAME} }, \
 ```
 The `WSKEYS` macro makes it easier to set up repeating keybindings that are to be the same
 for all workspaces.
@@ -672,8 +673,8 @@ This is used in the [keys](#keys) section to set up keybindings for nine workspa
 	...
 ```
 
-The nine calls above will each set up the five keybindings as shown in the macro giving a total
-of 45 keybindings.
+The nine calls above will each set up the seven keybindings as shown in the macro giving a total
+of 63 keybindings.
 
 Refer to the [Workspaces](Workspaces) topic.
 

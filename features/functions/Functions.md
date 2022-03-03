@@ -118,6 +118,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Workspaces](Workspaces) | [movews](movews) | Move a client window to another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
 | [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
+| [Workspaces](Workspaces) | [sendtowsbyname](sendtowsbyname) | Moves the currently active window to the workspace with a given name while inverting ViewOnWs functionality |
 | [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
 | [Workspaces](Workspaces) | [moveallfromwsbyname](moveallfromwsbyname) | Moves all windows from a workspace with a given name to the current workspace |
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |

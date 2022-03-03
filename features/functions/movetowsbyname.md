@@ -13,6 +13,6 @@ External command:
 $ duskc run_command movetowsbyname "6"  # move the selected client to workspace 6
 ```
 
-Also see [clienttomon](clienttomon).
+Also see [clienttomon](clienttomon) and [sendtowsbyname](sendtowsbyname).
 
 Back to [Functions](Functions) > [Workspace](Workspace).
