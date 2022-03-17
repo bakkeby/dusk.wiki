@@ -77,6 +77,7 @@ These are generally not intended to be manually set via client rules or otherwis
 |------------------|---------------|----------------|
 | [NeedResize](NeedResize) | Internal flag indicating that the client needs to be resized later | [EWMH](EWMH) |
 | [Transient](Transient) | Whether the client has the transient for hint | [EWMH](EWMH) |
+| [RefreshSizeHints](RefreshSizeHints) | Internal flag used to indicate that the size hints for the window should be updated | [EWMH](EWMH)
 | [MoveResize](MoveResize) | Used internally to indicate that the client is being moved or resized | [Floating](Floating) |
 | [MovePlace](MovePlace) | Used internally to indicate that the client is being moved within stack | [Floating](Floating) |
 | [NeverFocus](NeverFocus) | Indicates that the client should never receive focus | [Focus](Focus) |
