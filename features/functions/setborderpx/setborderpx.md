@@ -8,11 +8,9 @@ A positive value increases the border size by that amount of pixels.
 
 A negative value decreases the border size by that amount of pixels.
 
-A value of 0 resets the border size back to the default.
+A value of 0 toggles between default border size and no border.
 
 ![setborderpx.gif](features/functions/setborderpx/setborderpx.gif)
-
-This works best if the [BarBorder](BarBorder) functionality is disabled.
 
 There are no default keybindings for this function.
 
