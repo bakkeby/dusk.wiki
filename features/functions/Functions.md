@@ -32,6 +32,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Bar](Bar) | [showhideclient](showhideclient) | Allows hiding and revealing hidden clients by right-clicking window titles in the bar |
 | [Bar](Bar) | [togglebar](togglebar) | Toggles the display of the bar on and off for the current monitor |
 | [Bar](Bar) | [togglebarpadding](togglebarpadding) | Helper function to toggle the bar padding on and off |
+| [Bar](Bar) | [togglecompact](togglecompact) | Helper function to toggle compact view on and off |
 | [Bar](Bar) | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [Bar](Bar) | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
 | [Bar](Bar) | [setstatus](setstatus) | Used externally to set custom statuses |

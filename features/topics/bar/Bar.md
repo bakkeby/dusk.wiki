@@ -71,6 +71,7 @@ Here is a list of functions that are related to the bar.
 | [showhideclient](showhideclient) | Allows hiding and revealing hidden clients by right-clicking window titles in the bar |
 | [togglebar](togglebar) | Toggles the display of the bar on and off for the current monitor |
 | [togglebarpadding](togglebarpadding) | Helper function to toggle the bar padding on and off |
+| [togglecompact](togglecompact) | Helper function to toggle compact view on and off |
 | [showbar](showbar) | Combines with hidebar to temporarily show a bar while a key combination is held down |
 | [hidebar](hidebar) | Combines with showbar to hide the bar when a key combination is released |
 | [setstatus](setstatus) | Used externally to set custom statuses |
