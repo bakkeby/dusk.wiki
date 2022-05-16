@@ -283,7 +283,7 @@ Refer to the [WorkspaceLabels](WorkspaceLabels) functionality page for more deta
 ### functionality
 
 ```c
-static unsigned long functionality = 0
+static uint64_t functionality = 0
 //	|AutoReduceNmaster // automatically reduce the number of master clients if one is closed
 //	|SmartGaps // enables no or increased gaps if there is only one visible window
 //	|SmartGapsMonocle // enforces no gaps in monocle layout
@@ -356,6 +356,22 @@ static char dmenuselbgcolor[] = "#440000";
 
 These variables are used in the [dmenucmd](#commands) command and can be overwritten using
 [Xresources](Xresources).
+
+### resources
+
+```c
+/* Xresources preferences to load at startup. */
+static const ResourcePref resources[] = {
+	{ "dmenunormfgcolor", STRING, &dmenunormfgcolor },
+	{ "dmenunormbgcolor", STRING, &dmenunormbgcolor },
+	{ "dmenuselfgcolor", STRING, &dmenuselfgcolor },
+	{ "dmenuselbgcolor", STRING, &dmenuselbgcolor },
+	{ "dmenufont", STRING, &dmenufont },
+};
+```
+
+The Xresource preferences contain additional variables whose values can be overridden by data
+in [Xresources](Xresources).
 
 ### alpha
 

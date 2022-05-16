@@ -135,6 +135,52 @@ X resources can also be reloaded during runtime by using the [xrdb](xrdb) functi
 
 ---
 
+The [resources](Configuration#resources) array allows the user to further customise values that
+can be overridden using X resources.
+
+```c
+/* Xresources preferences to load at startup. */
+static const ResourcePref resources[] = {
+   { "dmenunormfgcolor", STRING, &dmenunormfgcolor },
+   { "dmenunormbgcolor", STRING, &dmenunormbgcolor },
+   { "dmenuselfgcolor", STRING, &dmenuselfgcolor },
+   { "dmenuselbgcolor", STRING, &dmenuselbgcolor },
+   { "dmenufont", STRING, &dmenufont },
+};
+```
+
+Each resource preference consists of three fields; the name of the resource string to be looked up,
+the type of value it is (one of `STRING`, `INTEGER` or `FLOAT`), and a reference to the variable
+that is to take the value as defined by the X resource string. The destination variable must also
+not be a constant.
+
+As an example to allow the master stack factor (`mfact`) to be controlled using X resources the
+`const` indicator for the variable would have to be removed.
+
+```diff
+-static const float mfact     = 0.50; /* factor of master area size [0.05..0.95] */
++static       float mfact     = 0.50; /* factor of master area size [0.05..0.95] */
+```
+
+Then an entry is added to the `resources` array:
+
+```c
+   { "mfact", FLOAT, &mfact },
+```
+
+In the .Xresources file the master stack factor can then be specified using:
+
+```c
+dusk.mfact: 0.35
+```
+
+Note that workspace rules as an example can specify the master stack factor which means that the
+above would have no effect. Additionally some workspace settings are persisted across seamless
+restarts. This means that while X resource values are read and set on the initial startup any
+subsequent changes to .Xresources may not have any effect using [xrdb](xrdb) or when restarting.
+
+---
+
 ### Example setup
 
 Note that you can use `#include` in your .Xresources file which will make it easier to maintain

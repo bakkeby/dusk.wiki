@@ -8,7 +8,7 @@ variable in [config.h](Configuration#functionality):
 
 ```c
 /* See util.h for options */
-static unsigned long functionality = 0
+static uint64_t functionality = 0
 //	|AutoReduceNmaster // automatically reduce the number of master clients if one is closed
 //	|SmartGaps // enables no gaps if there is only one visible window
 //	|SmartGapsMonocle // enforces no (outer) gaps in monocle layout

@@ -111,7 +111,7 @@ static const int enablegaps  = 1;    /* whether gaps are enabled by default or n
 In this example the `config.functionality.h` would only contain the `functionality` variable:
 ```c
 /* See util.h for options */
-static unsigned long functionality = 0
+static uint64_t functionality = 0
 //	|AutoReduceNmaster // automatically reduce the number of master clients if one is closed
 //	|SmartGaps // enables no or increased gaps if there is only one visible window
 //	|SmartGapsMonocle // enforces no gaps in monocle layout

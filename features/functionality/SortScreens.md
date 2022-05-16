@@ -40,7 +40,7 @@ settings in [config.h](Configuration#functionality).
 
 ```c
 /* See util.h for options */
-static unsigned long functionality = 0
+static uint64_t functionality = 0
 ...
 //  |SortScreens // only applies on startup
 ...
