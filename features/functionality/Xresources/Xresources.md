@@ -189,35 +189,31 @@ subsequent changes to .Xresources may not have any effect using [xrdb](xrdb) or 
 ### Example setup
 
 Note that you can use `#include` in your .Xresources file which will make it easier to maintain
-if you are using more than one theme, e.g.
-
-```c
-#include "/path/to/theme.txt"
-```
+if you are using more than one theme.
 
 #### Nord theme
 
-[![dusk_nord_theme.jpg](features/functionality/Xresources/dusk_nord_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.nord_theme.txt)
+![dusk_nord_theme.jpg](features/functionality/Xresources/dusk_nord_theme.jpg)
 
 #### Gruvbox theme
 
-[![dusk_gruvbox_theme.jpg](features/functionality/Xresources/dusk_gruvbox_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.gruvbox_theme.txt)
+![dusk_gruvbox_theme.jpg](features/functionality/Xresources/dusk_gruvbox_theme.jpg)
 
 #### Dracula theme
 
-[![dusk_dracula_theme.jpg](features/functionality/Xresources/dusk_dracula_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.dracula_theme.txt)
+![dusk_dracula_theme.jpg](features/functionality/Xresources/dusk_dracula_theme.jpg)
 
 #### dwm theme
 
-[![dusk_dwm_theme.jpg](features/functionality/Xresources/dusk_dwm_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.dwm_theme.txt)
+![dusk_dwm_theme.jpg](features/functionality/Xresources/dusk_dwm_theme.jpg)
 
 #### Fjord theme
 
-[![dusk_fjord_theme.jpg](features/functionality/Xresources/dusk_fjord_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.fjord_theme.txt)
+![dusk_fjord_theme.jpg](features/functionality/Xresources/dusk_fjord_theme.jpg)
 
 #### One dark theme
 
-[![dusk_one_dark_theme.jpg](features/functionality/Xresources/dusk_one_dark_theme.jpg)](https://github.com/bakkeby/dusk.resources/blob/master/themes/dusk.xresources.one_dark_theme.txt)
+![dusk_one_dark_theme.jpg](features/functionality/Xresources/dusk_one_dark_theme.jpg)
 
 
 The above themes are available via:
