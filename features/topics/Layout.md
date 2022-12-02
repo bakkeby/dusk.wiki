@@ -182,9 +182,7 @@ Here is a list of functions relating to the layout.
 | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
 | [rotatelayoutaxis](rotatelayoutaxis) | Cycles through the various layout axes in a flextile-deluxe layout |
 | [setlayoutaxisex](setlayoutaxisex) | Sets flextile-deluxe layout split or arrangements externally |
-| [setlayout](setlayout) | Internal function to set the layout via reference |
-| [setlayoutex](setlayoutex) | External function to set the layout via index |
-| [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
+| [setlayout](setlayout) | Internal function to set the layout via index |
 | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
 
 ## Functionality

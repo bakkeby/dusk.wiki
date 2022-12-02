@@ -17,6 +17,6 @@ duskc run_command cyclelayout 1   # cycle to next layout (clockwise)
 duskc run_command cyclelayout -1  # cycle to next layout (counter-clockwise)
 ```
 
-Also see the [setlayoutex](setlayoutex) function.
+Also see the [setlayout](setlayout) function.
 
 Back to [Functions](Functions) > [Layout](Layout).

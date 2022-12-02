@@ -73,9 +73,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Layout](Layout) | [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
 | [Layout](Layout) | [rotatelayoutaxis](rotatelayoutaxis) | Cycles through the various layout axes in a flextile-deluxe layout |
 | [Layout](Layout) | [setlayoutaxisex](setlayoutaxisex) | Sets flextile-deluxe layout split or arrangements externally |
-| [Layout](Layout) | [setlayout](setlayout) | Internal function to set the layout via reference |
-| [Layout](Layout) | [setlayoutex](setlayoutex) | External function to set the layout via index |
-| [Layout](Layout) | [setlayoutsafe](setlayoutsafe) | External IPC function to set the layout via pointer |
+| [Layout](Layout) | [setlayout](setlayout) | Internal function to set the layout via index |
 | [Layout](Layout) | [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
 | [Marking](Marking) | [mark](mark) | Marks the selected client for group action |
 | [Marking](Marking) | [markall](markall) | Marks all clients on the current workspace for group action |

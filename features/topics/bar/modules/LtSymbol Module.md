@@ -29,7 +29,7 @@ on in the button bindings.
 Example bindings as per the default configuration:
 
 ```c
-{ ClkLtSymbol, ..., setlayout,   {0} }, // toggles between current and previous layout
+{ ClkLtSymbol, ..., setlayout,   {-1} }, // toggles between current and previous layout
 { ClkLtSymbol, ..., cyclelayout, {.i = +1 } }, // cycle through the available layouts
 { ClkLtSymbol, ..., cyclelayout, {.i = -1 } }, // cycle through the available layouts (in reverse)
 ```
