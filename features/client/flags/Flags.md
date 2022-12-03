@@ -32,6 +32,7 @@ Below is the list of available flags:
 | [AttachBelow](AttachBelow) | Attach the client after the currently selected client | [Attach](Attach) |
 | [AttachAside](AttachAside) | Attach at the top of the stack area | [Attach](Attach) |
 | [AttachBottom](AttachBottom) | Attach at the bottom of the stack area | [Attach](Attach) |
+| [CfgReqPosRelativeToMonitor](CfgReqPosRelativeToMonitor) | Treat x,y position of configure requests as being relative to the monitor | [EWMH](EWMH) |
 | [Fixed](Fixed) | Used when client has a fixed size where width equals height, fixed clients are always floating | [EWMH](EWMH) |
 | [IgnoreCfgReq](IgnoreCfgReq) | Ignore all configure requests coming from the client | [EWMH](EWMH) |
 | [IgnoreCfgReqPos](IgnoreCfgReqPos) | Ignore the x,y position details of configure requests coming from the client | [EWMH](EWMH) |

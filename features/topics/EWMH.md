@@ -99,7 +99,7 @@ start with "steam_app_", then the client rule matching will treat the class hint
 This allows for the corresponding client rule to match steam game windows.
 
 ```c
-{ .class = "steam_app_", .flags = SteamGame|IgnoreCfgReqPos|Floating|Centered },
+{ .class = "steam_app_", .flags = SteamGame|Floating|Centered },
 ```
 
 Also refer to the [SteamGame](SteamGame) flag set above which is used to work around some issues
