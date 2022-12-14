@@ -9,9 +9,13 @@ static const char *const autostart[] = {
 	"st", NULL,
 	NULL /* terminate */
 };
+
+static const char *const autorestart[] = {
+	NULL /* terminate */
+};
 ```
 
-The commands from this array are executed using `execvp()` and any command line arguments must be
+The commands from both arrays are executed using `execvp()` and any command line arguments must be
 added as separate strings rather than a single string that contains spaces.
 
 Here is an example of starting a compositor:
@@ -29,7 +33,8 @@ another shell as needed).
 The window manager keeps will only start programs defined in the `autostart` array during the
 initial startup. The programs will not be spawned again when [restarting](restart), thus any
 changes to this array will not result in new programs to be launched when restarting the window
-manager.
+manager. This is in contrast to the `autorestart` array which holds commands that are only executed
+following a restart of the window manager.
 
 That said some scripts are better placed in your `~/.xinitrc` file if you use `startx` to start your
 window manager or in `~/.xsession` or `~/.xprofile` if you are using a login manager.

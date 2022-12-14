@@ -434,14 +434,23 @@ corresponding enum in dusk.c. Start by searching for "SchemeNorm". There is also
 ### autostart
 
 ```c
+/* List of programs to start automatically during startup only. Note that these will not be
+ * executed again when doing a restart. */
 static const char *const autostart[] = {
 	"st", NULL,
 	NULL /* terminate */
 };
+
+/* List of programs to start automatically during a restart only. These should usually be short
+ * scripts that perform specific operations, e.g. changing a wallpaper. */
+static const char *const autorestart[] = {
+	NULL /* terminate */
+};
 ```
 
-The `autostart` setting is a list of programs that are to start automatically alongside the window
-manager when it initially starts.
+The `autostart` array is a list of programs that are to start automatically alongside the window
+manager when it initially starts. The `autorestart` array are specifically for commands that are
+to be executed following a restart of the window manager.
 
 Refer to the [autostart](autostart) feature.
 
