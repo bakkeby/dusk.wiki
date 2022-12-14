@@ -26,13 +26,10 @@ static const char *const autostart[] = {
 Should you need to execute shell commands then you will need to prefix them with `"sh", "-c"` (or
 another shell as needed).
 
-The window manager keeps track of the process IDs of the programs started this way and will
-forcibly kill these processes when it [exits](quit) or [restarts](restart).
-
-In theory this means that if the process were to stop while the window manager is running and
-another program were to be assigned the very same process ID then that process could be erroneously
-terminated when the window manager restarts. Given that process IDs are assigned sequentially on
-most systems this scenario is, however, very unlikely to happen in practice.
+The window manager keeps will only start programs defined in the `autostart` array during the
+initial startup. The programs will not be spawned again when [restarting](restart), thus any
+changes to this array will not result in new programs to be launched when restarting the window
+manager.
 
 That said some scripts are better placed in your `~/.xinitrc` file if you use `startx` to start your
 window manager or in `~/.xsession` or `~/.xprofile` if you are using a login manager.

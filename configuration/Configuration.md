@@ -441,7 +441,7 @@ static const char *const autostart[] = {
 ```
 
 The `autostart` setting is a list of programs that are to start automatically alongside the window
-manager when it starts.
+manager when it initially starts.
 
 Refer to the [autostart](autostart) feature.
 
