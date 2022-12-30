@@ -271,9 +271,12 @@ Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
 
 ```c
 /* The below are only used if the WorkspaceLabels functionality is enabled */
-static char *occupied_workspace_label_format = "%s: %s"; /* format of a workspace label */
-static char *vacant_workspace_label_format = "%s";       /* format of an empty / vacant workspace */
-static int lowercase_workspace_labels = 1;               /* whether to change workspace labels to lower case */
+static char *occupied_workspace_label_format = "%s: %s";  /* format of a workspace label */
+static char *vacant_workspace_label_format = "%s";        /* format of an empty / vacant workspace */
+static int lowercase_workspace_labels = 1;                /* whether to change workspace labels to lower case */
+static int prefer_window_icons_over_workspace_labels = 0; /* whether to use window icons instead of labels if present */
+static int swap_occupied_workspace_label_format_strings = 0; /* 0 gives "icon: label", 1 gives "label: icon" */
+
 ```
 
 These settings influence how workspace labels are presented.
