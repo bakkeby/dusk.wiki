@@ -553,6 +553,16 @@ Not all layout arrangements support client factors.
 
 Refer to the [setcfact](setcfact) and [dragcfact](dragcfact) functions.
 
+### wfact
+
+The `wfact` (workspace factor) value controls the size of a workspace respective to other
+workspaces when viewing more than one at the same time.
+
+The value defaults to 1.0 for all workspaces and there are no configuration options with regards to
+this.
+
+Refer to the [setwfact](setwfact) and [dragwfact](dragwfact) functions.
+
 ### nmaster
 
 ```c

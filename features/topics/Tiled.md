@@ -47,6 +47,7 @@ Here is a list of functions relating to tiled windows.
 |-----------|--------------|
 | [dragcfact](dragcfact) | Adjusts the tiled size of a client window compared to other clients within the same area |
 | [dragmfact](dragmfact) | Adjusts the master area size of the layout compared to the stack area(s) |
+| [dragwfact](dragwfact) | Adjusts the size of the workspace compared to other workspaces when viewing multiple side-by-side |
 | [incnmaster](incnmaster) | Increases or decreases the number of clients in the master area |
 | [incnstack](incnstack) | Increases or decreases the number of clients in the primary stack area for dual stack layouts |
 | [rotatestack](rotatestack) | Rotate all clients around to have the desired client become the master window |
@@ -57,6 +58,7 @@ Here is a list of functions relating to tiled windows.
 | [pushdown](pushdown) | Push a client down the client stack on a workspace |
 | [setcfact](setcfact) | Increases or decreases the the size of the client respective to other client windows in the same area |
 | [setmfact](setmfact) | Increases or decreases the the size of the master area |
+| [setwfact](setwfact) | Increases or decreases the the size of the workspace relative to other workspaces when viewing multiple |
 | [stackpush](stackpush) | Push clients to specific positions in the client stack on a workspace |
 | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
 | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
