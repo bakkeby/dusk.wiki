@@ -24,6 +24,8 @@ typedef struct {
 	const char scratchkey;
 	const char *workspace;
 	const char *label;
+	const char swallowedby;
+	const char *iconpath;
 	int resume;
 } Rule;
 ```
@@ -38,9 +40,9 @@ The first option is to include all the fields when creating the rules, e.g.
 
 ```c
 static const Rule clientrules[] = {
-	// class      role      instance  title  wintype  transient opacity   flags   floatpos   scratchkey   workspace   label       resume
-	{ "Gimp",     NULL,     NULL,     NULL,  NULL,    0,        0,        0,      NULL,      NULL,        "4"         NULL,       0 },
-	{ "Firefox",  NULL,     NULL,     NULL,  NULL,    0,        0,        0,      NULL,      NULL,        "9"         NULL,       0 },
+	// class      role   instance  title  wintype  transient  opacity  flags  floatpos  scratchkey  ws   label  swallowedby  iconpath  resume
+	{ "Gimp",     NULL,  NULL,     NULL,  NULL,    0,         0,       0,     NULL,     NULL,       "4"  NULL,  0,           NULL,     0 },
+	{ "Firefox",  NULL,  NULL,     NULL,  NULL,    0,         0,       0,     NULL,     NULL,       "9"  NULL,  0,           NULL,     0 },
 	...
 ```
 
@@ -154,6 +156,8 @@ The client rule has five attributes:
 * `scratchkey`
 * `workspace`
 * `label`
+* `swallowedby`
+* `iconpath`
 
 The first sets the opacity / transparency level of the client. For example `.opacity = 0.80` would
 make the window 80% opaque. This depends on a compositor that takes the \_NET\_WM\_WINDOW\_OPACITY
@@ -177,6 +181,22 @@ on the workspace *name*. Refer to the [wsrules](Configuration#wsrules) configura
 The `label` attribute specifies the label of the client which is used to decorate the workspace
 icon in the bar if the [WorkspaceLabels](WorkspaceLabels) functionality is enabled.
 
+The `swallowedby` attribute is an experimental feature that aims to enable window swallowing for
+special cases where the new process is not a descendant of the window launching the process (e.g.
+like with a file manager like nautilus). Let's say that the file manager is used to open PDF files
+which opens as new windows. Now if we want those windows to be swallowed by the file manager the
+idea is that we would set a designated scratch key for the file manager client using client rules
+(just setting a scratch key, this does not have to be a full scratchpad). Then we would have other
+client rules to match on the PDF reader windows and we would set `swallowedby` to be the same key
+as set for the file manager. In principle when the PDF reader window opens it would match the
+client rule and the window manager would find the file manager to be the window that should swallow
+the PDF reader window.
+
+The `iconpath` attribute is an experimental feature that allows the user to specify the path to a
+.png file that is to be used as the window icon instead of the icon that is provided by the window
+itself (if any). The path needs to be 255 or less characters long in order for the icon not to be
+lost when performing a restart of the window manager.
+
 ## Resume
 
 By default the first rule to match a window is the rule that applies for the client.
@@ -191,7 +211,7 @@ Attribute fields of the last rule will take precedence if they are set except fo
 attribute which will result in a union of the two rules. What this means is that if the first rule
 say that the client is floating then the second rule can't override that.
 
-The practical use cases for this is very limited.
+The practical use cases for this feature is very limited.
 
 ---
 
