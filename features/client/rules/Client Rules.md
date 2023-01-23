@@ -134,7 +134,8 @@ If a filter is `NULL` (or not set) then it does not apply.
 You can generally ignore the `transient` filter as it will default to 0 and thus the rule will only
 apply to normal windows. By default client rules do not apply to [transient](Transient) windows,
 but if you add a rule that has `.transient = 1` then that rule will apply to transient windows and
-transient windows only. It is recommended to avoid specifying the workspace in client rules that
+transient windows only. If `.transient = -1` is used then the rule applies to both normal and
+transient windows. It is recommended to avoid specifying the workspace in client rules that
 apply to transient windows because such windows are expected to show up on the same workspace as the
 parent window.
 
