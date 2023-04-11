@@ -170,7 +170,7 @@ As an example to allow the master stack factor (`mfact`) to be controlled using 
 Then an entry is added to the `resources` array:
 
 ```c
-   { "mfact", FLOAT, &mfact },
+   { "dusk.mfact", FLOAT, &mfact },
 ```
 
 In the .Xresources file the master stack factor can then be specified using:
