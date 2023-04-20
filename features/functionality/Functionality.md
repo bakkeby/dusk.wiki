@@ -47,6 +47,7 @@ Here is the list of options:
 | [WorkspacePreview](WorkspacePreview) | Enables preview images to be shown when hovering workspace icons in the bar that has clients | [Bar](Bar) |
 | [DecorationHints](DecorationHints) | Omit drawing the window border if the applications asks not to | [EWMH](EWMH) |
 | [ResizeHints](ResizeHints) | Respect size hints also when windows are tiled | [EWMH](EWMH) |
+| [FocusOnClick](FocusOnClick) | Disables sloppy focus and requires mouse click to change focus between windows | [Focus](Focus) |
 | [FocusOnNetActive](FocusOnNetActive) | Allow windows demanding attention to receive focus automatically | [Focus](Focus) |
 | [RestrictFocusstackToMonitor](RestrictFocusstackToMonitor) | Option to restrict focusstack to only operate within the monitor | [Focus](Focus) |
 | [Warp](Warp) | Warp cursor to currently focused window | [Focus](Focus) |

@@ -31,6 +31,7 @@ Here is a list of functionality that is related to focus.
 
 | Functionality  | Description  |
 |----------------|--------------|
+| [FocusOnClick](FocusOnClick) | Disables sloppy focus and requires mouse click to change focus between windows |
 | [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows |
 | [FocusOnNetActive](FocusOnNetActive) | Allow windows demanding attention to receive focus automatically |
 | [RestrictFocusstackToMonitor](RestrictFocusstackToMonitor) | Option to restrict focusstack to only operate within the monitor |
