@@ -142,6 +142,10 @@ and it achieves this by caching data for the individual blocks internally.
 There is nothing that reads from the X root name here hence `dwmblocks` and similar tools will have
 no effect.
 
+Alternatively you could have a look at
+[slstatus-for-dusk](https://github.com/bakkeby/slstatus-for-dusk) which is a variant that adds
+support for updating the individual statuses of dusk on a per block basis.
+
 ---
 
 Back to [Bar](Bar) > [Bar Modules](Bar_Modules).

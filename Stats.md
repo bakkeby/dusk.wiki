@@ -3,17 +3,17 @@ Stats for the dusk wiki.
 <!-- START STATS 1 -->
 ````
   0 outstanding (0.00%)
-+ 308 completed (100.00%)
-= 308 total pages
++ 309 completed (100.00%)
+= 309 total pages
 ````
 <!-- END STATS 1 -->
 
 
 <!-- START STATS 2 -->
 ````
-Total number of words: 78819
-Size: 117M
-Last tallied: 2023-01-10 13:40:12
+Total number of words: 78987
+Size: 116M
+Last tallied: 2023-04-28 23:14:30
 ````
 <!-- END STATS 2 -->
 
