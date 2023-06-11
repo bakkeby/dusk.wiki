@@ -101,6 +101,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Tiled](Tiled) | [setcfact](setcfact) | Increases or decreases the the size of the client respective to other client windows in the same area |
 | [Tiled](Tiled) | [setmfact](setmfact) | Increases or decreases the the size of the master area |
 | [Tiled](Tiled) | [stackpush](stackpush) | Push clients to specific positions in the client stack on a workspace |
+| [Tiled](Tiled) | [stackswap](stackswap) | Swap clients at specific positions in the client stack on a workspace |
 | [Tiled](Tiled) | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |
 | [Tiled](Tiled) | [zoom](zoom) | Moves the currently selected client to become the new master |

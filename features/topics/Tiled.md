@@ -60,6 +60,7 @@ Here is a list of functions relating to tiled windows.
 | [setmfact](setmfact) | Increases or decreases the the size of the master area |
 | [setwfact](setwfact) | Increases or decreases the the size of the workspace relative to other workspaces when viewing multiple |
 | [stackpush](stackpush) | Push clients to specific positions in the client stack on a workspace |
+| [stackswap](stackswap) | Swap clients at specific positions in the client stack on a workspace |
 | [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
 | [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
 | [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |

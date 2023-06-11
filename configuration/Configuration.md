@@ -723,22 +723,25 @@ Refer to the [Workspaces](Workspaces) topic.
 	{ KeyPress,   MOD, XK_j, ACTION, {.i = INC(+1) } }, \
 	{ KeyPress,   MOD, XK_k, ACTION, {.i = INC(-1) } }, \
 	{ KeyPress,   MOD, XK_s, ACTION, {.i = PREVSEL } }, \
-	{ KeyPress,   MOD, XK_w, ACTION, {.i = 0 } }, \
-	{ KeyPress,   MOD, XK_e, ACTION, {.i = 1 } }, \
-	{ KeyPress,   MOD, XK_a, ACTION, {.i = 2 } }, \
-	{ KeyPress,   MOD, XK_z, ACTION, {.i = -1 } },
+	{ KeyPress,   MOD, XK_w, ACTION, {.i = 1 } }, \
+	{ KeyPress,   MOD, XK_e, ACTION, {.i = 2 } }, \
+	{ KeyPress,   MOD, XK_a, ACTION, {.i = 3 } }, \
+	{ KeyPress,   MOD, XK_z, ACTION, {.i = LASTTILED } },
 ```
 
 The `STACKKEYS` macro makes it easier to set up repeating keybindings that are similar for stack
 functions.
 
-This is to be set in the [keys](#keys) section, but is not used by default.
+This is to be set in the [keys](#keys) section, but is not used by default due to the number of
+keybindings that it consumes.
+
 ```c
 //	STACKKEYS(AltGr|Ctrl,       stackfocus)
 //	STACKKEYS(AltGr|Ctrl|Shift, stackpush)
+//	STACKKEYS(AltGr|Shift,      stackswap)
 ```
 
-Refer to the [stackpush](stackpush) and [stackfocus](stackfocus) functions.
+Refer to the [stacker](stacker) page for more details.
 
 ### SHCMD
 
