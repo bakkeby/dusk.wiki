@@ -147,6 +147,13 @@ Here is an example screenshot of slock running with picom utilising dual kawase 
 Also see:
    - https://wiki.archlinux.org/title/Session_lock
 
+## Auto-hiding of mouse cursor
+
+Similar to what [xbanish](https://github.com/jcs/xbanish) offers dusk can also auto-hide the mouse
+cursor when the keyboard is used.
+
+Refer to the [BanishMouseCursor](BanishMouseCursor) functionality for more details.
+
 ## Compositor
 
 A compositor handles transparency of windows and other effects like shadows.

@@ -21,6 +21,11 @@ location for future reference as you may need to recompile them to apply configu
 - extra/imlib2
 - extra/yajl
 
+### Optional dependencies
+
+- libxfixes
+- libxi
+
 ```sh
 sudo pacman -S base-devel extra/git extra/libx11 extra/libxcb extra/libxinerama extra/libxft extra/imlib2 extra/yajl
 ```
@@ -46,6 +51,11 @@ extra/libx11 1.6.12-1 [installed: 1.7.2-1]
 - libxinerama-dev
 - libimlib2-dev
 - libyajl-dev
+
+### Optional dependencies
+
+- libxfixes-dev
+- libxi-dev
 
 ```sh
 sudo apt install build-essential git libx11-dev libx11-xcb-dev libxcb-res0-dev libxinerama-dev libxft-dev libimlib2-dev libyajl-dev
@@ -83,6 +93,12 @@ libxcb-res0-dev: /usr/include/xcb/res.h
 - libxcb-devel
 - yajl-devel
 - imlib2-devel
+
+
+### Optional dependencies
+
+- libXfixes-devel
+- libXi-devel
 
 ```sh
 xbps-install -Su base-devel libX11-devel libXft-devel libXinerama-devel freetype-devel fontconfig-devel libxcb-devel yajl-devel imlib2-devel
@@ -142,7 +158,6 @@ While you likely can get this terminal via your distribution's package manager i
 compile it from scratch as it will make it easier should you want to apply customisations later on.
 
 Clone the repository.
-
 
 ```sh
 git clone https://git.suckless.org/st
