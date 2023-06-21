@@ -1,13 +1,60 @@
-With over 250 topics according to my own estimate this is likely going to be a work in progress
-for a long time.
-
-In the meantime if there is any specific information you would like covered here then let me know
-and I'll try to add that sooner rather than later.
-
 ![dusk.jpg](dusk.jpg)
 
-The dusk tiling window manager has its roots in dwm where the main differences relate to using
-workspaces instead of tags and how the bar works.
+The dusk tiling window manager has its roots in dwm and the main difference relate to using
+workspaces instead of tags.
+
+## Why use dusk?
+
+The aim of dusk is to seamlessly combine the very best that dwm has to offer in a complete package
+where everything is expected to work out of the box.
+
+If trying to integrate patches is not your thing and/or is giving you mental health issues then you
+may want to give dusk a try.
+
+## What patches are included?
+
+If you have a patch in mind then it is highly likely that said patch or equivalent functionality is
+included.
+
+dusk goes far beyond mere patches though when it comes to features.
+
+## Features
+
+There are way too many to list them all, but here are some features where dusk differentiates
+itself from dwm (and perhaps a few other tiling window managers):
+
+- it uses workspaces instead of tags where the workspace can be freely moved between monitors
+- workspaces can be pinned to designated monitors if so desired
+- flexible dynamic layouts
+- seamless restarts (applications stay on their designated workspaces and positions rather than
+  being jumbled up on the first workspace)
+- comprehensive multi-monitor support (e.g. special features for portrait vs landscape monitors)
+- intuitive mouse support (e.g. rearrange or resize tiled windows using the mouse)
+- floating windows can snap to other floating windows
+- highly configurable bar(s)
+- extensive EWMH support (which ultimately gives applications and external tools more control)
+- feature rich scratchpads that can be assigned on demand
+- asynchronous status updates with full click support (each status block is updated individually)
+
+For a more comprehensive list refer to the [Features](Features) page.
+
+### Non-features
+
+There are some things that are out of scope for this project. Here are a few ideas or topics
+that there are no plans to integrate for the time being:
+
+- manual tiling - while technically not that complicated the general workflow of dynamic tiling is
+  just so much faster and ideally the end user should not have to think about where to place the
+  next window. If manual tiling is your thing then perhaps refer to herbstluftwm or i3.
+- polybar - no additional support or integration for external bars such as polybar or lemonbar is
+  planned
+- dwmblocks, slstatus, xsetroot, etc. - all these status updater programs for dwm rely on setting
+  the X root name to update the status which is not supported here - instead each status block /
+  segment is updated individually and asynchronously from other blocks via the external dusk client
+- plain text configuration file - while possible this would make things a lot more complicated and
+  ultimately give the user less configuration options, so re-compilation will still be necessary to
+  apply configuration changes
+- Wayland support
 
 ## Backstory
 
@@ -53,10 +100,6 @@ When it came to the name going from dawn to dusk was a fairly obvious choice.
 
 The main difference between dawn and dusk is that dawn uses tags while dusk uses workspaces.
 
-dusk is actively being maintained whereas dawn is subject to bugfixes, but no new features.
-The future of dawn going forward has not yet been decided.
+dusk is actively being maintained whereas dawn is not. It remains as a public archive for those
+particularly interested.
 
-The documentation in this wiki is primarily written for dusk although most details apply to dawn
-as well.
-
-If you are unsure where to start then have a look at the [Features](Features) page.
