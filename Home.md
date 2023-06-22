@@ -56,6 +56,15 @@ that there are no plans to integrate for the time being:
   apply configuration changes
 - Wayland support
 
+### Support groups
+
+If dusk gave you a feeling of loneliness, distress, depression, anxiety or mental fatigue then you
+may want to seek help in one of these support groups:
+
+   - [r/duskwm](https://www.reddit.com/r/duskwm/)
+   - [Discord](https://discord.gg/DMA7BDc4RA)
+   - [matrix](https://matrix.to/#/#duskwm:matrix.org)
+
 ## Backstory
 
 dusk is an evolution of [dawn](https://github.com/bakkeby/dawn) which again is derived from
