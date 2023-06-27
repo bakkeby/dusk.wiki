@@ -67,7 +67,7 @@ may want to seek help in one of these support groups:
 
 ## Backstory
 
-dusk is an evolution of [dawn](https://github.com/bakkeby/dawn) which again is derived from
+dusk is an evolution of [dawn](https://github.com/bakkeby/dawn) which again was derived from
 [dwm-flexipatch](https://github.com/bakkeby/dwm-flexipatch).
 
 I like think of dwm as a puzzle video game, with DLCs provided via patches. At some point I had
