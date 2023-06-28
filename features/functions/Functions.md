@@ -86,6 +86,9 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Scratchpads](Scratchpads) | [removescratch](removescratch) | Removes scratchpad assignment for the selected client |
 | [Scratchpads](Scratchpads) | [setscratch](setscratch) | Adds scratchpad assignment for the selected client |
 | [Scratchpads](Scratchpads) | [togglescratch](togglescratch) | Toggles scratchpad clients into or out of view |
+| [Swallow](Swallow) | [swallow](swallow_function) | Force the selected client to swallow all marked clients |
+| [Swallow](Swallow) | [swallowmouse](swallowmouse) | Allows for one window to swallow another using the mouse |
+| [Swallow](Swallow) | [unswallow](unswallow) | Force the selected client to unswallow the most recently swallowed client |
 | [System](System) | [restart](restart) | Seamlessly restarts the window manager |
 | [System](System) | [quit](quit) | Exits the window manager |
 | [Tiled](Tiled) | [dragcfact](dragcfact) | Adjusts the tiled size of a client window compared to other clients within the same area |
