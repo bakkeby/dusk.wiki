@@ -34,3 +34,4 @@ Then there are concepts referred to as *topics* that may span all of the above:
 * [EWMH](EWMH)
 * [System](System)
    * [autostart](autostart)
+   * [Mouse](Mouse)

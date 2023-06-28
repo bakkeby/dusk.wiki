@@ -44,7 +44,7 @@ Here is a list of functions relating to window swallowing.
 
 ## Functionality
 
-Here is a list of functionality that is related to window swallowing.
+Here is a list of functionality related to window swallowing.
 
 | Functionality  | Description  |
 |----------------|--------------|
@@ -52,7 +52,7 @@ Here is a list of functionality that is related to window swallowing.
 
 ## Flags
 
-Here is a list of flags that related to window swallowing.
+Here is a list of flags that are related to window swallowing.
 
 | Flag   | Description   |
 |--------|---------------|
