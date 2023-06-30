@@ -19,11 +19,12 @@ window is subject to client [rules](Client_Rules).
 
 **2) non-swallowed windows launched via a terminal are centered within the geometry of the terminal**
 
-If a terminal window has the [Terminal](Terminal) flag set then it can [swallow](Swallow) X windows.
-If the window is not swallowed due to the [NoSwallow](NoSwallow) flag being set in the client rules
-(like for Xephyr as an example) and it is floating, then the window will be centered within the
-geometry of the terminal window provided that the height and width are less than that of the
-terminal. If the size of the non-swallowed window exceeds that of the terminal then it will be
+If a terminal window has the [Terminal](Terminal) flag set then it can be [swallowed](Swallow) by
+X windows started from the command line.
+If the terminal is not swallowed due to the [NoSwallow](NoSwallow) flag being set in the client
+rules for the new window (like for Xephyr as an example) and it is floating, then the window will
+be centered within the geometry of the terminal window provided that the height and width are less
+than that of the terminal. If the size of the window exceeds that of the terminal then it will be
 centered in the middle of the screen as normal.
 
 If the above scenarios is undesirable then the window can also be centered using

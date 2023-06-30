@@ -63,7 +63,7 @@ Here is the list of options:
 | [RioDrawSpawnAsync](RioDrawSpawnAsync) | Spawn the application alongside rather than after drawing area using slop | [Spawn](Spawn) |
 | [SpawnCwd](SpawnCwd) | Spawn applications in the currently selected client's working directory | [Spawn](Spawn) |
 | [Swallow](Swallow) | Enables window swallowing | [Swallow](Swallow) |
-| [SwallowFloating](SwallowFloating) | Swallow floating windows by default | [Swallow](Swallow) |
+| [SwallowFloating](SwallowFloating) | Allows floating windows to swallow by default | [Swallow](Swallow) |
 | [AllowNoModifierButtons](AllowNoModifierButtons) | Allow some window operations, like move and resize, to work without having to hold down a modifier key | [Window](Window) |
 | [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows | [Window](Window) |
 | [NoBorders](NoBorders) | Show no window border when only one client is shown | [Window](Window) |

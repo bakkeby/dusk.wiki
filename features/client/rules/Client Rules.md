@@ -25,6 +25,7 @@ typedef struct {
 	const char *workspace;
 	const char *label;
 	const char swallowedby;
+	const char swallowkey;
 	const char *iconpath;
 	int resume;
 } Rule;
@@ -40,9 +41,9 @@ The first option is to include all the fields when creating the rules, e.g.
 
 ```c
 static const Rule clientrules[] = {
-	// class      role   instance  title  wintype  transient  opacity  flags  floatpos  scratchkey  ws   label  swallowedby  iconpath  resume
-	{ "Gimp",     NULL,  NULL,     NULL,  NULL,    0,         0,       0,     NULL,     NULL,       "4"  NULL,  0,           NULL,     0 },
-	{ "Firefox",  NULL,  NULL,     NULL,  NULL,    0,         0,       0,     NULL,     NULL,       "9"  NULL,  0,           NULL,     0 },
+	// class      role   instance  title  wintype  transient  opacity  flags  floatpos  scratchkey  ws   label  swallowedby  swallowkey  iconpath  resume
+	{ "Gimp",     NULL,  NULL,     NULL,  NULL,    0,         0,       0,     NULL,     NULL,       "4"  NULL,  0,           0,          NULL,     0 },
+	{ "Firefox",  NULL,  NULL,     NULL,  NULL,    0,         0,       0,     NULL,     NULL,       "9"  NULL,  0,           0,          NULL,     0 },
 	...
 ```
 
@@ -158,6 +159,7 @@ The client rule has five attributes:
 * `workspace`
 * `label`
 * `swallowedby`
+* `swallowkey`
 * `iconpath`
 
 The first sets the opacity / transparency level of the client. For example `.opacity = 0.80` would
@@ -192,6 +194,13 @@ client rules to match on the PDF reader windows and we would set `swallowedby` t
 as set for the file manager. In principle when the PDF reader window opens it would match the
 client rule and the window manager would find the file manager to be the window that should swallow
 the PDF reader window.
+
+The `swallowkey` is in relation to the above and sets the a corresponding unique key / character
+for the terminal client.
+
+For both of the above refer to the
+[workaround for file managers](https://github.com/bakkeby/dusk/wiki/Swallow#workaround-for-file-managers)
+for an example use case.
 
 The `iconpath` attribute is an experimental feature that allows the user to specify the path to a
 .png file that is to be used as the window icon instead of the icon that is provided by the window

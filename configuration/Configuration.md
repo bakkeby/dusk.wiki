@@ -291,7 +291,7 @@ static uint64_t functionality = 0
 //	|SmartGaps // enables no or increased gaps if there is only one visible window
 //	|SmartGapsMonocle // enforces no gaps in monocle layout
 	|Systray // enables a systray in the bar
-	|Swallow // allows terminals to swallow X applications started from the command line
+	|Swallow // allows X applications started from the command line to swallow the terminal
 	...
 ;
 ```

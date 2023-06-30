@@ -11,8 +11,8 @@ gimp starts.
 Workspace 5 in this context will be shown on the monitor it currently resides on, as
 opposed to being moved to the monitor that has focus.
 
-If the window is being [swallowed](Swallow) by a terminal then the workspace of the terminal is
-used and the `SwitchWorkspace` flag has no effect.
+If the window [swallows](Swallow) a terminal then the workspace of the terminal is used and the
+`SwitchWorkspace` flag has no effect.
 
 If the window was spawned via [riospawn](riospawn) then the current workspace is used and the
 `SwitchWorkspace` flag has no effect.

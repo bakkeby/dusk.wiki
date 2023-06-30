@@ -9,9 +9,9 @@ Transient window are treated different to normal windows:
      are used
    - transient windows are by default floating](Floating)
    - transient windows are by default [centered](Centered) within the parent window
-   - transient windows are never [swallowed](Swallow)
+   - transient windows never [swallow](Swallow) terminals
 
-Setting the `Transient` flag as part of client rules have little to no effect, besides preventing
-the window from being swallowed, as it says nothing to indicate which the parent window is.
+Setting the `Transient` flag as part of client rules have little to no effect besides preventing
+the window from swallowing a terminal, as it says nothing to indicate which the parent window is.
 
 Back to [Features](Features) > [Flags](Flags).

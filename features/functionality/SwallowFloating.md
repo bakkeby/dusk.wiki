@@ -2,7 +2,7 @@ The [Swallow](Swallow) functionality allows terminal windows marked with the [Te
 flag to "swallow" X windows being started from the command line.
 
 The `SwallowFloating` functionality controls whether or not floating windows that are *not* subject
-to client [rules](Client_Rules) are swallowed by default.
+to client [rules](Client_Rules) can swallow by default.
 
 The rationale is that if a client is subject to client rules then a [NoSwallow](NoSwallow) flag
 could have been explicitly set if the intention is that the window is not to be swallowed.
