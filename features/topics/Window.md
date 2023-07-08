@@ -46,6 +46,7 @@ Here is a list of flags that related to windows.
 | [OnlyModButtons](OnlyModButtons) | Restricts button keybindings to those that involve modifiers |
 | [NoBorder](NoBorder) | Indicates that the client should not be drawn with a border around it |
 | [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client |
+| [NoWarp](NoWarp) | Disables the [Warp](Warp) functionality for the client |
 | [SteamGame](SteamGame) | Indicates that this client is a Steam game |
 | [Unmanaged](Unmanaged) | Indicates that the client is not to be managed by the window
 | [Lower](Lower) | The window is to be placed below all other windows, only used in combinaton with `Unmanaged` |
