@@ -6,7 +6,7 @@ This depends on the systray module being used in the [barrules](Configuration#ba
 default config.
 
 This is intended as a separate mechanism to disable the system tray for users who explicitly do not
-want it.
+want it. It should be noted that the `Systray` functionality can not be toggled during runtime.
 
 Refer to the [Systray Module](Systray_Module) page for more details.
 
