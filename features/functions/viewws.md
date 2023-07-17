@@ -1,6 +1,6 @@
 | Function        | Expected argument       | Default keybinding                        |
 |-----------------|-------------------------|-------------------------------------------|
-| viewws          | client pointer          | N/A                                       |
+| viewws          | workspace pointer       | N/A                                       |
 
 The `viewws` function is used to view a workspace by left-clicking on the workspace icon on the bar.
 

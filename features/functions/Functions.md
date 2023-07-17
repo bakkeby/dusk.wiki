@@ -127,6 +127,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |
+| [Workspaces](Workspaces) | [togglews](togglews) | Toggle to the previously viewed workspace on the current monitor |
 | [Workspaces](Workspaces) | [viewallwsonmon](viewallwsonmon) | View all workspaces assigned to the current monitor |
 | [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | View all workspaces assigned to the current monitor that have clients |
 | [Workspaces](Workspaces) | [viewselws](viewselws) | Change the view to only show the workspace of the selected client |

@@ -179,6 +179,7 @@ Here is a list of functions relating to workspaces.
 | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
 | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |
+| [togglews](togglews) | Toggle to the previously viewed workspace on the current monitor |
 | [viewallwsonmon](viewallwsonmon) | View all workspaces assigned to the current monitor |
 | [viewalloccwsonmon](viewalloccwsonmon) | View all workspaces assigned to the current monitor that have clients |
 | [viewselws](viewselws) | Change the view to only show the workspace of the selected client |
