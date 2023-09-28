@@ -71,7 +71,8 @@ Here is the list of options:
 | [ViewOnWs](ViewOnWs) | Follow a window to the workspace it is being moved to | [Workspaces](Workspaces) |
 | [GreedyMonitor](GreedyMonitor) | Disables swap of workspaces between monitors | [Workspaces](Workspaces) |
 | [Xresources](Xresources) | Add support for changing colours via Xresources | [Xresources](Xresources) |
-| [BanishMouseCursor](BanishMouseCursor) | Like xbanish, hides mouse cursor when using the keyboard | [System](System) |
+| [BanishMouseCursor](BanishMouseCursor) | Like xban, hides mouse cursor when using the keyboard | [System](System) |
+| [BanishMouseCursorToCorner](BanishMouseCursorToCorner) | Like xbanish, hides mouse cursor when using the keyboard | [System](System) |
 | [Debug](Debug) | Enables additional debug output | [System](System) |
 
 Back to [Features](Features).

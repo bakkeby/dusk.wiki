@@ -102,9 +102,10 @@ Here is a list of client flags relating to scratchpads.
 
 | Flag   | Description   |
 |--------|---------------|
-| [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled |
-| [SemiScratchpad](SemiScratchpad) | A window that switches between being a normal window and a scratchpad window | [Scratchpads](Scratchpads) |
 | [Invisible](Invisible) | By default all clients are visible, used by scratchpads to hide clients |
+| [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled |
+| [SemiScratchpad](SemiScratchpad) | A window that switches between being a normal window and a scratchpad window |
+| [Permanent](Permanent) | A permanent scratchpad window will hide rather than be killed when using `killclient` |
 
 ---
 

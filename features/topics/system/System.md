@@ -149,7 +149,8 @@ Also see:
 
 ## Auto-hiding of mouse cursor
 
-Similar to what [xbanish](https://github.com/jcs/xbanish) offers dusk can also auto-hide the mouse
+Similar to what [xban](https://github.com/bakkeby/xban) and
+[xbanish](https://github.com/jcs/xbanish) offers dusk can also auto-hide the mouse
 cursor when the keyboard is used.
 
 Refer to the [BanishMouseCursor](BanishMouseCursor) functionality for more details.
