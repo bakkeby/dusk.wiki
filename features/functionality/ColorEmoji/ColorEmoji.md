@@ -11,17 +11,14 @@ library) which causes a BadLength error when trying to draw a colour glyph
 To enable this you will need an updated Xft library that can handle glyphs with colour - otherwise
 the BadLength error will cause the window manager to crash.
 
-A long term fix for the libxft library is pending approval of this pull request:
-   - https://gitlab.freedesktop.org/xorg/lib/libxft/-/merge_requests/1
+A long term fix for the libXft library has been included in the v2.3.5 release
+\[[ref](https://lists.freedesktop.org/archives/xorg-announce/2022-September/003209.html)\].
 
-If you are on an arch based system then you can install the
-[libxft-bgra](https://aur.archlinux.org/packages/libxft-bgra/) package from the AUR.
+If you are on a distribution with a version of the Xft library earlier than that then you may need
+to upgrade the library manually or wait for it to be updated via official channels.
 
-If you are on any other system then either compile Xft manually or wait for the Xft library to be
-updated via official channels (this will likely take some years).
-
-Additionally, once you have an updated Xft library that supports BGRA, you will need to use a font
-that has colour emoji. The Noto Color Emoji font is a good one to start out with.
+Additionally you will need to use a font that has colour emoji characters. The Noto Color Emoji
+font is a good one to test with.
 
 Also note that the size of the emojis depends on the font size, so you may need to use a different
 font size for the emoji font compared to what you use for other fonts in order for emojis to look
