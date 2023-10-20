@@ -147,13 +147,12 @@ If a monitor is added or activated via `xrandr` then workspaces will be subject 
 across the available monitors.
 
 The redistribution is subject to the following rules:
-   - if a workspace is pinned then it remains where it is
    - if the workspace rule for the workspace had a `monitor` attribute that matches that of the
-     new monitor then that workspace will be assigned to that monitor - if the workspace rule also
-     had a `pinned` attribute then the workspace will be pinned to the new monitor
-   - if the workspace rule has a `monitor` attribute that is less than that of the new monitor, then
-     they remain where they are
-   - the remaining workspaces are subject to be redistributed evenly across the available monitors
+     new monitor then that workspace will be assigned to that monitor
+      - if the workspace rule also had a `pinned` attribute then the workspace will be pinned to
+         the new monitor
+   - the remaining workspaces will be redistributed evenly across the available monitors
+      - if a workspace is pinned then it will lose that attribute
 
 The distribution of the remaining workspaces happens as outlined in scenario 1.
 
