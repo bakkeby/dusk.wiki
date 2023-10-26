@@ -16,14 +16,20 @@ static char font1[60] = "monospace:size=10";
 static char font2[60] = "";
 static char font3[60] = "";
 static char font4[60] = "";
-static const char *fonts[] = { font1, font2, font3, font4 };
 ```
-The value of `60` in the above example is how much space is reserved for each font string. This is
-needed because of the way the resource strings are written to the same place in memory. Without this
-we would run into a segmentation fault if the resource string would exceed the size of the original
+
+Note that the value of `60` above is how much space is reserved for each font string. This is needed
+because of the way the resource strings are written to the same place in memory. Without this we
+would run into a segmentation fault if the resource string would exceed the size of the original
 string.
 
-Then we add resource hooks for those placeholder variables in the `resources` array.
+Then we add those placeholders to the `fonts` array, replacing "monospace:size=10".
+
+```c
+static const char *fonts[] = { font1, font2, font3, font4 };
+```
+
+After that we add resource hooks for those placeholder variables in the `resources` array.
 
 ```c
 /* Xresources preferences to load at startup. */
