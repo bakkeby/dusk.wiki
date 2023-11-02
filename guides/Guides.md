@@ -7,6 +7,7 @@ Here is a list of the available guides.
    - [How to customise your bar](How_to_customise_your_bar)
    - [How to make configuration more manageable](How_to_make_configuration_more_manageable)
    - [How to override fonts using Xresources](How_to_override_fonts_using_Xresources)
+   - [How to set up scratchpads](How_to_set_up_scratchpads)
 
 # Known Issues
    - [Application specific issues](Application_specific_issues)

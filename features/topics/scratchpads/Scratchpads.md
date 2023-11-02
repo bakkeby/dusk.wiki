@@ -44,7 +44,7 @@ Here the scratch keys of "w", "e" and "r" are set for three spawn commands.
 Client rules are then set up to set the corresponding scratch keys for the window when it is
 spawned.
 
-```c
+```java
   { .instance = "spterm (w)", .scratchkey = 'w', .flags = Floating },
   { .instance = "spterm (e)", .scratchkey = 'e', .flags = Floating },
   { .instance = "spfm (r)", .scratchkey = 'r', .flags = Floating },
