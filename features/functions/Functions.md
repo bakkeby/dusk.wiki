@@ -116,15 +116,22 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Window](Window) | [setborderpx](setborderpx) | Changes the border size of clients during runtime |
 | [Window](Window) | [togglenomodbuttons](togglenomodbuttons) | Enables or disables the use of button bindings that have no modifiers |
 | [Workspaces](Workspaces) | [enablews](enablews) | Enables or disables a workspace by right-clicking the workspace icon on the bar |
+| [Workspaces](Workspaces) | [enablewsbyindex](enablewsbyindex) | Enables the nth workspace on the current monitor in addition to the current workspace |
 | [Workspaces](Workspaces) | [enablewsbyname](enablewsbyname) | Enables the workspace with a given name in addition to the current workspace |
-| [Workspaces](Workspaces) | [comboviewwsbyname](comboviewwsbyname) | Changes the view to one or more workspace with a given name |
+| [Workspaces](Workspaces) | [comboviewwsbyindex](comboviewwsbyindex) | Changes the view to one or more workspace with a given index on the current monitor |
+| [Workspaces](Workspaces) | [comboviewwsbyname](comboviewwsbyname) | Changes the view to one or more workspaces with a given name |
 | [Workspaces](Workspaces) | [movews](movews) | Move a client window to another workspace by clicking on the workspace icon on the bar |
 | [Workspaces](Workspaces) | [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
-| [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
-| [Workspaces](Workspaces) | [sendtowsbyname](sendtowsbyname) | Moves the currently active window to the workspace with a given name while inverting ViewOnWs functionality |
+| [Workspaces](Workspaces) | [movetowsbyindex](movetowsbyindex) | Moves the currently active window to the workspace with a given name |
+| [Workspaces](Workspaces) | [movetowsbyname](movetowsbyname) | Moves the currently active window to the nth workspace on the current monitor |
+| [Workspaces](Workspaces) | [sendtowsbyindex](sendtowsbyindex) | Moves the currently active window to the workspace with a given name while inverting ViewOnWs functionality |
+| [Workspaces](Workspaces) | [sendtowsbyname](sendtowsbyname) | Moves the currently active window to the nth workspace on the current monitor while inverting ViewOnWs functionality |
+| [Workspaces](Workspaces) | [movealltowsbyindex](movealltowsbyindex) | Moves all windows on the current workspace to the nth workspace on the current monitor |
 | [Workspaces](Workspaces) | [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
+| [Workspaces](Workspaces) | [moveallfromwsbyindex](moveallfromwsbyindex) | Moves all windows from the nth workspace on the current monitor to the current workspace |
 | [Workspaces](Workspaces) | [moveallfromwsbyname](moveallfromwsbyname) | Moves all windows from a workspace with a given name to the current workspace |
 | [Workspaces](Workspaces) | [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
+| [Workspaces](Workspaces) | [swapwsbyindex](swapwsbyindex) | Swaps all clients on the current workspace with all clients on the nth workspace on the current monitor |
 | [Workspaces](Workspaces) | [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
 | [Workspaces](Workspaces) | [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |
 | [Workspaces](Workspaces) | [togglews](togglews) | Toggle to the previously viewed workspace on the current monitor |
@@ -132,6 +139,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [Workspaces](Workspaces) | [viewalloccwsonmon](viewalloccwsonmon) | View all workspaces assigned to the current monitor that have clients |
 | [Workspaces](Workspaces) | [viewselws](viewselws) | Change the view to only show the workspace of the selected client |
 | [Workspaces](Workspaces) | [viewws](viewws) | View a workspace by left-clicking on the workspace icon on the bar |
+| [Workspaces](Workspaces) | [viewwsbyindex](viewwsbyindex) | Changes the view to the the nth workspace on the current monitor |
 | [Workspaces](Workspaces) | [viewwsbyname](viewwsbyname) | Changes the view to the the workspace with a given name |
 | [Workspaces](Workspaces) | [viewwsdir](viewwsdir) | View the workspace on the immediate left or right of the active workspace |
 | [Xresources](Xresources) | [xrdb](xrdb) | Reload X resources during runtime |

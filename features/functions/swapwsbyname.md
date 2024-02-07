@@ -2,7 +2,7 @@
 |-----------------|-------------------------|-------------------------------------------|
 | swapwsbyname    | string (workspace name) | `Super+Ctrl+Shift+Alt+<number>`           |
 
-The `swapwsbyname` function swaps the all the clients on the current monitor with all the clients
+The `swapwsbyname` function swaps the all the clients on the current workspace with all the clients
 on the workspace with a given name.
 
 The default configuration is such that the keybinding of `Super+Ctrl+Shift+Alt+6` will swap the
