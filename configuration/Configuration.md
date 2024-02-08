@@ -283,6 +283,33 @@ These settings influence how workspace labels are presented.
 
 Refer to the [WorkspaceLabels](WorkspaceLabels) functionality page for more details.
 
+### workspaces_per_mon
+
+```c
+/* This determines what happens with pinned workspaces on a monitor when that monitor is removed.
+ *   0 - the workspaces becomes unpinned and is moved to another monitor or
+ *   1 - the workspace clients are moved to the selected workspace on the first monitor, but
+ *       the workspace itself is hidden
+ *
+ * Non-pinned workspaces are always redistributed among the remaining monitors.
+ */
+static const int workspaces_per_mon = 0;
+```
+
+This configuration option controls how pinned workspaces are handled when the monitor they are on
+is removed.
+
+The default behaviour is that the workspace becomes unpinned and is moved to another monitor.
+
+If `workspaces_per_mon` is set to 1 then pinned workspaces will be hidden from view and any clients
+on these workspaces will be moved to the selected workspace on the first monitor.
+
+In either case if the monitor comes back again then the workspaces will be moved back to that
+monitor provided that the workspace is pinned to the designated monitor in the workspace rules.
+
+The `workspaces_per_mon` feature is specifically intended for the instructions in this
+[guide](How_to_set_up_workspaces_per_monitor).
+
 ### functionality
 
 ```c

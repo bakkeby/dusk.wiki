@@ -105,7 +105,27 @@ and the way it is used:
 	WSKEYS(Super,                               XK_9,  9)
 ```
 
-Replace the existing macro and calls with the above and that's it. Recompile and try it out.
+Replace the existing macro and calls with the above and that's it for the keybindings.
+
+The third step is optional but recommended.
+
+Enable the `workspaces_per_mon` configuration option to change the behaviour of pinned workspaces
+so that workspaces end up being hidden rather than being distributed when a monitor is removed.
+
+Without this you would end up with e.g. 18 workspaces on the remaining single monitor.
+
+```c
+/* This determines what happens with pinned workspaces on a monitor when that monitor is removed.
+ *   0 - the workspaces becomes unpinned and is moved to another monitor or
+ *   1 - the workspace clients are moved to the selected workspace on the first monitor, but
+ *       the workspace itself is hidden
+ *
+ * Non-pinned workspaces are always redistributed among the remaining monitors.
+ */
+static const int workspaces_per_mon = 1;
+```
+
+That's all. Recompile and give it a go.
 
 ---
 
