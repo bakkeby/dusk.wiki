@@ -117,10 +117,31 @@ yajl-devel-2.1.0._4      /usr/include/yajl/yajl_gen.h
 
 ## Installing dmenu
 
-It is highly recommended to install [dmenu](https://tools.suckless.org/dmenu/) as that is used as
-the default launcher for starting applications.
+It is highly recommended to install `dmenu` given that it is used as the default launcher for
+starting applications, but you can of course use another launcher of choice if you prefer.
 
-You can change to another application launcher of choice later on should you want it.
+For the most seamless experience I would recommend using my own build of dmenu which comes with a
+series of built-in features:
+   - https://github.com/bakkeby/dmenu
+
+Then make a few configuration changes to set the border width as well as bar padding. This is so
+that the menu cleanly overlaps the bar in dusk.
+
+Change the `border_width` setting to 5 pixels.
+
+```c
+static unsigned int border_width = 5;
+```
+
+and the vertical and horizontal padding to 5 pixels.
+
+```c
+static int vertpad = 5;
+static int sidepad = 5;
+```
+
+Alternatively you can use your own, grab the unpatched version on the suckless website, or try
+dmenu-flexipatch.
 
 While you likely can get this tool via your distribution's package manager it is better to compile
 it from scratch as it will make it easier should you want to apply customisations later on.
@@ -128,13 +149,19 @@ it from scratch as it will make it easier should you want to apply customisation
 Clone the repository.
 
 ```sh
-git clone https://git.suckless.org/dmenu
+git clone https://github.com/bakkeby/dmenu
 ```
 
 or
 
 ```sh
 git clone https://github.com/bakkeby/dmenu-flexipatch.git dmenu
+```
+
+or
+
+```sh
+git clone https://git.suckless.org/dmenu
 ```
 
 Then run make compile and install.
@@ -146,16 +173,14 @@ $ sudo make install
 $ cd ..
 ```
 
-The initial make is to copy the configuration template `config.def.h` to `config.h` which you can
-customise to your own liking.
+The initial make is to copy the configuration template `config.def.h` to `config.h`, the latter
+being your personal configuration file which you can customise to your own liking.
 
 ## Installing st
 
-It is highly recommended to install [st](https://st.suckless.org/) (the simple terminal) as that is
-used as the default terminal in dusk.
-
-You can use any terminal you prefer, but having st installed at a minimum will avoid you running
-into situations where you can't open any terminal.
+The default configuration for dusk uses `st` as the default terminal and a few minor things like
+scratchpads. Installing `st` is entirely optional, but we recommend including it to avoid ending
+up in a situation where one can't open any terminal.
 
 While you likely can get this terminal via your distribution's package manager it is better to
 compile it from scratch as it will make it easier should you want to apply customisations later on.
@@ -181,6 +206,25 @@ $ cd ..
 
 As with dmenu and most suckless tools the initial make is to copy the configuration template
 `config.def.h` to `config.h` which you can customise to your own liking.
+
+## Installing slstatus-for-dusk
+
+Installing `slstatus` is entirely optional, but is recommended for when you want to set up statuses.
+
+The `slstatus-for-dusk` fork allows for each of the statuses in dusk to be updated independently.
+
+```sh
+git clone https://github.com/bakkeby/slstatus-for-dusk
+```
+
+```sh
+$ cd slstatus-for-dusk
+$ make
+$ sudo make install
+$ cd ..
+```
+
+This can also be installed at a later time of course.
 
 ## Installing dusk
 
