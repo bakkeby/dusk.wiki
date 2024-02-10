@@ -271,10 +271,10 @@ Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
 
 ```c
 /* The below are only used if the WorkspaceLabels functionality is enabled */
-static char *occupied_workspace_label_format = "%s: %s";  /* format of a workspace label */
-static char *vacant_workspace_label_format = "%s";        /* format of an empty / vacant workspace */
-static int lowercase_workspace_labels = 1;                /* whether to change workspace labels to lower case */
-static int prefer_window_icons_over_workspace_labels = 0; /* whether to use window icons instead of labels if present */
+static char *occupied_workspace_label_format = "%s: %s";     /* format of a workspace label */
+static char *vacant_workspace_label_format = "%s";           /* format of an empty / vacant workspace */
+static int lowercase_workspace_labels = 1;                   /* whether to change workspace labels to lower case */
+static int prefer_window_icons_over_workspace_labels = 0;    /* whether to use window icons instead of labels if present */
 static int swap_occupied_workspace_label_format_strings = 0; /* 0 gives "icon: label", 1 gives "label: icon" */
 
 ```
@@ -343,6 +343,9 @@ static int flexwintitle_separator        = borderpx; // width of client separato
 The flexwintitle weights control the size of window titles in the bar. This allows for the window
 title of a master client to be bigger than that of stack clients as an example.
 
+A weight of 0 means above means that hidden and floating windows will not be drawn alongside tiled
+master and stack window titles.
+
 The `flexwintitle_separator` value controls the amount of space between window titles in the bar.
 
 Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
@@ -351,7 +354,7 @@ Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
 
 ```c
 static const char *fonts[]               = { "monospace:size=10" };
-static const char dmenufont[]            = "monospace:size=10";
+static const char dmenufont[60]          = "monospace:size=10";
 ```
 
 The `fonts` config is a list of font names that the window manager will use for displaying text on
@@ -378,10 +381,11 @@ Refer to the fontconfig page for details when it comes to system configuration:
 The dmenu colours define the colours used when opening dmenu from within the window manager.
 
 ```c
-static char dmenunormfgcolor[] = "#BE89AE";
-static char dmenunormbgcolor[] = "#180A13";
-static char dmenuselfgcolor[] = "#FFF7D4";
-static char dmenuselbgcolor[] = "#440000";
+static char dmenunormfgcolor[] = "#D9CFC5";
+static char dmenunormbgcolor[] = "#492B2D";
+static char dmenuselfgcolor[] = "#D9CFC5";
+static char dmenuselbgcolor[] = "#82363A";
+static char dmenubordercolor[] = "#492B2D";
 ```
 
 These variables are used in the [dmenucmd](#commands) command and can be overwritten using
@@ -396,6 +400,7 @@ static const ResourcePref resources[] = {
 	{ "dmenunormbgcolor", STRING, &dmenunormbgcolor },
 	{ "dmenuselfgcolor", STRING, &dmenuselfgcolor },
 	{ "dmenuselbgcolor", STRING, &dmenuselbgcolor },
+	{ "dmenu.border.bg.color", STRING, &dmenubordercolor },
 	{ "dmenufont", STRING, &dmenufont },
 };
 ```
@@ -442,8 +447,8 @@ static const unsigned int alpha_default[] = { 0xffU, 0xd0U, 0xffU };
 ```c
 static char *colors[SchemeLast][ColCount] = {
 	/*                       fg         bg         border     resource prefix */
-	[SchemeNorm]         = { "#BE89AE", "#180A13", "#444444", "norm" },
-	[SchemeSel]          = { "#FFF7D4", "#440000", "#440000", "sel" },
+	[SchemeNorm]         = { "#D9CFC5", "#492B2D", "#492B2D", "norm" },
+	[SchemeSel]          = { "#D9CFC5", "#82363A", "#82363A", "sel" },
 	...
 };
 ```
@@ -467,7 +472,7 @@ corresponding enum in dusk.c. Start by searching for "SchemeNorm". There is also
 /* List of programs to start automatically during startup only. Note that these will not be
  * executed again when doing a restart. */
 static const char *const autostart[] = {
-	"st", NULL,
+//	"st", NULL,
 	NULL /* terminate */
 };
 
@@ -633,25 +638,24 @@ Refer to the [Gaps](Gaps) topic and the [togglegaps](togglegaps) function.
 ```c
 /* layout(s) */
 static const Layout layouts[] = {
-	/* symbol     arrange function, { nmaster, nstack, layout, master axis, stack axis, secondary stack axis, symbol func } */
-	{ "[]=",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, TOP_TO_BOTTOM, 0, NULL } }, // default tile layout
-	{ "|||",      flextile,         { -1, -1, NO_SPLIT, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL } }, // columns
-	{ "===",      flextile,         { -1, -1, NO_SPLIT, TOP_TO_BOTTOM, TOP_TO_BOTTOM, 0, NULL } }, // rows
-	{ "[M]",      flextile,         { -1, -1, NO_SPLIT, MONOCLE, MONOCLE, 0, NULL } }, // monocle
-	{ "||=",      flextile,         { -1, -1, SPLIT_VERTICAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL } }, // columns (col) layout
-	{ ">M>",      flextile,         { -1, -1, FLOATING_MASTER, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL } }, // floating master
-	{ "[D]",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, MONOCLE, 0, NULL } }, // deck
-	{ "TTT",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL } }, // bstack
-	{ "===",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL } }, // bstackhoriz
-	{ "==#",      flextile,         { -1, -1, SPLIT_HORIZONTAL, TOP_TO_BOTTOM, GAPPLESSGRID_CFACTS, 0, NULL } }, // bstackgrid
-	{ "|M|",      flextile,         { -1, -1, SPLIT_CENTERED_VERTICAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, TOP_TO_BOTTOM, NULL } }, // centeredmaster
-	{ "-M-",      flextile,         { -1, -1, SPLIT_CENTERED_HORIZONTAL, TOP_TO_BOTTOM, LEFT_TO_RIGHT, LEFT_TO_RIGHT, NULL } }, // centeredmaster horiz
-	{ ":::",      flextile,         { -1, -1, NO_SPLIT, GAPPLESSGRID_CFACTS, GAPPLESSGRID_CFACTS, 0, NULL } }, // gappless grid
-	{ "[\\]",     flextile,         { -1, -1, NO_SPLIT, DWINDLE_CFACTS, DWINDLE_CFACTS, 0, NULL } }, // fibonacci dwindle
-	{ "(@)",      flextile,         { -1, -1, NO_SPLIT, SPIRAL_CFACTS, SPIRAL_CFACTS, 0, NULL } }, // fibonacci spiral
-	{ "[T]",      flextile,         { -1, -1, SPLIT_VERTICAL, LEFT_TO_RIGHT, TATAMI_CFACTS, 0, NULL } }, // tatami mats
- 	{ "><>",      NULL,             {0} },    /* no layout function means floating behavior */
-	{ NULL,       NULL,             {0} },    /* end of layouts marker for cyclelayouts */
+	/* symbol     arrange function, { nmaster, nstack, layout, master axis, stack axis, secondary stack axis, symbol func }, name */
+	{ "[]=",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, TOP_TO_BOTTOM, 0, NULL }, "tile" },
+	{ "|||",      flextile,         { -1, -1, NO_SPLIT, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL }, "columns" },
+	{ "===",      flextile,         { -1, -1, NO_SPLIT, TOP_TO_BOTTOM, TOP_TO_BOTTOM, 0, NULL }, "rows" },
+	{ "[M]",      flextile,         { -1, -1, NO_SPLIT, MONOCLE, MONOCLE, 0, NULL }, "monocle" },
+	{ "||=",      flextile,         { -1, -1, SPLIT_VERTICAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL }, "col" },
+	{ ">M>",      flextile,         { -1, -1, FLOATING_MASTER, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL }, "floating master" },
+	{ "[D]",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, MONOCLE, 0, NULL }, "deck" },
+	{ "TTT",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL }, "bstack" },
+	{ "===",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL }, "bstackhoriz" },
+	{ "==#",      flextile,         { -1, -1, SPLIT_HORIZONTAL, TOP_TO_BOTTOM, GAPPLESSGRID_CFACTS, 0, NULL }, "bstackgrid" },
+	{ "|M|",      flextile,         { -1, -1, SPLIT_CENTERED_VERTICAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, TOP_TO_BOTTOM, NULL }, "centeredmaster" },
+	{ "-M-",      flextile,         { -1, -1, SPLIT_CENTERED_HORIZONTAL, TOP_TO_BOTTOM, LEFT_TO_RIGHT, LEFT_TO_RIGHT, NULL }, "centeredmaster horiz" },
+	{ ":::",      flextile,         { -1, -1, NO_SPLIT, GAPPLESSGRID_CFACTS, GAPPLESSGRID_CFACTS, 0, NULL }, "gappless grid" },
+	{ "[\\]",     flextile,         { -1, -1, NO_SPLIT, DWINDLE_CFACTS, DWINDLE_CFACTS, 0, NULL }, "fibonacci dwindle" },
+	{ "(@)",      flextile,         { -1, -1, NO_SPLIT, SPIRAL_CFACTS, SPIRAL_CFACTS, 0, NULL }, "fibonacci spiral" },
+	{ "[T]",      flextile,         { -1, -1, SPLIT_VERTICAL, LEFT_TO_RIGHT, TATAMI_CFACTS, 0, NULL }, "tatami mats" },
+ 	{ "><>",      NULL,             { -1, -1 }, "floating" }, /* no layout function means floating behavior */
 };
 ```
 
@@ -741,6 +745,9 @@ This is used in the [keys](#keys) section to set up keybindings for nine workspa
 The nine calls above will each set up the seven keybindings as shown in the macro giving a total
 of 63 keybindings.
 
+Also note the alternative `WSKEYS` macro where MOD+1 through 9 brings you to the nth workspace on
+the current monitor as outlined in [this guide](How_to_set_up_workspaces_per_monitor).
+
 Refer to the [Workspaces](Workspaces) topic.
 
 ### STACKKEYS
@@ -824,6 +831,7 @@ static const char *dmenucmd[] = {
 	"-nf", dmenunormfgcolor,
 	"-sb", dmenuselbgcolor,
 	"-sf", dmenuselfgcolor,
+//	"-bb", dmenubordercolor,
 	NULL
 };
 ```
@@ -832,6 +840,9 @@ These define programs that can be started directly from the window manager and b
 includes a [launcher](System#launcher) ([dmenu](https://tools.suckless.org/dmenu/)) and a
 [terminal](System#terminal) ([st](https://st.suckless.org/)), both of which would need to be
 installed separately.
+
+The commented out line in the `dmenucmd` command is to specify the border colour of dmenu if you
+are using a version that supports that argument.
 
 The first value should be `NULL` for all commands unless they are scratchpad commands.
 
@@ -849,6 +860,9 @@ Scratchpad commands are similar to normal [commands](#commands) with the excepti
 have a single character that identifies them as a specific scratchpad. Additionally a
 [client rule](#clientrules) is set up per scratchpad to associate the spawned window with the
 scratchpad.
+
+Note that the predefined scratchpad commands and associated rules and keybindings are merely
+examples to show how scratchpads can be set up.
 
 Refer to the [Scratchpads](Scratchpads) topic for further configuration details.
 

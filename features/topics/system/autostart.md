@@ -6,7 +6,7 @@ a simple example of starting the `st` terminal automatically when the window man
 
 ```c
 static const char *const autostart[] = {
-	"st", NULL,
+//	"st", NULL,
 	NULL /* terminate */
 };
 

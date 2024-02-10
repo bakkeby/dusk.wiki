@@ -15,7 +15,7 @@ static uint64_t functionality = 0
 	|Systray // enables systray
 	|Swallow // allows terminals to swallow X applications started from the command line
 	|SwallowFloating // means swallow floating windows by default
-	|CenteredWindowName
+	|CenteredWindowName // center the window titles on the bar
 	...
 ```
 

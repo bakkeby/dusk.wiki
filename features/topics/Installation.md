@@ -149,7 +149,7 @@ it from scratch as it will make it easier should you want to apply customisation
 Clone the repository.
 
 ```sh
-git clone https://github.com/bakkeby/dmenu
+git clone https://github.com/bakkeby/dmenu.git
 ```
 
 or
@@ -214,11 +214,11 @@ Installing `slstatus` is entirely optional, but is recommended for when you want
 The `slstatus-for-dusk` fork allows for each of the statuses in dusk to be updated independently.
 
 ```sh
-git clone https://github.com/bakkeby/slstatus-for-dusk
+git clone https://github.com/bakkeby/slstatus-for-dusk.git slstatus
 ```
 
 ```sh
-$ cd slstatus-for-dusk
+$ cd slstatus
 $ make
 $ sudo make install
 $ cd ..

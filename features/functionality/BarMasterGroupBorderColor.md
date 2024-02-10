@@ -10,6 +10,6 @@ If the [BarBorder](BarBorder) functionality is disabled then `BarMasterGroupBord
 affect the gap separators of the bar.
 
 If both `BarMasterGroupBorderColor` and `BarActiveGroupBorderColor` functionalities are disabled
-then the bar border will have the border colour of the `SchemeTitleNorm` colour scheme.
+then the bar border will have the border colour of the `SchemeNorm` colour scheme.
 
 Back to [Functionality](Functionality).

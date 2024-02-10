@@ -235,6 +235,9 @@ NB: In principle adding workspaces dynamically during runtime is something that 
 to implement, but that has some implications like not having keybindings for the new workspaces and
 they would all end up having generic icons and generic arrangements.
 
+NB: It is also possible to designate workspaces to belong to a specific monitor as outlined in the
+[How to set up workspaces per monitor](How_to_set_up_workspaces_per_monitor) guide.
+
 ---
 
 Back to [Guides](Guides).
