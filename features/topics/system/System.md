@@ -144,6 +144,59 @@ Here is an example screenshot of slock running with picom utilising dual kawase 
 
 ![slock_kawase.jpg](features/topics/system/slock_kawase.jpg)
 
+Alternatively if using slock with the [dwm logo](https://tools.suckless.org/slock/patches/dwmlogo/)
+patch then here are two optional rectangle arrays to draw "DUSK", one being wider than the other.
+
+Narrow:
+
+```c
+static XRectangle rectangles[] = {
+   /* x   y   w   h */
+   {  0,  0,  1,  5 }, // D
+   {  1,  0,  1,  1 }, // D
+   {  1,  4,  1,  1 }, // D
+   {  2,  1,  1,  3 }, // D
+   {  4,  0,  1,  5 }, // U
+   {  5,  4,  1,  1 }, // U
+   {  6,  0,  1,  5 }, // U
+   {  8,  0,  3,  1 }, // S
+   {  8,  0,  1,  2 }, // S
+   {  8,  2,  3,  1 }, // S
+   { 10,  2,  1,  2 }, // S
+   {  8,  4,  3,  1 }, // S
+   { 12,  0,  1,  5 }, // K
+   { 13,  2,  1,  1 }, // K
+   { 14,  3,  1,  2 }, // K
+   { 14,  0,  1,  2 }, // K
+};
+```
+
+Wide:
+
+```c
+static XRectangle rectangles[] = {
+   /* x   y   w   h */
+   {  0,  0,  1,  5 }, // D
+   {  1,  0,  2,  1 }, // D
+   {  1,  4,  2,  1 }, // D
+   {  3,  1,  1,  3 }, // D
+   {  5,  0,  1,  4 }, // U
+   {  6,  4,  2,  1 }, // U
+   {  8,  0,  1,  4 }, // U
+   { 10,  0,  4,  1 }, // S
+   { 13,  3,  1,  1 }, // S
+   { 10,  1,  1,  2 }, // S
+   { 11,  2,  3,  1 }, // S
+   { 10,  4,  4,  1 }, // S
+   { 15,  0,  1,  5 }, // K
+   { 16,  2,  1,  1 }, // K
+   { 17,  1,  1,  1 }, // K
+   { 18,  0,  1,  1 }, // K
+   { 17,  3,  1,  1 }, // K
+   { 18,  4,  1,  1 }, // K
+};
+```
+
 Also see:
    - https://wiki.archlinux.org/title/Session_lock
 
