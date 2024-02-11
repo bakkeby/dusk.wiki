@@ -230,8 +230,8 @@ Refer to the [placemouse](placemouse) function.
 
 ```c
 /* Indicators: see lib/bar_indicators.h for options */
-static int wsindicatortype               = INDICATOR_BOTTOM_BAR_SLIM;
-static int wspinnedindicatortype         = INDICATOR_TOP_RIGHT_PIN;
+static int wsindicatortype               = INDICATOR_NONE;
+static int wspinnedindicatortype         = INDICATOR_NONE;
 static int fakefsindicatortype           = INDICATOR_PLUS;
 static int floatfakefsindicatortype      = INDICATOR_PLUS_AND_LARGER_SQUARE;
 static int floatindicatortype            = INDICATOR_TOP_LEFT_LARGER_SQUARE;
@@ -354,7 +354,7 @@ Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
 
 ```c
 static const char *fonts[]               = { "monospace:size=10" };
-static const char dmenufont[60]          = "monospace:size=10";
+static       char dmenufont[60]          = "monospace:size=10";
 ```
 
 The `fonts` config is a list of font names that the window manager will use for displaying text on
@@ -546,7 +546,7 @@ static const WorkspaceRule wsrules[] = {
 	/*                                                                     ------------------------------- schemes ------------------------------- ------ icons ------
 	   name,  monitor,  pinned,  layout,  mfact,  nmaster,  nstack,  gaps, default,          visible,          selected,         occupied,         def,   vac,  occ,  */
 	{  "1",   -1,       0,       0,       -1,    -1,       -1,      -1,    SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      "1",   "",   "[1]", },
-	{  "2",   -1,       0,       9,       .80,   -1,       -1,      -1,    SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      "2",   "",   "[2]", },
+	{  "2",   -1,       0,       0,       -1,    -1,       -1,      -1,    SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      "2",   "",   "[2]", },
 	...
 };
 ```
