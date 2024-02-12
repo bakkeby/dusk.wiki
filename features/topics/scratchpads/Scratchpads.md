@@ -78,6 +78,21 @@ used to spawn the scratchpads.
 
 Refer to the [SCRATCHKEYS](Configuration#scratchkeys) macro for more details on that.
 
+-----
+
+Tip: When using tiled scratchpads and toggling a window into view the placement in the stack can be
+controlled by setting one of the [attach](Attach) flags via client rules.
+
+If no attach flags are set in the client rules then:
+   - the window position will be determined by the
+     [attachdefault](https://github.com/bakkeby/dusk/wiki/Configuration#attachdefault) setting as
+     normal and
+   - the window will be attached at the [bottom](AttachBottom) when moved between workspaces and
+   - the window will retain its position in the stack when toggled into and out of view on the same
+     workspace
+
+-----
+
 ## Functions
 
 Here is a list of functions relating to scratchpads.
