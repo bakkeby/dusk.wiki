@@ -8,10 +8,10 @@ Note that while a \_NET\_ACTIVE\_WINDOW client message is generally received whe
 raised there is no guarantee for this to happen (it depends on the application).
 
 The same feature can be enabled on a per client basis by setting the
-[SwitchWorkspace](SwitchWorkspace) flag via client [rules](Client_Rules).
+[[SwitchWorkspace]] flag via client [rules](Client_Rules).
 
 The feature can be also disabled on a per client basis by setting the
-[NoFocusOnNetActive](NoFocusOnNetActive) flag via client rules.
+[[NoFocusOnNetActive]] flag via client rules.
 
 A \_NET\_ACTIVE\_WINDOW client message can also be received under other circumstances, such as the
 window asking for it.
@@ -26,4 +26,4 @@ $ xdo activate -N firefox || firefox
 
 ```
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

@@ -52,4 +52,4 @@ When using powerline separators it is generally recommended to avoid specifying 
 
 The exception to this is padding for the status modules due to how the padding is handled there.
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

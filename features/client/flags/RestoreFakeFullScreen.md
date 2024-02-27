@@ -8,6 +8,6 @@ for the window.
 The `RestoreFakeFullScreen` flag can be combined with the `FullScreen` flag in client rules if the
 window should start in fullscreen and exit to fake fullscreen afterwards.
 
-See the [FakeFullScreen](FakeFullScreen) and [Fullscreen](FullScreen_(flag)) flags.
+See the [[FakeFullScreen]] and [Fullscreen](FullScreen_(flag)) flags.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

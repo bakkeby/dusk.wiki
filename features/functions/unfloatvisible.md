@@ -12,6 +12,6 @@ External command:
 duskc run_command unfloatvisible  # makes all visible floating windows tiled
 ```
 
-Also see [togglefloating](togglefloating).
+Also see [[togglefloating]].
 
-Back to [Functions](Functions) > [Floating](Floating).
+Back to [[Functions]] > [[Floating]].

@@ -24,6 +24,6 @@ External command:
 $ duskc run_command enablewsbyindex "6"  # enables the 6th workspace on the current monitor
 ```
 
-Also see the [EnableWorkspace](EnableWorkspace) flag.
+Also see the [[EnableWorkspace]] flag.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

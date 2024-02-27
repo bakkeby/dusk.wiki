@@ -20,4 +20,4 @@ mouse cursor.
 Similarly to the [warp](Warp) functionality if the user let the cursor rest on the bar then the
 window manager will fall back to selecting the window that last had focus (as normal).
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

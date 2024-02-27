@@ -26,6 +26,6 @@ If the `CfgReqPosRelativeToMonitor` flag is set for the terminal the window is e
 to the position of 1124x700 (which is 100x100 pixels off the top left corner of the monitor the
 window was residing on).
 
-Also see [IgnoreCfgReq](IgnoreCfgReq).
+Also see [[IgnoreCfgReq]].
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

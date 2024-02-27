@@ -15,4 +15,4 @@ External command:
 $ duskc run_command swapwsbyindex "6"  # swap all between the current workspace with the 6th workspace
 ```
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

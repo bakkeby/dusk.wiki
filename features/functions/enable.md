@@ -13,4 +13,4 @@ External command:
 $ duskc run_command enable Warp  # enables the Warp functionality
 ```
 
-Back to [Functions](Functions) > [Functionality](Functionality).
+Back to [[Functions]] > [[Functionality]].

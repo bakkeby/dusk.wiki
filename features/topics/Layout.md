@@ -41,10 +41,10 @@ only a master and stack area.
 
 If the number of clients in the master area, controlled by the [nmaster](Configuration#nmaster)
 value, is 0 then the layout will reduce to a "no split" layout only showing the (primary) stack
-area. See the [incnmaster](incnmaster) function for more information on `nmaster`.
+area. See the [[incnmaster]] function for more information on `nmaster`.
 
 A *negative* split, e.g. `-SPLIT_VERTICAL` will result in a reversed split, e.g. the stack area
-being on the left and the master area being on the right. Refer to the [mirrorlayout](mirrorlayout)
+being on the left and the master area being on the right. Refer to the [[mirrorlayout]]
 function for more details.
 
 Then there are **fixed** versions of the above splits which do not reduce regardless of the number
@@ -94,7 +94,7 @@ The possible arrangements are:
 Some of the arrangements take [cfacts](Configuration#cfact) into account which means that the size
 of a tiled client is relative to the size of other tiled clients within the same area. In practice
 this allows for a tiled client to be resized within the respective area. See the
-[setcfact](setcfact) function for more information on that.
+[[setcfact]] function for more information on that.
 
 ## Configuration
 
@@ -154,7 +154,7 @@ Next there are four axes to consider:
 * the arrangement for the secondary stack area
 
 These are referred to as axes because each of these can be rotated via the
-[rotatelayoutaxis](rotatelayoutaxis) function to dynamically change the layout.
+[[rotatelayoutaxis]] function to dynamically change the layout.
 
 The `layout` (split) takes a value from the [splits](#splits) section above while the other three
 takes a value from the [arrangements](#arrangements) section.
@@ -165,7 +165,7 @@ Superfluous clients that do not fit into the master area overflow to the primary
 in turn to the secondary stack area if a dual stack split is used.
 
 Clients are divided evenly between the primary and secondary stack areas if `nstack` is 0, otherwise
-the value indicates the number of clients in the primary stack area. See the [incnstack](incnstack)
+the value indicates the number of clients in the primary stack area. See the [[incnstack]]
 function for more information on that.
 
 Last but not least there is an optional symbol function that you can read more about
@@ -177,12 +177,12 @@ Here is a list of functions relating to the layout.
 
 | Function  | Description  |
 |-----------|--------------|
-| [cyclelayout](cyclelayout) | Cycles through the predefined layouts |
-| [mirrorlayout](mirrorlayout) | Creates a reversed view (mirror) of the current layout |
-| [rotatelayoutaxis](rotatelayoutaxis) | Cycles through the various layout axes in a flextile-deluxe layout |
-| [setlayoutaxisex](setlayoutaxisex) | Sets flextile-deluxe layout split or arrangements externally |
-| [setlayout](setlayout) | Internal function to set the layout via index |
-| [layoutconvert](layoutconvert) | Switches between horizontal and vertical orientation of the layout |
+| [[cyclelayout]] | Cycles through the predefined layouts |
+| [[mirrorlayout]] | Creates a reversed view (mirror) of the current layout |
+| [[rotatelayoutaxis]] | Cycles through the various layout axes in a flextile-deluxe layout |
+| [[setlayoutaxisex]] | Sets flextile-deluxe layout split or arrangements externally |
+| [[setlayout]] | Internal function to set the layout via index |
+| [[layoutconvert]] | Switches between horizontal and vertical orientation of the layout |
 
 ## Functionality
 
@@ -190,14 +190,14 @@ Here is a list of functionality that are related to the layout.
 
 | Functionality   | Description   |
 |-----------------|---------------|
-| [AutoReduceNmaster](AutoReduceNmaster) | Automatically reduce the number of master clients if one is closed |
-| [CenterSizeHintsClients](CenterSizeHintsClients) | Center tiled clients subject to size hints within their tiled area |
-| [SmartLayoutConvertion](SmartLayoutConvertion) | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
+| [[AutoReduceNmaster]] | Automatically reduce the number of master clients if one is closed |
+| [[CenterSizeHintsClients]] | Center tiled clients subject to size hints within their tiled area |
+| [[SmartLayoutConvertion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
 
 ---
 
-Also refer to the [Gaps](Gaps) topic.
+Also refer to the [[Gaps]] topic.
 
 ---
 
-Back to [Features](Features).
+Back to [[Features]].

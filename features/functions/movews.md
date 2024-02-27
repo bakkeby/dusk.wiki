@@ -9,6 +9,6 @@ There are no default keybindings for this function.
 
 There are no external commands for this function.
 
-See the [movetowsbyname](movetowsbyname) function.
+See the [[movetowsbyname]] function.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

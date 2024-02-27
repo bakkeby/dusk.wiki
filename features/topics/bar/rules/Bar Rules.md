@@ -1,6 +1,6 @@
 The bar rules control which modules are present on a bar and their position on the bar.
 
-Refer to the [Bar Placement](Bar_Placement) page for details on how to create additional bars.
+Refer to the [[Bar Placement]] page for details on how to create additional bars.
 
 ```c
 static const BarRule barrules[] = {
@@ -47,7 +47,7 @@ Special values that can be used here are:
    - `-1` - the rule applies to *all* monitors
    - `'A'` - the rule applies to *active* monitor (as in currently focused monitor)
 
-If anything is unclear with regards to the monitor index then refer to the [Monitor](Monitor) topic.
+If anything is unclear with regards to the monitor index then refer to the [[Monitor]] topic.
 
 ### bar
 
@@ -56,7 +56,7 @@ This is a filter that determines whether the rule applies based on the bar index
 The bar index is defined in the `bars` setting in [config.h](Configuration#bars) and one can think
 of it as a way to group bars of a certain type together.
 
-Refer to the [Bar Placement](Bar_Placement) page for more details on that.
+Refer to the [[Bar Placement]] page for more details on that.
 
 ### scheme
 
@@ -66,7 +66,7 @@ When it comes to the colour `scheme` the default bar rules have the value of 0 w
 colour scheme (`SchemeNorm`). Refer to the `colors` settings in [config.h](Configuration#colors)
 for more information.
 
-Note that the colours can in most cases also be controlled using [status2d](status2d) markup.
+Note that the colours can in most cases also be controlled using [[status2d]] markup.
 
 ### lpad and rpad
 
@@ -127,7 +127,7 @@ click function that does something different to the default logic.
 
 You only need to make changes to these if you are adding custom modules.
 
-Refer to the [Bar Modules](Bar_Modules) page which goes more into details regarding this.
+Refer to the [[Bar Modules]] page which goes more into details regarding this.
 
 ### name
 
@@ -137,4 +137,4 @@ It may be used as part of debug logging.
 
 ---
 
-Back to [Bar](Bar).
+Back to [[Bar]].

@@ -1,0 +1,7 @@
+The `SchemeFlexActTTB` colour scheme is used by the
+[FlexWinTitle Module](FlexWinTitle-Module#colours):
+
+   - when a tiling area is using the Top to bottom [arrangement](Layout#arrangements) and
+   - the tiling area is active, meaning that a client in the tiling area has focus
+
+Back to [[Xresources]].

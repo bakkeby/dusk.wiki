@@ -13,4 +13,4 @@ External command:
 duskc run_command killclient  # kill the selected client on the current workspace
 ```
 
-Back to [Functions](Functions) > [Window](Window).
+Back to [[Functions]] > [[Window]].

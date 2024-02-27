@@ -22,4 +22,4 @@ $ duskc run_command unswallow    # unswallow most recently swallowed client
 
 Also see the [swallow](swallow_function) function.
 
-Back to [Functions](Functions) > [Swallow](Swallow).
+Back to [[Functions]] > [[Swallow]].

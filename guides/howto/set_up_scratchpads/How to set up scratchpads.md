@@ -239,4 +239,4 @@ Also see the [scratchpads](Scratchpads) page for more details.
 
 ---
 
-Back to [Guides](Guides).
+Back to [[Guides]].

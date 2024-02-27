@@ -63,6 +63,6 @@ $ duskc run_command setlayoutaxisex 53  # sets the tatami arrangement for the ma
 $ duskc run_command setlayoutaxisex 16  # sets centered horizontal split (010000)
 ```
 
-Also see the [rotatelayoutaxis](rotatelayoutaxis) function.
+Also see the [[rotatelayoutaxis]] function.
 
-Back to [Functions](Functions) > [Layout](Layout).
+Back to [[Functions]] > [[Layout]].

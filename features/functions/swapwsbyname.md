@@ -14,4 +14,4 @@ External command:
 $ duskc run_command swapwsbyname "6"  # swap all between the current workspace with workspace 6
 ```
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

@@ -21,12 +21,12 @@ The dusk window manager has partial EWMH support which is outlined below.
 
 ## WM\_DELETE\_WINDOW
 
-This a property that is sent as an event by the window manager (in the [killclient](killclient)
+This a property that is sent as an event by the window manager (in the [[killclient]]
 function) to a window telling it to cease and desist.
 
 ## WM\_TAKE\_FOCUS
 
-This a property that is sent as an event by the window manager (in the [focus](focus)
+This a property that is sent as an event by the window manager (in the [[focus]]
 function) to a window telling it to take focus.
 
 ## WM\_PROTOCOLS
@@ -102,7 +102,7 @@ This allows for the corresponding client rule to match steam game windows.
 { .class = "steam_app_", .flags = SteamGame|Floating|Centered },
 ```
 
-Also refer to the [SteamGame](SteamGame) flag set above which is used to work around some issues
+Also refer to the [[SteamGame]] flag set above which is used to work around some issues
 concerning Steam games.
 
 ## \_NET\_ACTIVE\_WINDOW
@@ -117,8 +117,8 @@ _NET_ACTIVE_WINDOW(WINDOW): window id # 0xb200002
 
 When the atom is received via a client message then:
 * if the client window is [hidden](Hidden) then it will be shown
-* if the [FocusOnNetActive](FocusOnNetActive) functionality is enabled and the client do not
-  explicitly have the [NoFocusOnNetActive](NoFocusOnNetActive) flags set then the client will
+* if the [[FocusOnNetActive]] functionality is enabled and the client do not
+  explicitly have the [[NoFocusOnNetActive]] flags set then the client will
   receive focus, more so if the client is on a workspace that is not currently shown then the
   view will change to the client's workspace
 * otherwise the client will be marked as [urgent](Urgent) which will result the workspace icon and
@@ -155,7 +155,7 @@ _NET_CLIENT_LIST_STACKING(WINDOW): window id # 0x800002, 0x4000002, 0x5c00002
 
 ## \_NET\_CLOSE\_WINDOW
 
-If this atom is received via a client message then the [killclient](killclient) function will be
+If this atom is received via a client message then the [[killclient]] function will be
 triggered for the window the message was for.
 
 This is what allows the \[X\] button in GTK applications to close the window.
@@ -367,7 +367,7 @@ will revert back to what it was previous to being maximised.
 This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client
 window.
 
-A client receiving this will get the [SkipTaskbar](SkipTaskbar) flag set which prevents the client
+A client receiving this will get the [[SkipTaskbar]] flag set which prevents the client
 window title from being shown in the bar.
 
 ## \_NET\_WM\_STATE\_STAYS\_ON\_TOP
@@ -375,18 +375,18 @@ window title from being shown in the bar.
 This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client
 window.
 
-This message will set, remove or toggle the [AlwaysOnTop](AlwaysOnTop) flag for the client.
+This message will set, remove or toggle the [[AlwaysOnTop]] flag for the client.
 
 ## \_NET\_WM\_STATE\_STICKY
 
 This atom state handled when a client message of type \_NET\_WM\_STATE is received for a client
 window.
 
-This message will set, remove or toggle the [Sticky](Sticky) flag for the client.
+This message will set, remove or toggle the [[Sticky]] flag for the client.
 
 ## \_NET\_WM\_MOVERESIZE
 
-If this atom is received via a client message then the [resizemouse](resizemouse) function will be
+If this atom is received via a client message then the [[resizemouse]] function will be
 triggered for the window the message was for.
 
 This is used by some applications when clicking close to the window border.
@@ -424,7 +424,7 @@ The state change is determined by the atom the client message refers to, see:
 This is a property that indicates the window's desired opacity. This depends on a compositor that
 takes the property into account.
 
-Refer to the [changeopacity](changeopacity) function.
+Refer to the [[changeopacity]] function.
 
 ## \_NET\_WM\_WINDOW\_TYPE
 
@@ -543,7 +543,7 @@ _IS_FLOATING(CARDINAL) = 1
 
 This can be used by compositors to only draw shadows on floating windows as an example.
 
-Refer to the [Floating](Floating) topic.
+Refer to the [[Floating]] topic.
 
 
 ---
@@ -551,7 +551,7 @@ Refer to the [Floating](Floating) topic.
 Furthermore there are a series of custom properties that are set on client windows and the root
 window to allow for a seamless experience when doing a live restart of the window manager.
 
-Refer to the [restart](restart) function for more details on this.
+Refer to the [[restart]] function for more details on this.
 
 ## \_DUSK\_CLIENT\_FLAGS
 
@@ -609,7 +609,7 @@ _DUSK_WORKSPACE(CARDINAL) = 275810308 270536710 275120132 270536708 268992516 26
 
 Custom atom that stores the client window's floating position on a per monitor basis.
 
-Refer to the [Save Floats](Save_Floats) page for more information.
+Refer to the [[Save Floats]] page for more information.
 
 ```c
 _DUSK_FLOATPOS_0(CARDINAL) = 57610748
@@ -619,7 +619,7 @@ _DUSK_FLOATPOS_0(CARDINAL) = 57610748
 
 Custom atom that stores the client window's floating size on a per monitor basis.
 
-Refer to the [Save Floats](Save_Floats) page for more information.
+Refer to the [[Save Floats]] page for more information.
 
 ```c
 _DUSK_FLOATSIZE_0(CARDINAL) = 43517470
@@ -627,4 +627,4 @@ _DUSK_FLOATSIZE_0(CARDINAL) = 43517470
 
 ---
 
-Back to [Features](Features).
+Back to [[Features]].

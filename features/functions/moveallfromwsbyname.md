@@ -14,6 +14,6 @@ External command:
 $ duskc run_command moveallfromwsbyname "6"  # move all clients from workspace 6 here
 ```
 
-Also see [clientstomon](clientstomon) and [movealltowsbyname](movealltowsbyname).
+Also see [[clientstomon]] and [[movealltowsbyname]].
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

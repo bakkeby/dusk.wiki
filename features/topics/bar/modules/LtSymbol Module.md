@@ -19,7 +19,7 @@ The module is controlled by this entry in the `barrules` array in
 
 By default the layout symbol is shown on the first bar on every monitor.
 
-Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
+Refer to the [[Bar Rules]] page for general information on rules configuration.
 
 ### Clicks
 
@@ -37,7 +37,7 @@ Example bindings as per the default configuration:
 The module does not set an explicit argument for click handling, so the arguments passed via the
 button bindings are the ones that the functions will use.
 
-Also see the [Button Bindings](Button_Bindings) page.
+Also see the [[Button Bindings]] page.
 
 ## Symbol functions
 
@@ -115,9 +115,9 @@ There are no predefined and dedicated colour schemes for the layout symbol modul
 If needed a new colour scheme can be added and set as the `scheme` value for the module in the
 `barrules` array.
 
-The layout symbol module supports [status2d](status2d) markup which could be used if custom colours
+The layout symbol module supports [[status2d]] markup which could be used if custom colours
 or basic drawn symbols are needed.
 
 ---
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

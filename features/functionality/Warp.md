@@ -5,6 +5,6 @@ The exception to this is if:
    - there is a [floating](Floating) window overlapping the center point of the window receiving
      the focus or
    - the mouse pointer is resting on the bar or
-   - the client receiving focus has the [NoWarp](NoWarp) flag set via client rules
+   - the client receiving focus has the [[NoWarp]] flag set via client rules
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

@@ -5,4 +5,4 @@ restarted
 
 Explicitly setting this flag as part of client rules will have no effect.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

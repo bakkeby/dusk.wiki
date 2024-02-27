@@ -15,7 +15,7 @@ The module is controlled by this entry in the `barrules` array in
 { -1, 0, 0, 5, 0, 0, BAR_ALIGN_NONE, size_flexwintitle, draw_flexwintitle, click_flexwintitle, "flexwintitle" },
 ```
 
-Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
+Refer to the [[Bar Rules]] page for general information on rules configuration.
 
 ### Clicks
 
@@ -37,7 +37,7 @@ argument takes precedence.
 This means that functions handling clicks on the window title module must be able to handle client
 references.
 
-Also see the [Button Bindings](Button_Bindings) page.
+Also see the [[Button Bindings]] page.
 
 ### Weights
 
@@ -83,11 +83,11 @@ border.
 The colour of the separator will be the same as that of the [bar border](BarBorder) which by
 default will be the same as that of the master area which again depends on the layout.
 
-If the [BarActiveGroupBorderColor](BarActiveGroupBorderColor) functionality is enabled then the
+If the [[BarActiveGroupBorderColor]] functionality is enabled then the
 colour of the bar separator will be the same as that of the currently active area, which means that
 the colour may change when focus moves between master and stack areas.
 
-If the [BarMasterGroupBorderColor](BarMasterGroupBorderColor) functionality is enabled then the
+If the [[BarMasterGroupBorderColor]] functionality is enabled then the
 colour of the bar separator will be the same as the master group of the current layout.
 
 If both functionalities are disabled then the bar separator colour will be that of the
@@ -110,19 +110,19 @@ By default tiled window titles have no special indicators.
 The `fakefsindicatortype` and `floatfakefsindicatortype` settings are specifically for windows where
 [fake fullscreen](FakeFullScreen) has been enabled.
 
-Refer to the [Bar Indicators](Bar_Indicators) page for options.
+Refer to the [[Bar Indicators]] page for options.
 
 ### Alignment
 
 Window titles are centered within their allocated space when the
-[CenteredWindowName](CenteredWindowName) functionality is enabled and they will be left aligned
+[[CenteredWindowName]] functionality is enabled and they will be left aligned
 if the functionality is disabled.
 
 ### Icons
 
 An window icon will be shown on the left of the window title if the application provides one.
 
-The display of icons can be enabled via the [WinTitleIcons](WinTitleIcons) functionality.
+The display of icons can be enabled via the [[WinTitleIcons]] functionality.
 
 The size of the icon is determined by the `iconsize` variable in
 [config.h](Configuration#icon-size).
@@ -136,80 +136,92 @@ The spacing between the icon and the window title is determined by the `iconspac
 
 ### Colours
 
-The FlexWinTitle module utilises many colour schemes, three for each of the different arrangement
-options provided by the flextile-deluxe layout.
+The colours for window titles generally depend on the state of a window.
 
-| Colour Scheme                            | Description                                                             |
-|------------------------------------------|-------------------------------------------------------------------------|
-| [SchemeFlexActTTB](SchemeFlexActTTB)     | Top to bottom (active)                                                  |
-| [SchemeFlexInaTTB](SchemeFlexInaTTB)     | Top to bottom (inactive)                                                |
-| [SchemeFlexSelTTB](SchemeFlexSelTTB)     | Top to bottom (selected)                                                |
-| [SchemeFlexActLTR](SchemeFlexActLTR)     | Left to right (active)                                                  |
-| [SchemeFlexInaLTR](SchemeFlexInaLTR)     | Left to right (inactive)                                                |
-| [SchemeFlexSelLTR](SchemeFlexSelLTR)     | Left to right (selected)                                                |
-| [SchemeFlexActMONO](SchemeFlexActMONO)   | Monocle (active)                                                        |
-| [SchemeFlexInaMONO](SchemeFlexInaMONO)   | Monocle (inactive)                                                      |
-| [SchemeFlexSelMONO](SchemeFlexSelMONO)   | Monocle (selected)                                                      |
-| [SchemeFlexActGRID](SchemeFlexActGRID)   | Grid (active)                                                           |
-| [SchemeFlexInaGRID](SchemeFlexInaGRID)   | Grid (inactive)                                                         |
-| [SchemeFlexSelGRID](SchemeFlexSelGRID)   | Grid (selected)                                                         |
-| [SchemeFlexActGRIDC](SchemeFlexActGRIDC) | Grid (cfacts) (active)                                                  |
-| [SchemeFlexInaGRIDC](SchemeFlexInaGRIDC) | Grid (cfacts) (inactive)                                                |
-| [SchemeFlexSelGRIDC](SchemeFlexSelGRIDC) | Grid (cfacts) (selected)                                                |
-| [SchemeFlexActGRD1](SchemeFlexActGRD1)   | Grid Alternative 1 (active)                                             |
-| [SchemeFlexInaGRD1](SchemeFlexInaGRD1)   | Grid Alternative 1 (inactive)                                           |
-| [SchemeFlexSelGRD1](SchemeFlexSelGRD1)   | Grid Alternative 1 (selected)                                           |
-| [SchemeFlexActGRD2](SchemeFlexActGRD2)   | Grid Alternative 2 (active)                                             |
-| [SchemeFlexInaGRD2](SchemeFlexInaGRD2)   | Grid Alternative 2 (inactive)                                           |
-| [SchemeFlexSelGRD2](SchemeFlexSelGRD2)   | Grid Alternative 2 (selected)                                           |
-| [SchemeFlexActGRDM](SchemeFlexActGRDM)   | Gridmode (active)                                                       |
-| [SchemeFlexInaGRDM](SchemeFlexInaGRDM)   | Gridmode (inactive)                                                     |
-| [SchemeFlexSelGRDM](SchemeFlexSelGRDM)   | Gridmode (selected)                                                     |
-| [SchemeFlexActHGRD](SchemeFlexActHGRD)   | Horizontal Grid (active)                                                |
-| [SchemeFlexInaHGRD](SchemeFlexInaHGRD)   | Horizontal Grid (inactive)                                              |
-| [SchemeFlexSelHGRD](SchemeFlexSelHGRD)   | Horizontal Grid (selected)                                              |
-| [SchemeFlexActDWDL](SchemeFlexActDWDL)   | Fibonacci Dwindle (active)                                              |
-| [SchemeFlexInaDWDL](SchemeFlexInaDWDL)   | Fibonacci Dwindle (inactive)                                            |
-| [SchemeFlexSelDWDL](SchemeFlexSelDWDL)   | Fibonacci Dwindle (selected)                                            |
-| [SchemeFlexActDWDLC](SchemeFlexActDWDLC) | Fibonacci Dwindle (cfacts) (active)                                     |
-| [SchemeFlexInaDWDLC](SchemeFlexInaDWDLC) | Fibonacci Dwindle (cfacts) (inactive)                                   |
-| [SchemeFlexSelDWDLC](SchemeFlexSelDWDLC) | Fibonacci Dwindle (cfacts) (selected)                                   |
-| [SchemeFlexActSPRL](SchemeFlexActSPRL)   | Fibonacci Spiral (active)                                               |
-| [SchemeFlexInaSPRL](SchemeFlexInaSPRL)   | Fibonacci Spiral (inactive)                                             |
-| [SchemeFlexSelSPRL](SchemeFlexSelSPRL)   | Fibonacci Spiral (selected)                                             |
-| [SchemeFlexActSPRLC](SchemeFlexActSPRLC) | Fibonacci Spiral (cfacts) (active)                                      |
-| [SchemeFlexInaSPRLC](SchemeFlexInaSPRLC) | Fibonacci Spiral (cfacts) (inactive)                                    |
-| [SchemeFlexSelSPRLC](SchemeFlexSelSPRLC) | Fibonacci Spiral (cfacts) (selected)                                    |
-| [SchemeFlexActTTMI](SchemeFlexActTTMI)   | Tatami (active)                                                         |
-| [SchemeFlexInaTTMI](SchemeFlexInaTTMI)   | Tatami (inactive)                                                       |
-| [SchemeFlexSelTTMI](SchemeFlexSelTTMI)   | Tatami (selected)                                                       |
-| [SchemeFlexActTTMIC](SchemeFlexActTTMIC) | Tatami (cfacts) (active)                                                |
-| [SchemeFlexInaTTMIC](SchemeFlexInaTTMIC) | Tatami (cfacts) (inactive)                                              |
-| [SchemeFlexSelTTMIC](SchemeFlexSelTTMIC) | Tatami (cfacts) (selected)                                              |
-| [SchemeFlexActFloat](SchemeFlexActFloat) | Floating window (active)                                                |
-| [SchemeFlexInaFloat](SchemeFlexInaFloat) | Floating window (inactive)                                              |
-| [SchemeFlexSelFloat](SchemeFlexSelFloat) | Floating window (selected)                                              |
+For example a scratchpad window maybe presented using the `SchemeScratchNorm` and `SchemeScratchSel`
+colour schemes, while a marked window will be presented using the `SchemeMarked` colour scheme.
 
-Which colour schemes are used depends on whether the currently focused client is in the given area
-or not. For example let's say that a master and stack layout is used where clients in the master
-area are arranged left to right and clients in the stack area are arranged top to bottom.
+Likewise hidden or urgent windows will be presented with designated colour schemes.
 
-Now let's say that the third client in the stack area is the selected client, this means that:
-   - the `SchemeFlexSelTTB` colour scheme is used for the selected client and
-   - the `SchemeFlexActTTB` colour scheme is used for the other clients in the stack area because
-     the stack area is active and
-   - the `SchemeFlexInaLTR` colour scheme is used for clients in the master area because the master
-     area is not active
+When it comes to normal windows these will by default be presented using the `SchemeTitleNorm` and
+`SchemeTitleSel` colour schemes.
 
-If the focus then changes to the first client in the master area we have that:
-   - the `SchemeFlexSelLTR` colour scheme is used for the first client in the master area and
-   - the `SchemeFlexActLTR` colour scheme is used for the other clients in the master area (if any)
-     because the master area is active and
-   - the `SchemeFlexInaTTB` colour scheme is used for all clients in the stack area because the
-     area is not active
+If the [[FlexWinBorders]] functionality, however, is enabled then the `SchemeFlex*` colour schemes
+will be used to present both window titles as well as the border colours of windows.
 
-Also refer to the [Xresources](Xresources) page.
+The way it works is that client windows will be represented by designated colour schemes for the
+particular arrangement they are subject to.
+
+For example let's say that we have a master and a stack area where clients in the master area are
+tiled left to right (vertically) while the clients in the stack area are tiled top to bottom
+(horizontally).
+
+Clients in the master area will then be drawn using `SchemeFlexInaLTR` and clients in the stack
+area will be drawn using `SchemeFlexInaTTB`.
+
+Additionally if there are, say, three clients in the stack area and one of them is the selected
+client then the selected client will be drawn using `SchemeFlexSelTTB`. As focus is on the stack
+area the other two clients are then drawn using the `SchemeFlexActTTB` (as in the stack area is
+active). This allows for effects like having the master and stack areas light up when focus is
+moved between them.
+
+Below is a breakdown of the many `SchemeFlex*` colour schemes that are available. These are not
+explicitly listed in the `colors` array in the default configuration, but they can be controlled
+using Xresource strings.
+
+| Colour Scheme            | Description                           | Foreground               | Background               | Border                       |
+|--------------------------|---------------------------------------|--------------------------|--------------------------|------------------------------|
+| [[SchemeFlexActTTB]]     | Top to bottom (active)                | dusk.act.TTB.fg.color    | dusk.act.TTB.bg.color    | dusk.act.TTB.border.color    |
+| [[SchemeFlexInaTTB]]     | Top to bottom (inactive)              | dusk.norm.TTB.fg.color   | dusk.norm.TTB.bg.color   | dusk.norm.TTB.border.color   |
+| [[SchemeFlexSelTTB]]     | Top to bottom (selected)              | dusk.sel.TTB.fg.color    | dusk.sel.TTB.bg.color    | dusk.sel.TTB.border.color    |
+| [[SchemeFlexActLTR]]     | Left to right (active)                | dusk.act.LTR.fg.color    | dusk.act.LTR.bg.color    | dusk.act.LTR.border.color    |
+| [[SchemeFlexInaLTR]]     | Left to right (inactive)              | dusk.norm.LTR.fg.color   | dusk.norm.LTR.bg.color   | dusk.norm.LTR.border.color   |
+| [[SchemeFlexSelLTR]]     | Left to right (selected)              | dusk.sel.LTR.fg.color    | dusk.sel.LTR.bg.color    | dusk.sel.LTR.border.color    |
+| [[SchemeFlexActMONO]]    | Monocle (active)                      | dusk.act.MONO.fg.color   | dusk.act.MONO.bg.color   | dusk.act.MONO.border.color   |
+| [[SchemeFlexInaMONO]]    | Monocle (inactive)                    | dusk.norm.MONO.fg.color  | dusk.norm.MONO.bg.color  | dusk.norm.MONO.border.color  |
+| [[SchemeFlexSelMONO]]    | Monocle (selected)                    | dusk.sel.MONO.fg.color   | dusk.sel.MONO.bg.color   | dusk.sel.MONO.border.color   |
+| [[SchemeFlexActGRID]]    | Grid (active)                         | dusk.act.GRID.fg.color   | dusk.act.GRID.bg.color   | dusk.act.GRID.border.color   |
+| [[SchemeFlexInaGRID]]    | Grid (inactive)                       | dusk.norm.GRID.fg.color  | dusk.norm.GRID.bg.color  | dusk.norm.GRID.border.color  |
+| [[SchemeFlexSelGRID]]    | Grid (selected)                       | dusk.sel.GRID.fg.color   | dusk.sel.GRID.bg.color   | dusk.sel.GRID.border.color   |
+| [[SchemeFlexActGRIDC]]   | Grid (cfacts) (active)                | dusk.act.GRIDC.fg.color  | dusk.act.GRIDC.bg.color  | dusk.act.GRIDC.border.color  |
+| [[SchemeFlexInaGRIDC]]   | Grid (cfacts) (inactive)              | dusk.norm.GRIDC.fg.color | dusk.norm.GRIDC.bg.color | dusk.norm.GRIDC.border.color |
+| [[SchemeFlexSelGRIDC]]   | Grid (cfacts) (selected)              | dusk.sel.GRIDC.fg.color  | dusk.sel.GRIDC.bg.color  | dusk.sel.GRIDC.border.color  |
+| [[SchemeFlexActGRD1]]    | Grid Alternative 1 (active)           | dusk.act.GRD1.fg.color   | dusk.act.GRD1.bg.color   | dusk.act.GRD1.border.color   |
+| [[SchemeFlexInaGRD1]]    | Grid Alternative 1 (inactive)         | dusk.norm.GRD1.fg.color  | dusk.norm.GRD1.bg.color  | dusk.norm.GRD1.border.color  |
+| [[SchemeFlexSelGRD1]]    | Grid Alternative 1 (selected)         | dusk.sel.GRD1.fg.color   | dusk.sel.GRD1.bg.color   | dusk.sel.GRD1.border.color   |
+| [[SchemeFlexActGRD2]]    | Grid Alternative 2 (active)           | dusk.act.GRD2.fg.color   | dusk.act.GRD2.bg.color   | dusk.act.GRD2.border.color   |
+| [[SchemeFlexInaGRD2]]    | Grid Alternative 2 (inactive)         | dusk.norm.GRD2.fg.color  | dusk.norm.GRD2.bg.color  | dusk.norm.GRD2.border.color  |
+| [[SchemeFlexSelGRD2]]    | Grid Alternative 2 (selected)         | dusk.sel.GRD2.fg.color   | dusk.sel.GRD2.bg.color   | dusk.sel.GRD2.border.color   |
+| [[SchemeFlexActGRDM]]    | Gridmode (active)                     | dusk.act.GRDM.fg.color   | dusk.act.GRDM.bg.color   | dusk.act.GRDM.border.color   |
+| [[SchemeFlexInaGRDM]]    | Gridmode (inactive)                   | dusk.norm.GRDM.fg.color  | dusk.norm.GRDM.bg.color  | dusk.norm.GRDM.border.color  |
+| [[SchemeFlexSelGRDM]]    | Gridmode (selected)                   | dusk.sel.GRDM.fg.color   | dusk.sel.GRDM.bg.color   | dusk.sel.GRDM.border.color   |
+| [[SchemeFlexActHGRD]]    | Horizontal Grid (active)              | dusk.act.HGRD.fg.color   | dusk.act.HGRD.bg.color   | dusk.act.HGRD.border.color   |
+| [[SchemeFlexInaHGRD]]    | Horizontal Grid (inactive)            | dusk.norm.HGRD.fg.color  | dusk.norm.HGRD.bg.color  | dusk.norm.HGRD.border.color  |
+| [[SchemeFlexSelHGRD]]    | Horizontal Grid (selected)            | dusk.sel.HGRD.fg.color   | dusk.sel.HGRD.bg.color   | dusk.sel.HGRD.border.color   |
+| [[SchemeFlexActDWDL]]    | Fibonacci Dwindle (active)            | dusk.act.DWDL.fg.color   | dusk.act.DWDL.bg.color   | dusk.act.DWDL.border.color   |
+| [[SchemeFlexInaDWDL]]    | Fibonacci Dwindle (inactive)          | dusk.norm.DWDL.fg.color  | dusk.norm.DWDL.bg.color  | dusk.norm.DWDL.border.color  |
+| [[SchemeFlexSelDWDL]]    | Fibonacci Dwindle (selected)          | dusk.sel.DWDL.fg.color   | dusk.sel.DWDL.bg.color   | dusk.sel.DWDL.border.color   |
+| [[SchemeFlexActDWDLC]]   | Fibonacci Dwindle (cfacts) (active)   | dusk.act.DWDLC.fg.color  | dusk.act.DWDLC.bg.color  | dusk.act.DWDLC.border.color  |
+| [[SchemeFlexInaDWDLC]]   | Fibonacci Dwindle (cfacts) (inactive) | dusk.norm.DWDLC.fg.color | dusk.norm.DWDLC.bg.color | dusk.norm.DWDLC.border.color |
+| [[SchemeFlexSelDWDLC]]   | Fibonacci Dwindle (cfacts) (selected) | dusk.sel.DWDLC.fg.color  | dusk.sel.DWDLC.bg.color  | dusk.sel.DWDLC.border.color  |
+| [[SchemeFlexActSPRL]]    | Fibonacci Spiral (active)             | dusk.act.SPRL.fg.color   | dusk.act.SPRL.bg.color   | dusk.act.SPRL.border.color   |
+| [[SchemeFlexInaSPRL]]    | Fibonacci Spiral (inactive)           | dusk.norm.SPRL.fg.color  | dusk.norm.SPRL.bg.color  | dusk.norm.SPRL.border.color  |
+| [[SchemeFlexSelSPRL]]    | Fibonacci Spiral (selected)           | dusk.sel.SPRL.fg.color   | dusk.sel.SPRL.bg.color   | dusk.sel.SPRL.border.color   |
+| [[SchemeFlexActSPRLC]]   | Fibonacci Spiral (cfacts) (active)    | dusk.act.SPRLC.fg.color  | dusk.act.SPRLC.bg.color  | dusk.act.SPRLC.border.color  |
+| [[SchemeFlexInaSPRLC]]   | Fibonacci Spiral (cfacts) (inactive)  | dusk.norm.SPRLC.fg.color | dusk.norm.SPRLC.bg.color | dusk.norm.SPRLC.border.color |
+| [[SchemeFlexSelSPRLC]]   | Fibonacci Spiral (cfacts) (selected)  | dusk.sel.SPRLC.fg.color  | dusk.sel.SPRLC.bg.color  | dusk.sel.SPRLC.border.color  |
+| [[SchemeFlexActTTMI]]    | Tatami (active)                       | dusk.act.TTMI.fg.color   | dusk.act.TTMI.bg.color   | dusk.act.TTMI.border.color   |
+| [[SchemeFlexInaTTMI]]    | Tatami (inactive)                     | dusk.norm.TTMI.fg.color  | dusk.norm.TTMI.bg.color  | dusk.norm.TTMI.border.color  |
+| [[SchemeFlexSelTTMI]]    | Tatami (selected)                     | dusk.sel.TTMI.fg.color   | dusk.sel.TTMI.bg.color   | dusk.sel.TTMI.border.color   |
+| [[SchemeFlexActTTMIC]]   | Tatami (cfacts) (active)              | dusk.act.TTMIC.fg.color  | dusk.act.TTMIC.bg.color  | dusk.act.TTMIC.border.color  |
+| [[SchemeFlexInaTTMIC]]   | Tatami (cfacts) (inactive)            | dusk.norm.TTMIC.fg.color | dusk.norm.TTMIC.bg.color | dusk.norm.TTMIC.border.color |
+| [[SchemeFlexSelTTMIC]]   | Tatami (cfacts) (selected)            | dusk.sel.TTMIC.fg.color  | dusk.sel.TTMIC.bg.color  | dusk.sel.TTMIC.border.color  |
+| [[SchemeFlexActFloat]]   | Floating window (active)              | dusk.act.float.fg.color  | dusk.act.float.bg.color  | dusk.act.float.border.color  |
+| [[SchemeFlexInaFloat]]   | Floating window (inactive)            | dusk.norm.float.fg.color | dusk.norm.float.bg.color | dusk.norm.float.border.color |
+| [[SchemeFlexSelFloat]]   | Floating window (selected)            | dusk.sel.float.fg.color  | dusk.sel.float.bg.color  | dusk.sel.float.border.color  |
+
+Also refer to the [[Xresources]] page.
 
 ---
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

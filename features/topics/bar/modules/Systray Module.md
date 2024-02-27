@@ -14,10 +14,10 @@ The module is controlled by this entry in the `barrules` array in
 The spacing between systray icons can be changed via the `systrayspacing` configuration item in
 [config.h](Configuration#systrayspacing).
 
-The system tray can be explicitly disabled by commenting out the [Systray](Systray) option
+The system tray can be explicitly disabled by commenting out the [[Systray]] option
 in the `functionality` settings in [config.h](Configuration#functionality).
 
-For positioning the systray on the bar refer to the [Bar Rules](Bar_Rules) page.
+For positioning the systray on the bar refer to the [[Bar Rules]] page.
 
 ### Clicks
 
@@ -64,4 +64,4 @@ protocol.
 For a list of known issues or limitations refer to:
    - [dwm-flexipatch/discussions](https://github.com/bakkeby/dwm-flexipatch/discussions?discussions_q=label%3Asystray)
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

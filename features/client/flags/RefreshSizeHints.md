@@ -5,4 +5,4 @@ The flag is used to reduce the number of times the size hints for a window is up
 increase performance. An example case is `xterm` that will spam the window manager with size hint
 events when being resized \[[ref](https://lists.suckless.org/hackers/2203/18209.html)\].
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

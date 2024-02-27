@@ -14,4 +14,4 @@ Transient window are treated different to normal windows:
 Setting the `Transient` flag as part of client rules have little to no effect besides preventing
 the window from swallowing a terminal, as it says nothing to indicate which the parent window is.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

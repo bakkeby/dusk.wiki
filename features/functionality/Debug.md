@@ -32,4 +32,4 @@ Some of the additional debug logging this functionality enables are:
    - propertynotify - the message type received
    - unmapnotify - details of the event received
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

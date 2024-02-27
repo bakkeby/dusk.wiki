@@ -14,6 +14,6 @@ External command:
 $ duskc run_command unmark  # unmark the currently selected client
 ```
 
-Refer to the [togglemark](togglemark) function.
+Refer to the [[togglemark]] function.
 
-Back to [Functions](Functions) > [Marking](Marking).
+Back to [[Functions]] > [[Marking]].

@@ -1,1 +1,1 @@
-[Concepts](Concepts) | [Configuration](Configuration) | [Features](Features) | [Flags](Flags) | [Functionality](Functionality) | [Functions](Functions)
+[[Concepts]] | [[Configuration]] | [[Features]] | [[Flags]] | [[Functionality]] | [[Functions]]

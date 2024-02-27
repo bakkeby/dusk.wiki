@@ -21,4 +21,4 @@ There are no default keybindings for this function.
 
 There are no external commands for this function.
 
-Back to [Functions](Functions) > [Bar](Bar).
+Back to [[Functions]] > [[Bar]].

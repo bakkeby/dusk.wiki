@@ -11,4 +11,4 @@ External command:
 $ duskc run_command defaultgaps  # reset gaps back to default
 ```
 
-Back to [Functions](Functions) > [Gaps](Gaps).
+Back to [[Functions]] > [[Gaps]].

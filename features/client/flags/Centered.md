@@ -19,23 +19,23 @@ window is subject to client [rules](Client_Rules).
 
 **2) non-swallowed windows launched via a terminal are centered within the geometry of the terminal**
 
-If a terminal window has the [Terminal](Terminal) flag set then it can be [swallowed](Swallow) by
+If a terminal window has the [[Terminal]] flag set then it can be [swallowed](Swallow) by
 X windows started from the command line.
-If the terminal is not swallowed due to the [NoSwallow](NoSwallow) flag being set in the client
+If the terminal is not swallowed due to the [[NoSwallow]] flag being set in the client
 rules for the new window (like for Xephyr as an example) and it is floating, then the window will
 be centered within the geometry of the terminal window provided that the height and width are less
 than that of the terminal. If the size of the window exceeds that of the terminal then it will be
 centered in the middle of the screen as normal.
 
 If the above scenarios is undesirable then the window can also be centered using
-a [floatpos](floatpos) rule like this:
+a [[floatpos]] rule like this:
 ```bash
 .floatpos = "50% 50%"
 ```
 
 If a rule includes `Centered` flag, but does not include the [Floating](Floating_(flag)) flag (i.e.
 the window will start as tiled), then the centered position will be saved and will come into effect
-when floating layout is used or [togglefloating](togglefloating) is applied.
+when floating layout is used or [[togglefloating]] is applied.
 
 As per the default configuration the following window types are by default both centered and
 floating:
@@ -44,4 +44,4 @@ floating:
    - toolbar
    - splash
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

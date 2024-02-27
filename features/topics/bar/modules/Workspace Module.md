@@ -13,7 +13,7 @@ The module is controlled by this entry in the `barrules` array in
 
 By default the workspace module appears on the first bar on all monitors.
 
-Refer to the [Bar Rules](Bar_Rules) page for general information on rules configuration.
+Refer to the [[Bar Rules]] page for general information on rules configuration.
 
 ### Schemes
 
@@ -41,11 +41,11 @@ order of prescedence, as follows:
 
 | Colour Scheme                      | Context                                                                 |
 |------------------------------------|-------------------------------------------------------------------------|
-| [SchemeWsSel](SchemeWsSel)         | Used when the workspace is selected (active)                            |
-| [SchemeWsVisible](SchemeWsVisible) | Used when the workspace is visible (i.e. selected, but not active)      |
-| [SchemeUrg](SchemeUrg)             | Used when a client on the workspace has the [urgency](Urgent) bit set   |
-| [SchemeWsOcc](SchemeWsOcc)         | Used when the workspace is occupied by clients                          |
-| [SchemeWsNorm](SchemeWsNorm)       | The default workspace icon colour scheme                                |
+| [[SchemeWsSel]]         | Used when the workspace is selected (active)                            |
+| [[SchemeWsVisible]] | Used when the workspace is visible (i.e. selected, but not active)      |
+| [[SchemeUrg]]             | Used when a client on the workspace has the [urgency](Urgent) bit set   |
+| [[SchemeWsOcc]]         | Used when the workspace is occupied by clients                          |
+| [[SchemeWsNorm]]       | The default workspace icon colour scheme                                |
 
 The `SchemeWsVisible` colour scheme is used when viewing multiple workspaces simultaneously on one
 monitor and the scheme is used for the workspaces that currently do not have focus.
@@ -54,7 +54,7 @@ The colour schemes used (besides the urgent scheme) are defined as part of the w
 per the default configuration all workspace icons use the same colour schemes, but changes can be
 made here if it is desireable to have different colours per workspace icon.
 
-Also refer to the [Xresources](Xresources) page.
+Also refer to the [[Xresources]] page.
 
 ### Icons
 
@@ -81,7 +81,7 @@ The `def`(ault), `vac`(ant) and `occ`(upied) strings directly control the icons 
 the bar module.
 
 The workspace `name` is specifically used as a reference to the workspace when it comes to key
-bindings. Optionally the name can be shown in the bar via the [AltWorkspaceIcons](AltWorkspaceIcons)
+bindings. Optionally the name can be shown in the bar via the [[AltWorkspaceIcons]]
 functionality.
 
 The `def` icon is shown by default when a workspace is not occupied by any clients.
@@ -133,9 +133,9 @@ be used in addition to or instead of occupied workspace icons.
 The `wspinnedindicatortype` is an indicator highlighting that the workspace is pinned to a monitor,
 which means that the workspace will not be moved between monitors when activated.
 
-Refer to the [Bar Indicators](Bar_Indicators) page for options.
+Refer to the [[Bar Indicators]] page for options.
 
-Also see the [togglepinnedws](togglepinnedws) function.
+Also see the [[togglepinnedws]] function.
 
 ### Clicks
 
@@ -156,23 +156,23 @@ Example bindings as per the default configuration:
 
 When the argument for the button bindings is `{0}` then the bar module will set the argument based
 on which of the workspaces the user clicked on. If the argument is explicitly set, as in the case
-for the [viewwsdir](viewwsdir) function above, then that argument takes precedence.
+for the [[viewwsdir]] function above, then that argument takes precedence.
 
 This means that functions handling clicks on the workspace module must be able to handle workspace
 references.
 
-Also see the [Button Bindings](Button_Bindings) page.
+Also see the [[Button Bindings]] page.
 
 ### Hover
 
-If the [WorkspacePreview](WorkspacePreview) functionality is enabled then hovering over occupied
+If the [[WorkspacePreview]] functionality is enabled then hovering over occupied
 workspace icons will reveal a preview image of the given workspace.
 
 ### Labels
 
-If the [WorkspaceLabels](WorkspaceLabels) functionality is enabled then the workspace icon will be
+If the [[WorkspaceLabels]] functionality is enabled then the workspace icon will be
 accompanied with a label indicating the primary client window on that workspace.
 
 ---
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

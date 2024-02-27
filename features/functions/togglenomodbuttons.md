@@ -2,7 +2,7 @@
 |----------------------|-------------------|----------------------------|
 | togglenomodbuttons   | N/A               | `Ctrl+Alt+Tab`             |
 
-The `togglenomodbuttons` function toggles the [AllowNoModifierButtons](AllowNoModifierButtons)
+The `togglenomodbuttons` function toggles the [[AllowNoModifierButtons]]
 functionality on and off globally and re-grabs the button bindings for the selected window.
 
 The underlying functionality allows for certain mouse actions to be performed using the mouse alone
@@ -18,6 +18,6 @@ External command:
 $ duskc run_command togglenomodbuttons  # enables or disables the use of button bindings that have no modifiers
 ```
 
-Also see the [OnlyModButtons](OnlyModButtons) flag.
+Also see the [[OnlyModButtons]] flag.
 
-Back to [Functions](Functions) > [Window](Window).
+Back to [[Functions]] > [[Window]].

@@ -23,4 +23,4 @@ the 7th and 9th workspace in this case.
 
 There are no external commands for this function.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

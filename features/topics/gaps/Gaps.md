@@ -50,16 +50,16 @@ There are several functions that can be used to adjust the size of gaps during r
 
 | Function  | Description  |
 |-----------|--------------|
-| [defaultgaps](defaultgaps) | Resets the gaps for the current monitor back to the default configuration |
-| [incrgaps](incrgaps) | Increments or decrements all gaps |
-| [incrigaps](incrigaps) | Increments or decrements all inner gaps |
-| [incrogaps](incrogaps) | Increments or decrements all outer gaps |
-| [incrohgaps](incrohgaps) | Increments or decrements outer horizontal gaps |
-| [incrovgaps](incrovgaps) | Increments or decrements outer vertical gaps |
-| [incrihgaps](incrihgaps) | Increments or decrements inner horizontal gaps |
-| [incrivgaps](incrivgaps) | Increments or decrements inner vertical gaps |
-| [togglegaps](togglegaps) | Enables or disables gaps on the current workspace |
-| [setgapsex](setgapsex) | External function that allows for all gaps to be specified in one call |
+| [[defaultgaps]] | Resets the gaps for the current monitor back to the default configuration |
+| [[incrgaps]] | Increments or decrements all gaps |
+| [[incrigaps]] | Increments or decrements all inner gaps |
+| [[incrogaps]] | Increments or decrements all outer gaps |
+| [[incrohgaps]] | Increments or decrements outer horizontal gaps |
+| [[incrovgaps]] | Increments or decrements outer vertical gaps |
+| [[incrihgaps]] | Increments or decrements inner horizontal gaps |
+| [[incrivgaps]] | Increments or decrements inner vertical gaps |
+| [[togglegaps]] | Enables or disables gaps on the current workspace |
+| [[setgapsex]] | External function that allows for all gaps to be specified in one call |
 
 None of these have keybindings as part of the default configuration, but they can be activated
 externally via the dusk client.
@@ -70,7 +70,7 @@ Here is a list of functionality that are related to gaps.
 
 | Functionality   | Description   |
 |-----------------|---------------|
-| [SmartGaps](SmartGaps) | Enables no or increased gaps when there is only one visible window |
-| [SmartGapsMonocle](SmartGapsMonocle) | Enforces no gaps in monocle layout |
+| [[SmartGaps]] | Enables no or increased gaps when there is only one visible window |
+| [[SmartGapsMonocle]] | Enforces no gaps in monocle layout |
 
-Back to [Features](Features) > [Functions](Functions).
+Back to [[Features]] > [[Functions]].

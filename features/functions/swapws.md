@@ -10,6 +10,6 @@ There are no default keybindings for this function.
 
 There are no external commands for this function.
 
-See the [swapwsbyname](swapwsbyname) function.
+See the [[swapwsbyname]] function.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

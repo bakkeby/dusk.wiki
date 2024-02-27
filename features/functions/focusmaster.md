@@ -12,6 +12,6 @@ External command:
 duskc run_command focusmaster  # change focus to the first tiled client on the active workspace
 ```
 
-Also see [focusstack](focusstack).
+Also see [[focusstack]].
 
-Back to [Functions](Functions) > [Focus](Focus).
+Back to [[Functions]] > [[Focus]].

@@ -28,13 +28,13 @@ is added to the `bars` list.
 | name        | Does nothing, intended as a visual clue and for logging or debugging  |
 
 If anything is unclear with regards to the monitor index (or number) used here then refer to the
-[Monitor](Monitor) topic.
+[[Monitor]] topic.
 
 The bar index (idx) is *arbitrary* and can be unique on a per monitor basis if preferred. More
 importantly the bar index can be re-used across monitors allowing for the same or similar bars
 to be added across monitors. One could also think of the bar index as form of type.
 
-This comes into play when we look at the [Bar Rules](Bar_Rules). As an example instead of having to
+This comes into play when we look at the [[Bar Rules]]. As an example instead of having to
 define that the primary bar on each monitor is to show common modules such as workspace icons and
 window titles one can instead say that all bars that have an index of `0` should have these modules.
 
@@ -43,7 +43,7 @@ vertical bar, but bar modules that properly support that is in limited supply so
 expectations.
 
 The bar positioning (barpos) is a string that consists of four values, `x`, `y`, `w` and `h` which,
-similarly to how [floatpos](floatpos) strings are composed, can have different meaning depending on
+similarly to how [[floatpos]] strings are composed, can have different meaning depending on
 the characters used.
 
 This is perhaps best explained with some example values.
@@ -113,11 +113,11 @@ are relative to the space available on the monitor and are therefore more portab
 
 ---
 
-Note that vertical and horizontal side padding are controlled by the [BarPadding](BarPadding)
+Note that vertical and horizontal side padding are controlled by the [[BarPadding]]
 functionality and as such you do not need to take that into account here when it comes to
 positioning. Also see the `vertpad` and `sidepad` settings in
 [config.h](Configuration#bar-padding-outer).
 
 ---
 
-Back to [Bar](Bar).
+Back to [[Bar]].

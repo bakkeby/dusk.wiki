@@ -25,4 +25,4 @@ External command:
 $ duskc run_command restart  # restart the window manager
 ```
 
-Back to [Functions](Functions) > [System](System).
+Back to [[Functions]] > [[System]].

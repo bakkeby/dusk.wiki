@@ -7,6 +7,6 @@ One example of this is the Steam client which can get confused about where it is
 to be, resulting in it jumping around on the screen every time the window receives focus. Not
 everyone experience this and it is not clear how to replicate this consistently.
 
-Also see [IgnoreCfgReq](IgnoreCfgReq) and [IgnoreCfgReqSize](IgnoreCfgReqSize).
+Also see [[IgnoreCfgReq]] and [[IgnoreCfgReqSize]].
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

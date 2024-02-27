@@ -4,7 +4,7 @@ user uses the keyboard.
 This gives behaviour similar to what [xban](https://github.com/bakkeby/xban) offers.
 
 When the mouse cursor is hidden the position will remain as-is unless artificially moved by the
-[Warp](Warp) functionality. The mouse cursor will automatically be shown when moved.
+[[Warp]] functionality. The mouse cursor will automatically be shown when moved.
 
 The functionality depends on two optional libraries:
    - libxfixes
@@ -33,7 +33,7 @@ remove the cursor completely. As such things that react to the presence of a mou
 do so; one example being browsers and tool tips that may show up under the mouse cursor when
 scrolling on a web page. It is possible to work around this by artificially moving the mouse cursor
 to one of the corners of the screen when hidden. Unfortunately this will introduce other issues.
-Refer to the [BanishMouseCursorToCorner](BanishMouseCursorToCorner) functionality for more details
+Refer to the [[BanishMouseCursorToCorner]] functionality for more details
 on that.
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

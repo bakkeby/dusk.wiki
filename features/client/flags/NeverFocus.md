@@ -10,4 +10,4 @@ not be receiving key or button presses).
 Additionally the window will not be advertised as the "active" window in terms of extended window
 manger hints (the root window's \_NET\_ACTIVE\_WINDOW property).
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

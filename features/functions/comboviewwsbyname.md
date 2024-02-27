@@ -21,4 +21,4 @@ a second time then the view will revert to the previous view, workspace 7 and 9 
 
 There are no external commands for this function.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

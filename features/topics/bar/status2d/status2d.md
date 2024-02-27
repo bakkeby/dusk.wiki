@@ -67,4 +67,4 @@ Refer to [custom 2d indicators](Configuration#custom-2d-indicators) configuratio
 
 ---
 
-Back to [Functions](Functions) > [Bar](Bar) > [Status Module](Status_Module).
+Back to [[Functions]] > [[Bar]] > [[Status Module]].

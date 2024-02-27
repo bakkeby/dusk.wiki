@@ -44,7 +44,7 @@ for a complete list of the available indicators.
 
 ## Custom 2d indicators
 
-These are indicators that are drawn using the [status2d](status2d) markup language instead of using
+These are indicators that are drawn using the [[status2d]] markup language instead of using
 built-in and hardcoded draw logic.
 
 This is computationally more expensive, but the benefit is that you can use colours for your
@@ -90,4 +90,4 @@ Refer to the above settings in [config.h](Configuration#indicator-types).
 
 ---
 
-Back to [Bar](Bar).
+Back to [[Bar]].

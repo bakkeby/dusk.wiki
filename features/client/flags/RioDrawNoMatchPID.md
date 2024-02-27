@@ -1,4 +1,4 @@
-The [riospawn](riospawn) feature allows for the position where a window will be spawned to be drawn
+The [[riospawn]] feature allows for the position where a window will be spawned to be drawn
 on the screen.
 
 By default the process ID (PID) of the program spawned is recorded and when the window manager
@@ -12,4 +12,4 @@ A client that has the `RioDrawNoMatchPID` flag tells the window manager not to d
 check and just use this client instead. This can be used as a workaround if the window raised is not
 a decendant of the process that was spawned using riodraw.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

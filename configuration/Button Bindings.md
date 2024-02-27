@@ -89,4 +89,4 @@ on a workspace icon in the bar.
 
 ---
 
-Back to [Configuration](Configuration).
+Back to [[Configuration]].

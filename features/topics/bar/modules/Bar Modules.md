@@ -45,7 +45,7 @@ static const BarRule barrules[] = {
 
 If the bar index as well as the monitor matches that of the current bar then the rule applies.
 
-Refer to the [Bar Rules](Bar_Rules) page for further setup details on this.
+Refer to the [[Bar Rules]] page for further setup details on this.
 
 A bar argument will be passed to the functions (`sizefunc`, `drawfunc`, `clickfunc`, `hoverfunc`)
 that belong to the bar module and this argument will hold several values indicating where the
@@ -206,7 +206,7 @@ For example the wintitle modules will set `arg->v` to be a reference to the clie
 window title was clicked. Another example would be the workspace module setting `arg->v` to be a
 reference to the workspace that was clicked.
 
-Also refer to the [Button Bindings](Button_Bindings) page.
+Also refer to the [[Button Bindings]] page.
 
 ### hoverfunc
 
@@ -225,8 +225,8 @@ absolute mouse pointer coordinates take `bar->bx` and `bar->by` into account as 
 
 This function will be triggered if a user hovers the mouse over the given module.
 
-For an example implementation refer to the [WorkspacePreview](WorkspacePreview) functionality.
+For an example implementation refer to the [[WorkspacePreview]] functionality.
 
 ---
 
-Back to [Bar](Bar).
+Back to [[Bar]].

@@ -10,4 +10,4 @@ As per the default configuration the following window types are by default alway
    - toolbar
    - splash
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

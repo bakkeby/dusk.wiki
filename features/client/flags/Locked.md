@@ -12,4 +12,4 @@ The flag guarantees that:
 Setting this flag manually via client [rules](Client_Rules) will interfere with fullscreen
 functionality for that window.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

@@ -8,4 +8,4 @@ The use of the mouse wheel does not count as a button click to give focus, which
 is still possible to scroll in a window even if it does not have focus. Mouse wheel behaviour
 in this context is not configurable.
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

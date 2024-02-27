@@ -127,10 +127,10 @@ Now let us look at a few alternative ways to get to the hidden workspaces.
 
 ### Viewing all workspaces on a monitor
 
-By default the keybinding of `Super+0` will trigger the [viewalloccwsonmon](viewalloccwsonmon)
+By default the keybinding of `Super+0` will trigger the [[viewalloccwsonmon]]
 function showing all workspaces that have clients on them. That is not good here.
 
-The keybinding of `Super+Ctrl+0`, however, trigger the [viewallwsonmon](viewallwsonmon) function
+The keybinding of `Super+Ctrl+0`, however, trigger the [[viewallwsonmon]] function
 which shows all workspaces on the current monitor.
 
 ![viewallwsonmon.jpg](guides/howto/extra_workspaces/viewallwsonmon.jpg)
@@ -143,7 +143,7 @@ From here you can also click on the extra workspace icons to move to those works
 
 ### Using the AltWorkspaceIcons functionality
 
-The [AltWorkspaceIcons](AltWorkspaceIcons) functionality is intended as a way to temporarily show
+The [[AltWorkspaceIcons]] functionality is intended as a way to temporarily show
 the workspace names rather than the icons.
 
 There are no keybindings for this, but you can toggle this during runtime using the dusk client:
@@ -165,7 +165,7 @@ From here you can also click on the extra workspace icons to move to those works
 ### Viewing the workspace in a given direction
 
 By default the keybindings `Super+period` / `Super+comma` (or `Super+Tab` / `Super+Shift+Tab`)
-will trigger the [viewwsdir](viewwsdir) function and move to the next workspace in the given
+will trigger the [[viewwsdir]] function and move to the next workspace in the given
 direction that has clients on them. That is not good here.
 
 The default keybindings `Super+Ctrl+period` / `Super+Ctrl+comma`, however, strictly moves to the
@@ -174,7 +174,7 @@ next workspace in the given direction regardless of whether they have clients or
 ![viewwsdir.gif](guides/howto/extra_workspaces/viewwsdir.gif)
 
 In the same way you could use the `Super+Ctrl+Alt+period` / `Super+Ctrl+Alt+comma` triggering the
-[movewsdir](movewsdir) function to move the currently selected window in any direction.
+[[movewsdir]] function to move the currently selected window in any direction.
 
 ### Externally triggering the view using the dusk client
 
@@ -209,9 +209,9 @@ $ xdotool set_desktop 10
 ## How to move my windows to a hidden workspace
 
 If you have set up keybindings for the extra workspaces then you can use the
-[movetowsbyname](movetowsbyname), [movealltowsbyname](movealltowsbyname),
-[moveallfromwsbyname](moveallfromwsbyname) or
-[swapwsbyname](swapwsbyname) using those.
+[[movetowsbyname]], [[movealltowsbyname]],
+[[moveallfromwsbyname]] or
+[[swapwsbyname]] using those.
 
 If you did not set up keybindings then you can still use e.g. `Super+Ctrl+7` to swap the clients
 on the current workspace with the clients on workspace 7.
@@ -224,7 +224,7 @@ $ duskc run_command movealltowsbyname 11
 {"result":"success"}
 ```
 
-You can also use the [moveallfromwsbyname](moveallfromwsbyname) function to move all the windows
+You can also use the [[moveallfromwsbyname]] function to move all the windows
 from, e.g. workspace 7, to the current workspace. This can be done by moving to the "E2" workspace
 as an example and then using the default keybinding of `Super+Ctrl+Alt+7` to move the windows
 across. This is also available via the dusk client.
@@ -236,8 +236,8 @@ to implement, but that has some implications like not having keybindings for the
 they would all end up having generic icons and generic arrangements.
 
 NB: It is also possible to designate workspaces to belong to a specific monitor as outlined in the
-[How to set up workspaces per monitor](How_to_set_up_workspaces_per_monitor) guide.
+[[How to set up workspaces per monitor]] guide.
 
 ---
 
-Back to [Guides](Guides).
+Back to [[Guides]].

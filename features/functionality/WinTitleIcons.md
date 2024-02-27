@@ -11,4 +11,4 @@ Enabling icons comes at a slight performance cost which may be more noticeable o
 
 Also refer to the [FlexWinTitle](FlexWinTitle_Module#icons) bar module.
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

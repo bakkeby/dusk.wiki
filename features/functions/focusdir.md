@@ -27,6 +27,6 @@ duskc run_command focusdir 2  # Up
 duskc run_command focusdir 3  # Down
 ```
 
-Also see [placedir](placedir).
+Also see [[placedir]].
 
-Back to [Functions](Functions) > [Focus](Focus).
+Back to [[Functions]] > [[Focus]].

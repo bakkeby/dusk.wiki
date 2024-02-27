@@ -18,10 +18,10 @@ different in that hidden windows are simply moved out of view in the same way wi
 workspaces are moved out of view. A hidden client is considered as not being visible.
 
 Notable features:
-   - a client window can be hidden using the [showhideclient](showhideclient) function with the
+   - a client window can be hidden using the [[showhideclient]] function with the
      default keybinding of `Super+z`
    - a hidden client that has focus can be unhidden using the same keybinding
-   - it is possible to focus on hidden clients by passing +/-2 to the [focusstack](focusstack)
+   - it is possible to focus on hidden clients by passing +/-2 to the [[focusstack]]
      function (`Super+Alt+Shift+j` and `Super+Alt+Shift+k` by default)
    - a client window can be hidden by right-clicking on the window title in the bar using the mouse
    - a hidden client can be shown by right-clicking on the window title in the bar using the mouse
@@ -43,4 +43,4 @@ static int flexwintitle_hiddenweight = 0;  // hidden window title weight
 
 See [flexwintitle](FlexWinTitle_Module) for more details.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

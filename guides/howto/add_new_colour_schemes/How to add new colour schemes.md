@@ -30,7 +30,6 @@ enum {
 	SchemeUrg,
 	SchemeMarked,
 	...
-	SchemeFlexInaFloat,
 	SchemeFlexSelFloat,
 	SchemeLast,
 }; /* color schemes */
@@ -38,7 +37,7 @@ enum {
 
 Now, we will want to add our new colour schemes to this list. We can add them right before the
 `SchemeLast` entry which holds the count of colour schemes - and we want to make sure that this is
-indeed the last one in the list.
+indeed the last item in the list.
 
 What colour schemes to add will depend on how you want the colours to behave.
 
@@ -66,7 +65,6 @@ We then end up with:
 ```c
 enum {
 	...
-	SchemeFlexInaFloat,
 	SchemeFlexSelFloat,
 	SchemeWsNorm1,
 	SchemeWsNorm2,
@@ -90,12 +88,11 @@ We need to add the new workspaces to the `colors` array in the configuration fil
 E.g.
 
 ```c
-static char *colors[SchemeLast][ColCount] = {
+static char *colors[SchemeLast][4] = {
 	/*                       fg         bg         border     resource prefix */
 	...
-	[SchemeFlexSelTTMI]  = { "#FFF7D4", "#C91717", "#C91717", "selTTMI" },
-	[SchemeFlexSelTTMIC] = { "#FFF7D4", "#C91717", "#C91717", "selTTMIC" },
-	[SchemeFlexSelFloat] = { "#FFF7D4", "#5C415C", "#5C415C", "selfloat" },
+    [SchemeWsSel]        = { "#D9CFC5", "#82363A", "#000000" },
+    [SchemeWsOcc]        = { "#D9CFC5", "#492B2D", "#000000" },
 	[SchemeWsNorm1]      = { "#BE89AE", "#D71111", "#000000", "wsnorm1" },
 	[SchemeWsNorm2]      = { "#BE89AE", "#C0C607", "#000000", "wsnorm2" },
 	[SchemeWsNorm3]      = { "#BE89AE", "#4C6EF2", "#000000", "wsnorm3" },
@@ -111,24 +108,44 @@ static char *colors[SchemeLast][ColCount] = {
 The resource prefix of "wsnorm1", "wsnorm2", etc. are there in case you want to override these
 colours using Xresources down the line.
 
-These can then be overridden with the resource strings of "dusk.wsnorm1fgcolor",
-"dusk.wsnorm1bgcolor", "dusk.wsnorm2fgcolor", etc. If you omit these then the colours will simply
-not be loaded via Xresources. Refer to the [Xresources](Xresources) functionality for more details.
+These can then be overridden with the resource strings of `dusk.wsnorm1.fg.color`,
+`dusk.wsnorm1.bg.color`, `dusk.wsnorm1.border.color`, `dusk.wsnorm2.fg.color`, etc.
+
+The resource prefixes can alternatively be added to the `default_resource_prefixes` array in
+dusk.c, directly below the colour scheme enum.
+
+If you omit the resource prefixes then the colours will simply not be loaded via Xresources.
+
+Refer to the [[Xresources]] functionality for more details.
 
 ## Adding the alpha values
 
 If you want your new colour scheme to have a transparency level different to the
-[defaults](Connfiguration#alpha) then you can add custom transparency settings here.
+[defaults](Connfiguration#default_alphas) then you can add custom transparency settings via
+Xresources.
 
-```c
-static const unsigned int alphas[SchemeLast][3] = {
-	/*                       fg      bg      border */
-	[SchemeNorm]         = { OPAQUE, 0xd0,   OPAQUE },
-};
+Example resource strings to set opacity levels.
+
+```
+dusk.wsnorm1.bg.alpha: 26
+dusk.wsnorm2.bg.alpha: 51
+dusk.wsnorm3.bg.alpha: 77
+dusk.wsnorm4.bg.alpha: 102
+dusk.wsnorm5.bg.alpha: 128
+dusk.wsnorm6.bg.alpha: 153
+dusk.wsnorm7.bg.alpha: 179
+dusk.wsnorm8.bg.alpha: 204
+dusk.wsnorm9.bg.alpha: 230
 ```
 
-If you are fine with the default transparency levels, however, then you do not need to add anything
-above.
+The value range is 0 to 255. The values above are 10% for "wsnorm1", 20% for "wsnorm2" and so on up
+to 90% opacity for "wsnorm9".
+
+An alternative could be to use RGBA values when setting the background colour, e.g.
+
+```
+dusk.wsnorm9.bg.color: #FF6060E6
+```
 
 ## Using the new colour schemes
 
@@ -161,4 +178,4 @@ Having done all that we compile and we get this disturbing looking workspace ext
 
 ---
 
-Back to [Guides](Guides).
+Back to [[Guides]].

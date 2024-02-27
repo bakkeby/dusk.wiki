@@ -13,7 +13,7 @@ There are a few general rules that apply here:
    - the operation only applies to the currently active workspace
 
 The latter means that if multiple workspaces are viewed on a monitor then the view will revert to
-a single workspace relative to the active workspace if the [ViewOnWs](ViewOnWs) functionality is
+a single workspace relative to the active workspace if the [[ViewOnWs]] functionality is
 enabled.
 
 The arguments passed to the function are interpreted as:
@@ -36,6 +36,6 @@ duskc run_command movewsdir -2  # move client to the next workspace left of curr
 duskc run_command movewsdir 2   # move client to the next workspace right of current workspace that has clients
 ```
 
-Also see the [viewwsdir](viewwsdir) function.
+Also see the [[viewwsdir]] function.
 
-Back to [Functions](Functions) > [Workspaces](Workspaces).
+Back to [[Functions]] > [[Workspaces]].

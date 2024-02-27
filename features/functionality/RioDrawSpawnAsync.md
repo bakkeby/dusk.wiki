@@ -1,4 +1,4 @@
-The [riospawn](riospawn) feature allows the user to "draw" the position where a window is to spawn
+The [[riospawn]] feature allows the user to "draw" the position where a window is to spawn
 by dragging out an area using the mouse.
 
 There are two approches for spawning windows in this manner:
@@ -23,4 +23,4 @@ popping up.
 
 The asynchronous method can be enabled via the `RioDrawSpawnAsync` functionality.
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

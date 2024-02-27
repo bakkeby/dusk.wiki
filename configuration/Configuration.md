@@ -10,7 +10,7 @@ static const unsigned int borderpx = 5;  /* border pixel of windows */
 The border pixel determines the size of the coloured border around client windows. This will also
 affect the size of the [bar border](BarBorder) if the functionality is enabled.
 
-Also refer to the [setborderpx](setborderpx) function.
+Also refer to the [[setborderpx]] function.
 
 ### snap
 
@@ -25,7 +25,7 @@ The value is also used when moving a window using the mouse where if the window 
 `snap` pixels away from the monitor window area, which is the screen real estate less the space used
 by the bars, then the window will *snap* to that edge.
 
-Refer to the [movemouse](movemouse) and [resizemouse](resizemouse) functions.
+Refer to the [[movemouse]] and [[resizemouse]] functions.
 
 ### gap sizes
 
@@ -37,7 +37,7 @@ static const unsigned int gappov = 5;  /* vert outer gap between windows and scr
 ```
 The gap values determine the default inner and outer horizontal and vertical gap sizes.
 
-Refer to the [Gaps](Gaps) topic.
+Refer to the [[Gaps]] topic.
 
 ### smartgaps_fact
 
@@ -48,7 +48,7 @@ static const unsigned int smartgaps_fact = 0;  /* smartgaps factor when there is
 The `smartgaps_fact` value either removes or exaggerates gaps when there is only a single client
 visible on a workspace.
 
-Refer to the [SmartGaps](SmartGaps) functionality.
+Refer to the [[SmartGaps]] functionality.
 
 ### attachdefault
 
@@ -58,7 +58,7 @@ static unsigned int attachdefault = AttachAside;  /* AttachMaster, AttachAbove, 
 
 The `attachdefault` setting controls where in the client stack a new window will appear by default.
 
-Refer to [Attach](Attach) and the [setattachdefault](setattachdefault) function.
+Refer to [[Attach]] and the [[setattachdefault]] function.
 
 ### initshowbar
 
@@ -69,7 +69,7 @@ static const int initshowbar = 1;  /* 0 means no bar */
 The `initshowbar` configuration item controls whether or not the bars are shown when the window
 manager first starts up.
 
-Refer to the [showbar](showbar) and [hidebar](hidebar) functions.
+Refer to the [[showbar]] and [[hidebar]] functions.
 
 ### bar_height
 
@@ -92,7 +92,7 @@ static const int sidepad = 5;  /* horizontal (outer) padding of bar */
 ```
 
 The `vertpad` and `sidepad` settings add vertical and horizontal padding between the bar and the
-edge of the monitor if the [BarPadding](BarPadding) functionality is enabled.
+edge of the monitor if the [[BarPadding]] functionality is enabled.
 
 ### icon size
 
@@ -150,7 +150,7 @@ static const char slopspawnstyle[] = "-t 0 -c 0.92,0.85,0.69,0.3 -o"; /* do NOT 
 ```
 
 The `slopspawnstyle` option affects the appearance and behaviour of the select operation when using
-the [riospawn](riospawn) function.
+the [[riospawn]] function.
 
 ### slopresizestyle
 
@@ -159,7 +159,7 @@ static const char slopresizestyle[] = "-t 0 -c 0.92,0.85,0.69,0.3"; /* do NOT de
 ```
 
 The `slopresizestyle` option affects the appearance and behaviour of the select operation when using
-the [rioresize](rioresize) function.
+the [[rioresize]] function.
 
 ### systrayspacing
 
@@ -169,7 +169,7 @@ static const unsigned int systrayspacing = 2;   /* systray spacing */
 
 The `systrayspacing` setting controls the spacing between icons in the systray.
 
-Refer to the [Systray](Systray) functionality.
+Refer to the [[Systray]] functionality.
 
 ### toggle_float_pos
 
@@ -178,7 +178,7 @@ static const char *toggle_float_pos = "50% 50% 80% 80%"; // default floating pos
 ```
 
 The `toggle_float_pos` setting defines the size and position of a window when it is first changed
-from tiled to floating using the [togglefloating](togglefloating) function.
+from tiled to floating using the [[togglefloating]] function.
 
 ### defaultopacity
 
@@ -191,7 +191,7 @@ The `defaultopacity` config controls the default opacity for new windows by sett
 
 This depends on that the compositor will take this property into account.
 
-Refer to the [changeopacity](changeopacity) function.
+Refer to the [[changeopacity]] function.
 
 ### moveopacity
 
@@ -202,7 +202,7 @@ static const double moveopacity = 0;   /* client opacity when being moved, 0 mea
 The `moveopacity` config can be used to change the transparency level of a window while it is being
 moved.
 
-Refer to the [movemouse](movemouse) function.
+Refer to the [[movemouse]] function.
 
 ### resizeopacity
 
@@ -213,7 +213,7 @@ static const double resizeopacity = 0;   /* client opacity when being resized, 0
 The `resizeopacity` config can be used to change the transparency level of a window while it is
 being resized.
 
-Refer to the [resizemouse](resizemouse) function.
+Refer to the [[resizemouse]] function.
 
 ### placeopacity
 
@@ -224,7 +224,7 @@ static const double placeopacity = 0;   /* client opacity when being placed, 0 m
 The `placeopacity` config can be used to change the transparency level of a window while it is
 being placed.
 
-Refer to the [placemouse](placemouse) function.
+Refer to the [[placemouse]] function.
 
 ### indicator types
 
@@ -241,15 +241,15 @@ static int tiledindicatortype            = INDICATOR_NONE;
 These define what kind of graphical indicators are used to:
    - show what workspaces that have clients on them (`wsindicatortype`)
    - show which workspaces are pinned (`wspinnedindicatortype`), refer to the
-     [togglepinnedws](togglepinnedws) function
+     [[togglepinnedws]] function
    - highlight that a client window is in fake fullscreen mode (`fakefsindicatortype`), refer to the
-     [FakeFullScreen](FakeFullScreen) flag
+     [[FakeFullScreen]] flag
    - highlight that a client window is floating (`floatindicatortype`), refer to the
-     [Floating](Floating) topic
+     [[Floating]] topic
    - highlight that a client window is tiled (`tiledindicatortype`), refer to the
-     [Tiled](Tiled) topic
+     [[Tiled]] topic
 
-Refer to the [Bar Indicators](Bar_Indicators) page.
+Refer to the [[Bar Indicators]] page.
 
 ### custom 2d indicators
 
@@ -263,7 +263,7 @@ static char *custom_2d_indicator_5 = "^c#CB9700^^r0,h,w,1^^r0,0,w,1^"; // top an
 static char *custom_2d_indicator_6 = "^c#F0A523^^r6,2,1,-4^^r-6,2,1,-4^"; // orange vertical bars
 ```
 
-These are custom indicators that are using the [status2d](status2d) markup for special effects.
+These are custom indicators that are using the [[status2d]] markup for special effects.
 
 Refer to the [Bar Indicators](Bar_Indicators#custom-2d-indicators) page.
 
@@ -281,7 +281,7 @@ static int swap_occupied_workspace_label_format_strings = 0; /* 0 gives "icon: l
 
 These settings influence how workspace labels are presented.
 
-Refer to the [WorkspaceLabels](WorkspaceLabels) functionality page for more details.
+Refer to the [[WorkspaceLabels]] functionality page for more details.
 
 ### workspaces_per_mon
 
@@ -328,7 +328,7 @@ The `functionality` setting controls whether specific features are enabled or di
 The user can control which features are enabled by uncommenting or commenting out listed options
 in this list.
 
-Refer to the [Functionality](Functionality) page for more details.
+Refer to the [[Functionality]] page for more details.
 
 ### flexwintitle weights
 
@@ -371,7 +371,7 @@ to be set to different sizes to appear roughly the same.
 If text size is significantly different to the size of symbols then you can try setting `pixelsize`
 instead of `size` in the font string.
 
-Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable coloured emoji in the bar.
+Refer to the [[ColorEmoji]] functionality if you plan to enable coloured emoji in the bar.
 
 Refer to the fontconfig page for details when it comes to system configuration:
 * https://freedesktop.org/software/fontconfig/fontconfig-user.html
@@ -389,7 +389,7 @@ static char dmenubordercolor[] = "#492B2D";
 ```
 
 These variables are used in the [dmenucmd](#commands) command and can be overwritten using
-[Xresources](Xresources).
+[[Xresources]].
 
 ### resources
 
@@ -406,28 +406,17 @@ static const ResourcePref resources[] = {
 ```
 
 The Xresource preferences contain additional variables whose values can be overridden by data
-in [Xresources](Xresources).
+in [[Xresources]].
 
-### alpha
+### default_alphas
 
 ```c
-static const unsigned int alphas[SchemeLast][3] = {
-	/*                       fg      bg      border */
-	[SchemeNorm]         = { OPAQUE, 0xd0,   OPAQUE },
-};
+/* Default opacity levels         fg      bg     border */
+unsigned int default_alphas[] = { OPAQUE, 0xd0U, OPAQUE };
 ```
 
-The alpha configuration controls the transparency levels of colours used in the bar and this is
-defined on a per colour scheme basis.
-
-If a colour scheme is not explicitly listed in the `alphas` array above then they will default to
-having an opaque foreground, a background opacity of `0xd0`, and an opaque client border.
-
-In other words you do not need to add colour schemes here unless you want something that has more
-or less opacity than the defaults.
-
-`SchemeNorm` is listed here primarily as an example for how to configure this, but also because many
-compilers do not like empty initialisers.
+This configuration controls the opacity levels of colours used in the bar and the setting above
+defines the (default) opacity levels for all colour schemes.
 
 The foreground (fg) colour transparency is used for text and is by default opaque.
 
@@ -435,21 +424,27 @@ The background (bg) colour transparency is by default `0xd0` (about 82% opacity)
 
 The client border colour transparency is by default opaque.
 
-Should you, for whatever reason, want to change the default alpha values then refer to the following
-variable in `drw.c`:
-
-```c
-static const unsigned int alpha_default[] = { 0xffU, 0xd0U, 0xffU };
-```
+Should you have a use case for having different opacity levels depending on the colour scheme
+then it is possible to achieve this using [[Xresources]].
 
 ### colors
 
 ```c
-static char *colors[SchemeLast][ColCount] = {
-	/*                       fg         bg         border     resource prefix */
-	[SchemeNorm]         = { "#D9CFC5", "#492B2D", "#492B2D", "norm" },
-	[SchemeSel]          = { "#D9CFC5", "#82363A", "#82363A", "sel" },
-	...
+static char *colors[SchemeLast][4] = {
+	/*                       fg         bg         border    */
+	[SchemeNorm]         = { "#D9CFC5", "#492B2D", "#492B2D" },
+	[SchemeTitleNorm]    = { "#D9CFC5", "#492B2D", "#643B3E" },
+	[SchemeTitleSel]     = { "#D9CFC5", "#82363A", "#82363A" },
+	[SchemeScratchNorm]  = { "#D9CFC5", "#492B2D", "#643B3E" },
+	[SchemeScratchSel]   = { "#D9CFC5", "#82363A", "#82363A" },
+	[SchemeHidNorm]      = { "#D9CFC5", "#492B2D", "#000000" },
+	[SchemeHidSel]       = { "#D9CFC5", "#82363A", "#000000" },
+	[SchemeUrg]          = { "#E0E0E0", "#A23419", "#A23419" },
+	[SchemeMarked]       = { "#DDC470", "#724559", "#724559" },
+	[SchemeWsNorm]       = { "#D9CFC5", "#492B2D", "#000000" },
+	[SchemeWsVisible]    = { "#D9CFC5", "#82363A", "#000000" },
+	[SchemeWsSel]        = { "#D9CFC5", "#82363A", "#000000" },
+	[SchemeWsOcc]        = { "#D9CFC5", "#492B2D", "#000000" },
 };
 ```
 
@@ -459,8 +454,9 @@ Each colour scheme consists of a foreground colour which is used for text, a bac
 is used for the background in the bar, and a border colour that is used for the border around
 windows.
 
-The resource prefix is used in relation to loading / overwriting the colour schemes via Xresources.
-Refer to the [Xresources](Xresources) functionality for more information on that.
+Optionally, the fourth column can define a resource prefix that will be used in relation to loading
+colour schemes via [[Xresources]]. The built-in colour schemes will fall back to internal defaults
+when it comes to resource prefixes hence they are not included in the configuration above.
 
 Should you need to add your own custom colour schemes then you can do so by expanding on the
 corresponding enum in dusk.c. Start by searching for "SchemeNorm". There is also a
@@ -487,7 +483,7 @@ The `autostart` array is a list of programs that are to start automatically alon
 manager when it initially starts. The `autorestart` array are specifically for commands that are
 to be executed following a restart of the window manager.
 
-Refer to the [autostart](autostart) feature.
+Refer to the [[autostart]] feature.
 
 ### clientrules
 
@@ -502,7 +498,7 @@ static const Rule clientrules[] = {
 The `clientrules` settings is a list of application specific rules that should apply when programs
 start.
 
-Refer to the [Client Rules](Client_Rules) page.
+Refer to the [[Client Rules]] page.
 
 ### bars
 
@@ -521,7 +517,7 @@ position.
 You generally do not need to make any changes here unless you are specifically looking to experiment
 with smaller separate bars.
 
-Refer to the [Bar](Bar) topic and the [Bar Placement](Bar_Placement) page.
+Refer to the [[Bar]] topic and the [[Bar Placement]] page.
 
 ### barrules
 
@@ -537,7 +533,7 @@ static const BarRule barrules[] = {
 While the [bars](#bars) config determines the size and position of the bars the bar rules
 control which bar modules are included on a bar as well as their placement.
 
-Refer to the [Bar](Bar) topic and the [Bar Rules](Bar_Rules) page.
+Refer to the [[Bar]] topic and the [[Bar Rules]] page.
 
 ### wsrules
 
@@ -556,7 +552,7 @@ assigned to and whether the workspace is pinned to that monitor.
 
 Additionally the rules specify the icons used for the workspace as well as the initial layout.
 
-Refer to the [Workspaces](Workspaces) topic for more details.
+Refer to the [[Workspaces]] topic for more details.
 
 ### mfact
 
@@ -571,7 +567,7 @@ The value is restricted to be between 0.05 to 0.95 (5% to 95%) of the workspace 
 
 The default value here is used when the [workspace rules](#wsrules) has an `mfact` value of `-1`.
 
-Refer to the [setmfact](setmfact) and [dragmfact](dragmfact) functions.
+Refer to the [[setmfact]] and [[dragmfact]] functions.
 
 ### cfact
 
@@ -583,7 +579,7 @@ this.
 
 Not all layout arrangements support client factors.
 
-Refer to the [setcfact](setcfact) and [dragcfact](dragcfact) functions.
+Refer to the [[setcfact]] and [[dragcfact]] functions.
 
 ### wfact
 
@@ -593,7 +589,7 @@ workspaces when viewing more than one at the same time.
 The value defaults to 1.0 for all workspaces and there are no configuration options with regards to
 this.
 
-Refer to the [setwfact](setwfact) and [dragwfact](dragwfact) functions.
+Refer to the [[setwfact]] and [[dragwfact]] functions.
 
 ### nmaster
 
@@ -606,7 +602,7 @@ master area of most layouts.
 
 The default value here is used when the [workspace rules](#wsrules) has an `nmaster` value of `-1`.
 
-Refer to the [incnmaster](incnmaster) function.
+Refer to the [[incnmaster]] function.
 
 ### nstack
 
@@ -619,7 +615,7 @@ for dual stack layouts.
 
 The default value here is used when the [workspace rules](#wsrules) has an `nstack` value of `-1`.
 
-Refer to the [incnstack](incnstack) function.
+Refer to the [[incnstack]] function.
 
 ### enablegaps
 
@@ -631,7 +627,7 @@ The `enablegaps` value determines whether gaps between tiled windows are shown o
 
 The default value here is used when the [workspace rules](#wsrules) has an `gaps` value of `-1`.
 
-Refer to the [Gaps](Gaps) topic and the [togglegaps](togglegaps) function.
+Refer to the [[Gaps]] topic and the [[togglegaps]] function.
 
 ### layouts
 
@@ -664,7 +660,7 @@ This defines the predefined layouts that are available in the window manager.
 For more information about how the symbol is used refer to the [LtSymbol](LtSymbol_Module) bar
 module.
 
-For the rest refer to the [Layout](Layout) topic.
+For the rest refer to the [[Layout]] topic.
 
 ### macros
 
@@ -716,7 +712,7 @@ This is used in the [keys](#keys) section.
 The three calls above will each set up the three keybindings as shown in the macro giving a total
 of nine keybindings.
 
-Refer to the [Scratchpads](Scratchpads) topic for general information about scratchpads.
+Refer to the [[Scratchpads]] topic for general information about scratchpads.
 
 ### WSKEYS
 
@@ -748,7 +744,7 @@ of 63 keybindings.
 Also note the alternative `WSKEYS` macro where MOD+1 through 9 brings you to the nth workspace on
 the current monitor as outlined in [this guide](How_to_set_up_workspaces_per_monitor).
 
-Refer to the [Workspaces](Workspaces) topic.
+Refer to the [[Workspaces]] topic.
 
 ### STACKKEYS
 
@@ -775,7 +771,7 @@ keybindings that it consumes.
 //	STACKKEYS(AltGr|Shift,      stackswap)
 ```
 
-Refer to the [stacker](stacker) page for more details.
+Refer to the [[stacker]] page for more details.
 
 ### SHCMD
 
@@ -846,7 +842,7 @@ are using a version that supports that argument.
 
 The first value should be `NULL` for all commands unless they are scratchpad commands.
 
-Refer to the [spawn](spawn) function.
+Refer to the [[spawn]] function.
 
 ### scratchpad commands
 
@@ -864,7 +860,7 @@ scratchpad.
 Note that the predefined scratchpad commands and associated rules and keybindings are merely
 examples to show how scratchpads can be set up.
 
-Refer to the [Scratchpads](Scratchpads) topic for further configuration details.
+Refer to the [[Scratchpads]] topic for further configuration details.
 
 ### statusclickcmd
 
@@ -875,7 +871,7 @@ static const char *statusclickcmd[] = { NULL, "bin/statusbar/statusclick.sh", NU
 Button clicks that fall on top of statuses on the bar are forwarded to an external script defined
 by the `statusclickcmd` command.
 
-Refer to the [statusclick](statusclick) function for more information on this.
+Refer to the [[statusclick]] function for more information on this.
 
 ### keys
 
@@ -893,7 +889,7 @@ static Key keys[] = {
 The `keys` settings is used by the internal key handler to bind keyboard shortcuts to certain
 [function](Functions) calls.
 
-Refer to the [Key Bindings](Key_Bindings) page for more details.
+Refer to the [[Key Bindings]] page for more details.
 
 ### buttons
 
@@ -911,7 +907,7 @@ static Button buttons[] = {
 The `buttons` settings is used by the internal key handler to bind mouse button clicks to certain
 [function](Functions) calls.
 
-Refer to the [Button Bindings](Button_Bindings) page for more details.
+Refer to the [[Button Bindings]] page for more details.
 
 ### ipcsockpath
 

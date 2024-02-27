@@ -83,7 +83,7 @@ anything:
 void (*func)(const Arg *arg);
 ```
 
-Refer to the [Functions](Functions) page for options. Not all functions have predefined key bindings
+Refer to the [[Functions]] page for options. Not all functions have predefined key bindings
 in the default configuration.
 
 ## argument
@@ -103,4 +103,4 @@ bindings that is rarely used.
 
 ---
 
-Back to [Configuration](Configuration).
+Back to [[Configuration]].

@@ -54,12 +54,12 @@ Again note the text limit of 59 characters; the Roboto Mono one takes up 40 in t
 need more than 59 then make sure to increase the amount of space reserved for the placeholder
 variables.
 
-It should be noted that due to the way fonts are loaded on startup, triggering [xrdb](xrdb) to
+It should be noted that due to the way fonts are loaded on startup, triggering [[xrdb]] to
 reload Xresources will update the font names in the `fonts` array, but this will not have any
 effect because the fonts themselves are not reloaded. There are things like the bar height that
 depend on the font so for changes to come into effect the user would have to instead do a
-[restart](restart).
+[[restart]].
 
 ---
 
-Back to [Guides](Guides).
+Back to [[Guides]].

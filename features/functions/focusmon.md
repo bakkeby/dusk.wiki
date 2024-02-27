@@ -14,4 +14,4 @@ duskc run_command focusmon -1  # focus on the monitor to the left
 duskc run_command focusmon 1   # focus on the monitor to the right
 ```
 
-Back to [Functions](Functions) > [Focus](Focus).
+Back to [[Functions]] > [[Focus]].

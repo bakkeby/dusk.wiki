@@ -164,25 +164,25 @@ The client rule has five attributes:
 
 The first sets the opacity / transparency level of the client. For example `.opacity = 0.80` would
 make the window 80% opaque. This depends on a compositor that takes the \_NET\_WM\_WINDOW\_OPACITY
-property of a window into account. Refer to the [changeopacity](changeopacity) function for more
+property of a window into account. Refer to the [[changeopacity]] function for more
 details on this.
 
 The `flags` attribute allows a combination of flags to be set for the client.
 E.g. `.flags = Floating|Centered` would both make the window floating and placed in the center of
-the screen. Refer to the [Flags](Flags) page for a list of flags that can be set for a client.
+the screen. Refer to the [[Flags]] page for a list of flags that can be set for a client.
 
 The `floatpos` attribute defines the floating position for a floating window.
-Refer to the [floatpos](floatpos) function for options.
+Refer to the [[floatpos]] function for options.
 
 The `scratchkey` attribute is only used in relation to associating a window with a specific
-scratchpad. Refer to the [Scratchpads](Scratchpads) topic for more information on that.
+scratchpad. Refer to the [[Scratchpads]] topic for more information on that.
 
 The `workspace` attribute specifies which workspace the window is to start on and is matched based
 on the workspace *name*. Refer to the [wsrules](Configuration#wsrules) configuration and the
-[Workspaces](Workspaces) topic for more details.
+[[Workspaces]] topic for more details.
 
 The `label` attribute specifies the label of the client which is used to decorate the workspace
-icon in the bar if the [WorkspaceLabels](WorkspaceLabels) functionality is enabled.
+icon in the bar if the [[WorkspaceLabels]] functionality is enabled.
 
 The `swallowedby` attribute is an experimental feature that aims to enable window swallowing for
 special cases where the new process is not a descendant of the window launching the process (e.g.

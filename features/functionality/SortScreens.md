@@ -57,4 +57,4 @@ behaviour when new screens are added and removed.
 
 -----
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

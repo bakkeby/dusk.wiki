@@ -17,4 +17,4 @@ $ duskc run_command setstatus 0 "hello world"  # sets status 0 to "hello world"
 $ duskc run_command setstatus 9 "$(date +%T)"  # sets status 9 to the current time
 ```
 
-Back to [Functions](Functions) > [Bar](Bar) > [Status Module](Status_Module).
+Back to [[Functions]] > [[Bar]] > [[Status Module]].

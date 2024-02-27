@@ -122,4 +122,4 @@ static const unsigned int smartgaps_fact = 6;   /* smartgaps factor when there i
 
 ---
 
-Back to [Guides](Guides).
+Back to [[Guides]].

@@ -10,8 +10,8 @@ This can only be used for the dedicated scratch keys set up in the configuration
 If the selected client is not assigned to a scratchpad then calling the function will have no
 effect.
 
-See [setscratch](setscratch) for assigning a scratchpad to the selected client.
+See [[setscratch]] for assigning a scratchpad to the selected client.
 
 There are no external commands for this function.
 
-Back to [Functions](Functions) > [Scratchpads](Scratchpads).
+Back to [[Functions]] > [[Scratchpads]].

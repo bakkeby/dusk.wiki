@@ -9,8 +9,8 @@ There are no default configuration options for this function, but it can be used
 default behaviour of the `WSKEYS` macro. Refer to this
 [guide](How_to_set_up_workspaces_per_monitor) for more details.
 
-This function differs from the [movetowsbyindex](movetowsbyindex) function in that it toggles
-the [ViewOnWs](ViewOnWs) functionality before and after the client has been moved.
+This function differs from the [[movetowsbyindex]] function in that it toggles
+the [[ViewOnWs]] functionality before and after the client has been moved.
 
 This means that if you have the `ViewOnWs` functionality enabled and using the `movetowsbyindex`
 function then the view is also moved to the workspace the client is being moved to. Some times you
@@ -27,6 +27,6 @@ External command:
 $ duskc run_command sendtowsbyindex "6"  # move the selected client to the 6th workspace
 ```
 
-Also see [clienttomon](clienttomon) and [movetowsbyindex](movetowsbyindex).
+Also see [[clienttomon]] and [[movetowsbyindex]].
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

@@ -10,4 +10,4 @@ always remain floating.
 
 This will typically apply to widgets, conky, bars, etc. that have a static size.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

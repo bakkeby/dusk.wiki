@@ -91,4 +91,4 @@ repository.
 
 There are no external commands for the `statusclick` function.
 
-Back to [Functions](Functions) > [Bar](Bar).
+Back to [[Functions]] > [[Bar]].

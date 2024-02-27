@@ -24,6 +24,6 @@ duskc run_command placedir 2  # Up
 duskc run_command placedir 3  # Down
 ```
 
-Also see [focusdir](focusdir).
+Also see [[focusdir]].
 
-Back to [Functions](Functions) > [Tiled](Tiled).
+Back to [[Functions]] > [[Tiled]].

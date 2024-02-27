@@ -1,4 +1,4 @@
-![dusk.jpg](dusk.jpg)
+[[dusk.jpg]]
 
 The dusk tiling window manager has its roots in dwm and the main difference relate to using
 workspaces instead of tags.
@@ -36,7 +36,7 @@ itself from dwm (and perhaps a few other tiling window managers):
 - feature rich scratchpads that can be assigned on demand
 - asynchronous status updates with full click support (each status block is updated individually)
 
-For a more comprehensive list refer to the [Features](Features) page.
+For a more comprehensive list refer to the [[Features]] page.
 
 ### Non-features
 

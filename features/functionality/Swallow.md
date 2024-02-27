@@ -1,4 +1,4 @@
-The `Swallow` functionality allows terminal windows marked with the [Terminal](Terminal) flag to
+The `Swallow` functionality allows terminal windows marked with the [[Terminal]] flag to
 "swallow" X windows being started from the command line.
 
 The idea of window swallowing is known from Plan 9's windowing system `rio`.
@@ -11,7 +11,7 @@ terminal.
 ![swallow.gif](https://github.com/bakkeby/patches/wiki/dwm/swallow/swallow.gif)
 
 For programs where window swallowing is undesirable the feature can be disabled on a per
-client basis by setting the [NoSwallow](NoSwallow) flag via client [rules](Client_Rules).
+client basis by setting the [[NoSwallow]] flag via client [rules](Client_Rules).
 
 A typical example of this being the `xev` (Event Tester) program where you still need to see what
 the application outputs to the terminal.
@@ -28,11 +28,11 @@ than what the terminal window was, and additionally the new window may be sendin
 events to specify another size and/or position.
 
 It is possible to ignore configure events fully or partially using flags such as:
-   - [IgnoreCfgReq](IgnoreCfgReq) - to ignore all configure requests for the client
-   - [IgnoreCfgReqPos](IgnoreCfgReqPos) - to ignore the x and y coordinates of the request
-   - [IgnoreCfgReqSize](IgnoreCfgReqSize) - to ignore the size attributes of the request
+   - [[IgnoreCfgReq]] - to ignore all configure requests for the client
+   - [[IgnoreCfgReqPos]] - to ignore the x and y coordinates of the request
+   - [[IgnoreCfgReqSize]] - to ignore the size attributes of the request
 
-If the [SwallowFloating](SwallowFloating) functionality is disabled then windows that are floating
+If the [[SwallowFloating]] functionality is disabled then windows that are floating
 will *not* replace the terminal unless they are also [ruled](Ruled).
 
 When the window is closed and the terminal window returns then the terminal window will by default
@@ -40,11 +40,11 @@ When the window is closed and the terminal window returns then the terminal wind
 
 If desirable then the size of the terminal window and the size of the new window can be
 completely independent of each other by ensuring that either of the two have the
-[SwallowRetainSize](SwallowRetainSize) flag set via client rules. This will allow both windows to
+[[SwallowRetainSize]] flag set via client rules. This will allow both windows to
 retain their original size when swallowed / unswallowed.
 
 A swallowed window can be restored without killing the new window by triggering the
-[unswallow](unswallow) function.
+[[unswallow]] function.
 
 ## Technical requirements for window swallowing to work
 
@@ -119,8 +119,8 @@ Here is a list of functions relating to window swallowing.
 | Function  | Description  |
 |-----------|--------------|
 | [swallow](swallow_function) | Force all marked clients to be swallowed by the selected client |
-| [swallowmouse](swallowmouse) | Allows for one window to swallow another using the mouse |
-| [unswallow](unswallow) | Force the selected client to unswallow the most recently swallowed client |
+| [[swallowmouse]] | Allows for one window to swallow another using the mouse |
+| [[unswallow]] | Force the selected client to unswallow the most recently swallowed client |
 
 ## Functionality
 
@@ -136,9 +136,9 @@ Here is a list of flags that are related to window swallowing.
 
 | Flag   | Description   |
 |--------|---------------|
-| [NoSwallow](NoSwallow) | Indicates that the client should never swallow a terminal window |
-| [SwallowRetainSize](SwallowRetainSize) | Allow swallowed windows to retain their own size |
-| [Terminal](Terminal) | Indicates that the client is a terminal, used by swallow |
+| [[NoSwallow]] | Indicates that the client should never swallow a terminal window |
+| [[SwallowRetainSize]] | Allow swallowed windows to retain their own size |
+| [[Terminal]] | Indicates that the client is a terminal, used by swallow |
 
 ----
 
@@ -159,4 +159,4 @@ agnostic tool for window swallowing.
 
 ----
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

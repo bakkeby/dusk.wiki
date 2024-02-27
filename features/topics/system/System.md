@@ -21,7 +21,7 @@ own compositor, for example Gnome or KDE. If you are using a login manager and w
 desktop environments as a login option then avoid starting a compositor in these files.
 
 Alternatively programs can also be configured to start automatically with the window manager
-via the [autostart](autostart) configuration options.
+via the [[autostart]] configuration options.
 
 ## Launcher
 
@@ -39,7 +39,7 @@ needs to be cloned, compiled and installed separately.
 
 The default keybinding to launch a terminal is `Super+enter` (return).
 
-The default terminal can be changed by altering this [spawn](spawn) command in
+The default terminal can be changed by altering this [[spawn]] command in
 [config.h](Configuration#commands).
 
 ```c
@@ -206,7 +206,7 @@ Similar to what [xban](https://github.com/bakkeby/xban) and
 [xbanish](https://github.com/jcs/xbanish) offers dusk can also auto-hide the mouse
 cursor when the keyboard is used.
 
-Refer to the [BanishMouseCursor](BanishMouseCursor) functionality for more details.
+Refer to the [[BanishMouseCursor]] functionality for more details.
 
 ## Compositor
 
@@ -228,7 +228,7 @@ dusk comes with system functions to log out of or to restart the window manager.
 
 | Function           | Description                            |
 |--------------------|----------------------------------------|
-| [restart](restart) | Seamlessly restarts the window manager |
-| [quit](quit)       | Exits the window manager               |
+| [[restart]] | Seamlessly restarts the window manager |
+| [[quit]]       | Exits the window manager               |
 
-Back to [Features](Features) > [Functions](Functions).
+Back to [[Features]] > [[Functions]].

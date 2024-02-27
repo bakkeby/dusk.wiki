@@ -7,4 +7,4 @@ This also means that the flag only has an effect when set via client [rules](Cli
 the window manager restarts, so enabling the flag during runtime won't affect the border of the
 client window.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

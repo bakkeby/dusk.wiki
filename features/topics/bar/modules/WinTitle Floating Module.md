@@ -14,7 +14,7 @@ The module is controlled by this entry in the `barrules` array in
 { -1, 1, 0, 0, 0, 0, BAR_ALIGN_LEFT, size_wintitle_floating, draw_wintitle_floating, click_wintitle_floating, "wintitle_floating" },
 ```
 
-The above can be removed if not required. Refer to the [Bar Rules](Bar_Rules) page for general
+The above can be removed if not required. Refer to the [[Bar Rules]] page for general
 information on rules configuration.
 
 ### Clicks
@@ -41,7 +41,7 @@ The indicator for floating windows can be controlled by the `floatindicatortype`
 static int floatindicatortype = INDICATOR_TOP_LEFT_LARGER_SQUARE;
 ```
 
-Refer to the [Bar Indicators](Bar_Indicators) page for options.
+Refer to the [[Bar Indicators]] page for options.
 
 ### Colours
 
@@ -54,11 +54,8 @@ colour schemes for floating windows.
 | SchemeFlexInaFloat     | Floating window is on an inactive workspace area                        |
 | SchemeFlexSelFloat     | The floating window is selected                                         |
 
-
-TODO fix the above ^^^^
-
-Also refer to the [Xresources](Xresources) page.
+Also refer to the [[Xresources]] page.
 
 ---
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

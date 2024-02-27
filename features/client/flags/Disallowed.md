@@ -14,6 +14,6 @@ Note that applications that have the override-redirect flag enabled are not mana
 manager and adding a rule like above will have no effect. You can run `xwininfo` on the window in
 question to check whether this flag is enabled or not.
 
-Also refer to the [Unmanaged](Unmanaged) flag.
+Also refer to the [[Unmanaged]] flag.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

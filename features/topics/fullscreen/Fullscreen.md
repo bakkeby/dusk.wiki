@@ -33,8 +33,8 @@ Here is a list of functions relating to the fullscreen feature.
 
 | Function  | Description  |
 |-----------|--------------|
-| [togglefullscreen](togglefullscreen) | Moves the current client into and out of fullscreen mode |
-| [togglefakefullscreen](togglefakefullscreen) | Enables or disables fake fullscreen for the current client |
+| [[togglefullscreen]] | Moves the current client into and out of fullscreen mode |
+| [[togglefakefullscreen]] | Enables or disables fake fullscreen for the current client |
 
 ## Flags
 
@@ -43,9 +43,9 @@ Here is a list of client flags relating to the fullscreen feature.
 | Flag   | Description   |
 |--------|---------------|
 | [FullScreen](FullScreen_(flag)) | Indicates that the client is in fullscreen mode |
-| [FakeFullScreen](FakeFullScreen) | Indicates that the client is in fake fullscreen mode |
-| [Locked](Locked) | Used by setfullscreen, prevents state change |
-| [RestoreFakeFullScreen](RestoreFakeFullScreen) | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
+| [[FakeFullScreen]] | Indicates that the client is in fake fullscreen mode |
+| [[Locked]] | Used by setfullscreen, prevents state change |
+| [[RestoreFakeFullScreen]] | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen |
 
 ## Fullscreen transparency using a compositor
 
@@ -71,4 +71,4 @@ This will not work with terminals though.
 
 ---
 
-Back to [Features](Features).
+Back to [[Features]].

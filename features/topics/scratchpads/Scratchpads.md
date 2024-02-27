@@ -26,7 +26,7 @@ Scratchpads can complement your workflow in the most delightful ways.
 
 ## Configuration
 
-Scratchpads are set up similarly to normal [spawn](spawn) commands with the exception that they
+Scratchpads are set up similarly to normal [[spawn]] commands with the exception that they
 specify a unique "scratch key" character that is set on a client identifying it as a particular
 scratchpad. A client [rule](Client_Rule) is also set up to set the scratch key for the window when
 it is managed.
@@ -99,9 +99,9 @@ Here is a list of functions relating to scratchpads.
 
 | Function  | Description  |
 |-----------|--------------|
-| [removescratch](removescratch) | Removes scratchpad assignment for the selected client |
-| [setscratch](setscratch) | Adds scratchpad assignment for the selected client |
-| [togglescratch](togglescratch) | Toggles scratchpad clients into or out of view |
+| [[removescratch]] | Removes scratchpad assignment for the selected client |
+| [[setscratch]] | Adds scratchpad assignment for the selected client |
+| [[togglescratch]] | Toggles scratchpad clients into or out of view |
 
 ## Functionality
 
@@ -109,7 +109,7 @@ Here is a list of functionality that is directly related to tiled windows.
 
 | Functionality  | Description  |
 |----------------|--------------|
-| [AutoHideScratchpads](AutoHideScratchpads) | Automatically hide open scratchpads when moving to another workspace |
+| [[AutoHideScratchpads]] | Automatically hide open scratchpads when moving to another workspace |
 
 ## Flags
 
@@ -117,10 +117,10 @@ Here is a list of client flags relating to scratchpads.
 
 | Flag   | Description   |
 |--------|---------------|
-| [Invisible](Invisible) | By default all clients are visible, used by scratchpads to hide clients |
-| [ScratchpadStayOnMon](ScratchpadStayOnMon) | Prevents the scratchpad from being moved to the active monitor when toggled |
-| [SemiScratchpad](SemiScratchpad) | A window that switches between being a normal window and a scratchpad window |
-| [Permanent](Permanent) | A permanent scratchpad window will hide rather than be killed when using `killclient` |
+| [[Invisible]] | By default all clients are visible, used by scratchpads to hide clients |
+| [[ScratchpadStayOnMon]] | Prevents the scratchpad from being moved to the active monitor when toggled |
+| [[SemiScratchpad]] | A window that switches between being a normal window and a scratchpad window |
+| [[Permanent]] | A permanent scratchpad window will hide rather than be killed when using `killclient` |
 
 ---
 
@@ -144,4 +144,4 @@ which seems to be outside of the specification.
 
 ---
 
-Back to [Features](Features).
+Back to [[Features]].

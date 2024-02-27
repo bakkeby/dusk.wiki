@@ -24,4 +24,4 @@ $ duskc run_command setattachdefault AttachAside   # new windows to attach above
 $ duskc run_command setattachdefault AttachBottom  # new windows to attach below the currently focused client
 ```
 
-Back to [Functions](Functions) > [Attach](Attach).
+Back to [[Functions]] > [[Attach]].

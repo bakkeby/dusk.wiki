@@ -42,4 +42,4 @@ window manager or in `~/.xsession` or `~/.xprofile` if you are using a login man
 For example in a multi-monitor setup you may want to run `xrandr` to arrange the monitors *before*
 the window manager starts up for a smoother experience.
 
-Back to [Configuration](Configuration) > [System](System).
+Back to [[Configuration]] > [[System]].

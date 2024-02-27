@@ -28,9 +28,9 @@ is to spawn.
 There are no external commands for this function.
 
 Also see:
-   - the [rioresize](rioresize) function
-   - the [RioDrawSpawnAsync](RioDrawSpawnAsync) functionality
-   - the [RioDrawIncludeBorders](RioDrawIncludeBorders) functionality and
-   - the [RioDrawNoMatchPID](RioDrawNoMatchPID) flag
+   - the [[rioresize]] function
+   - the [[RioDrawSpawnAsync]] functionality
+   - the [[RioDrawIncludeBorders]] functionality and
+   - the [[RioDrawNoMatchPID]] flag
 
-Back to [Functions](Functions) > [Window](Window).
+Back to [[Functions]] > [[Window]].

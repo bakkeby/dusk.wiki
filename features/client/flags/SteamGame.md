@@ -13,4 +13,4 @@ being in-game. Reportedly this does not work for every situation, however.
 Similar issues have been reported for other game platforms, so the flag may be subject to a rename
 at some point to make it more generic.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

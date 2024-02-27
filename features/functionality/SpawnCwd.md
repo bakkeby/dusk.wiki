@@ -30,4 +30,4 @@ IDEs and editors, do not actually use the working directory in the way you might
 
 -->
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

@@ -9,7 +9,7 @@ Refer to the [Monitor](Monitor#multi-monitor) page for details about the argumen
 monitors are selected in a multi-monitor setup.
 
 If the active workspace on the adjacent monitor is 6 then this would be equivalent of the
-`Super+Shift+6` keybinding calling the [movetowsbyname](movetowsbyname) function.
+`Super+Shift+6` keybinding calling the [[movetowsbyname]] function.
 
 The `clienttomon` function allows this operation to happen across monitors without having to
 consider which workspace to send them to.
@@ -21,4 +21,4 @@ duskc run_command clienttomon -1  # send the client to the monitor to the left
 duskc run_command clienttomon 1   # send the client to the monitor to the right
 ```
 
-Back to [Functions](Functions) > [Monitor](Monitor).
+Back to [[Functions]] > [[Monitor]].

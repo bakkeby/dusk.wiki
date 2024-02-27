@@ -10,4 +10,4 @@ External command:
 $ duskc run_command togglegaps  # toggle gaps on or off for current workspace
 ```
 
-Back to [Functions](Functions) > [Gaps](Gaps).
+Back to [[Functions]] > [[Gaps]].

@@ -14,4 +14,4 @@ External command:
 $ duskc run_command togglepinnedws  # toggle pinned status for current workspace
 ```
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

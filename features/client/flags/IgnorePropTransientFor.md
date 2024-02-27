@@ -8,4 +8,4 @@ to another window that is also a client of the window manager, then the window w
 This is considered to be a workaround for buggy client windows that do not behave correctly.
 An example case being WebStorm where the main window would randomly become floating.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

@@ -26,6 +26,6 @@ you.
 
 There are no external commands for this function.
 
-Also see [moveorplace](moveorplace).
+Also see [[moveorplace]].
 
-Back to [Functions](Functions) > [Tiled](Tiled).
+Back to [[Functions]] > [[Tiled]].

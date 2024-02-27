@@ -21,7 +21,7 @@ If the workspace the client starts on is already visible then the `RevertWorkspa
 effect.
 
 Also see:
-   - [SwitchWorkspace](SwitchWorkspace)
-   - [EnableWorkspace](EnableWorkspace)
+   - [[SwitchWorkspace]]
+   - [[EnableWorkspace]]
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

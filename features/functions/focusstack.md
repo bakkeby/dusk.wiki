@@ -7,7 +7,7 @@ The `focusstack` function allows for focusing on clients up and down the client 
 By default the `focusstack` function will allow the focus to drift across visible workspaces, and
 in turn across monitors.
 
-The latter can be disabled with the [RestrictFocusstackToMonitor](RestrictFocusstackToMonitor)
+The latter can be disabled with the [[RestrictFocusstackToMonitor]]
 function, but focus can still drift from one workspace to another if more than one workspace is
 visible on a monitor.
 
@@ -30,6 +30,6 @@ duskc run_command focusstack 2   # focus on the next client in the stack incl. h
 duskc run_command focusstack -2  # focus on the previous client in the stack incl. hidden clients
 ```
 
-Also see the [stackfocus](stackfocus) function.
+Also see the [[stackfocus]] function.
 
-Back to [Functions](Functions) > [Tiled](Tiled).
+Back to [[Functions]] > [[Tiled]].

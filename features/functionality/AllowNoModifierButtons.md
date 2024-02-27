@@ -13,7 +13,7 @@ windows using the mouse only.
     { ClkClientWin,    0,   Button9,   resizemouse,  {0} }, // resize a client window using extra mouse buttons
 ```
 
-The [OnlyModButtons](OnlyModButtons) flag explicitly disables this feature for individual clients
+The [[OnlyModButtons]] flag explicitly disables this feature for individual clients
 as needed.
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

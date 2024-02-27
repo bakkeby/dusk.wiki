@@ -18,5 +18,5 @@ $ duskc run_command incrigaps 10  # increment inner gaps by 10 pixels
 $ duskc run_command incrigaps -5  # decrement inner gaps by 5 pixels
 ```
 
-Back to [Functions](Functions) > [Gaps](Gaps).
+Back to [[Functions]] > [[Gaps]].
 

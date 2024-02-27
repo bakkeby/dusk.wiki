@@ -14,14 +14,14 @@ opposed to being moved to the monitor that has focus.
 If the window [swallows](Swallow) a terminal then the workspace of the terminal is used and the
 `SwitchWorkspace` flag has no effect.
 
-If the window was spawned via [riospawn](riospawn) then the current workspace is used and the
+If the window was spawned via [[riospawn]] then the current workspace is used and the
 `SwitchWorkspace` flag has no effect.
 
 If the workspace the client starts on is already visible then the `SwitchWorkspace` flag has no
 effect.
 
 Also see:
-   - [EnableWorkspace](EnableWorkspace)
-   - [RevertWorkspace](RevertWorkspace)
+   - [[EnableWorkspace]]
+   - [[RevertWorkspace]]
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

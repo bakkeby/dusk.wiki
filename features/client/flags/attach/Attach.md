@@ -15,11 +15,11 @@ Here are the available attach methods, refer to the individual pages for a visua
 
 | Flag                         | Description                               |
 |------------------------------|-------------------------------------------|
-| [AttachMaster](AttachMaster) | Attach at the top of the master area      |
-| [AttachAside](AttachAside)   | Attach at the top of the stack area       |
-| [AttachBottom](AttachBottom) | Attach at the bottom of the stack area    |
-| [AttachAbove](AttachAbove)   | Attach above the currently focused client |
-| [AttachBelow](AttachBelow)   | Attach below the currently focused client |
+| [[AttachMaster]] | Attach at the top of the master area      |
+| [[AttachAside]]   | Attach at the top of the stack area       |
+| [[AttachBottom]] | Attach at the bottom of the stack area    |
+| [[AttachAbove]]   | Attach above the currently focused client |
+| [[AttachBelow]]   | Attach below the currently focused client |
 
 The default attach method can be set in [config.h](Configuration#attachdefault) via the
 `attachdefault` variable:
@@ -28,7 +28,7 @@ static unsigned int attachdefault = AttachAside; // or AttachMaster, AttachAbove
 ```
 
 The default attach method can also be set during runtime via the
-[setattachdefault](setattachdefault) function.
+[[setattachdefault]] function.
 
 The attach method can also be set on a per client basis for example to make sure that if, say,
 firefox spawns as the new master instead of what the default attach method is set to.
@@ -43,4 +43,4 @@ static const Rule clientrules[] = {
 The attach methods mayb also be used internally within dusk. One example of this is how a client
 is explicitly added at the bottom of the stack when it it is being moved across workspaces.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

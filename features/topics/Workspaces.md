@@ -37,17 +37,17 @@ Additionally the rules specify the icons used for the workspace as well as the i
 
 The `name` of the workspace is used as a reference for internal configuration as well as for
 external commands. Optionally workspace names can also be shown in the bar if the
-[AltWorkspaceIcons](AltWorkspaceIcons) functionality is enabled.
+[[AltWorkspaceIcons]] functionality is enabled.
 
 The `monitor` index indicates which monitor the workspace is to start on by default. Workspaces
 where the monitor index is set to `-1` will be distributed evenly across the available monitors.
-Refer to the [Monitor](Monitor) page for details on multi-monitor setup.
+Refer to the [[Monitor]] page for details on multi-monitor setup.
 
 The `pinned` option indicates whether or not the workspace is also pinned to the monitor it is
 assigned to. A pinned workspace can not be moved between monitors when activated or enabled.
 
 The `layout` index indicates which layout the workspace is to start with by default. The index
-comes from the `layouts` array in [config.h](Configuration#layouts). Refer to the [Layout](Layout)
+comes from the `layouts` array in [config.h](Configuration#layouts). Refer to the [[Layout]]
 page for more details on layouts.
 
 The `mfact` value indicates the master / stack factor that the workspace is to start with by
@@ -158,7 +158,7 @@ The distribution of the remaining workspaces happens as outlined in scenario 1.
 
 ### Scenario 4) - Restarting
 
-When doing a live [restart](restart) of dusk the workspaces will remain associated with the same
+When doing a live [[restart]] of dusk the workspaces will remain associated with the same
 monitors that they were assigned to before the restart took place.
 
 ## Functions
@@ -167,33 +167,33 @@ Here is a list of functions relating to workspaces.
 
 | Function  | Description  |
 |-----------|--------------|
-| [enablews](enablews) | Enables or disables a workspace by right-clicking the workspace icon on the bar |
-| [enablewsbyindex](enablewsbyindex) | Enables the nth workspace on the current monitor in addition to the current workspace |
-| [enablewsbyname](enablewsbyname) | Enables the workspace with a given name in addition to the current workspace |
-| [comboviewwsbyindex](comboviewwsbyindex) | Changes the view to one or more workspace with a given index on the current monitor |
-| [comboviewwsbyname](comboviewwsbyname) | Changes the view to one or more workspace with a given name |
-| [movews](movews) | Move a client window to another workspace by clicking on the workspace icon on the bar |
-| [movewsdir](movewsdir) | Move a client to the workspace on the immediate left or right of the active workspace |
-| [movetowsbyindex](movetowsbyindex) | Moves the currently active window to the workspace with a given name |
-| [movetowsbyname](movetowsbyname) | Moves the currently active window to the workspace with a given name |
-| [movealltowsbyindex](movealltowsbyindex) | Moves all windows on the current workspace to the nth workspace on the current monitor |
-| [movealltowsbyname](movealltowsbyname) | Moves all windows on the current workspace to a workspace with a given name |
-| [moveallfromwsbyindex](moveallfromwsbyindex) | Moves all windows from the nth workspace on the current monitor to the current workspace |
-| [moveallfromwsbyname](moveallfromwsbyname) | Moves all windows from a workspace with a given name to the current workspace |
-| [sendtowsbyindex](sendtowsbyindex) | Moves the currently active window to the workspace with a given name while inverting ViewOnWs functionality |
-| [sendtowsbyname](sendtowsbyname) | Moves the currently active window to the nth workspace on the current monitor while inverting ViewOnWs functionality |
-| [swapws](swapws) | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
-| [swapwsbyindex](swapwsbyindex) | Swaps all clients on the current workspace with all clients on the nth workspace on the current monitor |
-| [swapwsbyname](swapwsbyname) | Swaps all clients on the current workspace with all clients on the workspace with a given name |
-| [togglepinnedws](togglepinnedws) | Used to pin or unpin the current workspace to / from the current monitor |
-| [togglews](togglews) | Toggle to the previously viewed workspace on the current monitor |
-| [viewallwsonmon](viewallwsonmon) | View all workspaces assigned to the current monitor |
-| [viewalloccwsonmon](viewalloccwsonmon) | View all workspaces assigned to the current monitor that have clients |
-| [viewselws](viewselws) | Change the view to only show the workspace of the selected client |
-| [viewws](viewws) | View a workspace by left-clicking on the workspace icon on the bar |
-| [viewwsbyindex](viewwsbyindex) | Changes the view to the the nth workspace on the current monitor |
-| [viewwsbyname](viewwsbyname) | Changes the view to the the workspace with a given name |
-| [viewwsdir](viewwsdir) | View the workspace on the immediate left or right of the active workspace |
+| [[enablews]] | Enables or disables a workspace by right-clicking the workspace icon on the bar |
+| [[enablewsbyindex]] | Enables the nth workspace on the current monitor in addition to the current workspace |
+| [[enablewsbyname]] | Enables the workspace with a given name in addition to the current workspace |
+| [[comboviewwsbyindex]] | Changes the view to one or more workspace with a given index on the current monitor |
+| [[comboviewwsbyname]] | Changes the view to one or more workspace with a given name |
+| [[movews]] | Move a client window to another workspace by clicking on the workspace icon on the bar |
+| [[movewsdir]] | Move a client to the workspace on the immediate left or right of the active workspace |
+| [[movetowsbyindex]] | Moves the currently active window to the workspace with a given name |
+| [[movetowsbyname]] | Moves the currently active window to the workspace with a given name |
+| [[movealltowsbyindex]] | Moves all windows on the current workspace to the nth workspace on the current monitor |
+| [[movealltowsbyname]] | Moves all windows on the current workspace to a workspace with a given name |
+| [[moveallfromwsbyindex]] | Moves all windows from the nth workspace on the current monitor to the current workspace |
+| [[moveallfromwsbyname]] | Moves all windows from a workspace with a given name to the current workspace |
+| [[sendtowsbyindex]] | Moves the currently active window to the workspace with a given name while inverting ViewOnWs functionality |
+| [[sendtowsbyname]] | Moves the currently active window to the nth workspace on the current monitor while inverting ViewOnWs functionality |
+| [[swapws]] | Swaps all clients on the current workspace with all clients on another workspace by clicking on the workspace icon on the bar |
+| [[swapwsbyindex]] | Swaps all clients on the current workspace with all clients on the nth workspace on the current monitor |
+| [[swapwsbyname]] | Swaps all clients on the current workspace with all clients on the workspace with a given name |
+| [[togglepinnedws]] | Used to pin or unpin the current workspace to / from the current monitor |
+| [[togglews]] | Toggle to the previously viewed workspace on the current monitor |
+| [[viewallwsonmon]] | View all workspaces assigned to the current monitor |
+| [[viewalloccwsonmon]] | View all workspaces assigned to the current monitor that have clients |
+| [[viewselws]] | Change the view to only show the workspace of the selected client |
+| [[viewws]] | View a workspace by left-clicking on the workspace icon on the bar |
+| [[viewwsbyindex]] | Changes the view to the the nth workspace on the current monitor |
+| [[viewwsbyname]] | Changes the view to the the workspace with a given name |
+| [[viewwsdir]] | View the workspace on the immediate left or right of the active workspace |
 
 ## Functionality
 
@@ -201,8 +201,8 @@ Here is a list of functionality that are related to workspaces.
 
 | Functionality   | Description   |
 |-----------------|---------------|
-| [ViewOnWs](ViewOnWs) | Follow a window to the workspace it is being moved to |
-| [GreedyMonitor](GreedyMonitor) | Disables swap of workspaces between monitors |
+| [[ViewOnWs]] | Follow a window to the workspace it is being moved to |
+| [[GreedyMonitor]] | Disables swap of workspaces between monitors |
 
 ## Flags
 
@@ -210,10 +210,10 @@ Here is a list of flags that are related to workspaces.
 
 | Flag   | Description   |
 |--------|---------------|
-| [SwitchWorkspace](SwitchWorkspace) | Automatically moves you to the workspace of the newly opened application |
-| [EnableWorkspace](EnableWorkspace) | Enables the workspace of the newly opened application in addition to your existing viewed workspaces |
-| [RevertWorkspace](RevertWorkspace) | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously |
+| [[SwitchWorkspace]] | Automatically moves you to the workspace of the newly opened application |
+| [[EnableWorkspace]] | Enables the workspace of the newly opened application in addition to your existing viewed workspaces |
+| [[RevertWorkspace]] | If SwitchWorkspace or EnableWorkspace, closing that window reverts the view back to what it was previously |
 
 ---
 
-Back to [Features](Features).
+Back to [[Features]].

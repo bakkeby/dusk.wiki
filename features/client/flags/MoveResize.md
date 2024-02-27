@@ -5,6 +5,6 @@ The flag prevents [saved](Save_Floats) float position to be restored when the mo
 operation results in a tiled window to snap out to become floating.
 
 Setting this flag manually via client [rules](Client_Rules) will affect the
-[togglefloating](togglefloating) feature (making it behave like it does in a bare dwm).
+[[togglefloating]] feature (making it behave like it does in a bare dwm).
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

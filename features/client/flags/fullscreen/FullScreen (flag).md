@@ -7,6 +7,6 @@ when a client leaves fullscreen.
 If the flag is used as a client [rule](Client_rules) then the client window will start in
 fullscreen mode.
 
-Also see [FakeFullScreen](FakeFullScreen).
+Also see [[FakeFullScreen]].
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

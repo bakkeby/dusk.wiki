@@ -47,7 +47,7 @@ status and 2) when handling [status button clicks](statusclick).
 If you are adding more statuses than the default 10 above then you also have to update the
 `NUM_STATUSES` macro in dusk.c and also increase the `BARRULES` macro.
 
-Refer to the [Bar Rules](Bar_Rules) page for general information on configuring rules.
+Refer to the [[Bar Rules]] page for general information on configuring rules.
 
 ### Clicks
 
@@ -66,14 +66,14 @@ Status button clicks are handles by a single external script that can delegate t
 based on environment variables that indicate which status was clicked and which mouse button was
 clicked.
 
-Refer to the [statusclick](statusclick) function write-up that goes into this in depth.
+Refer to the [[statusclick]] function write-up that goes into this in depth.
 
-Also see the [Button Bindings](Button_Bindings) page.
+Also see the [[Button Bindings]] page.
 
 ## Updating the status
 
 The status is updated via external commands that refer to the status to update via the
-[setstatus](setstatus) function, e.g.
+[[setstatus]] function, e.g.
 
 ```sh
 $ duskc run_command setstatus 0 "hello world"  # sets status 0 to "hello world"
@@ -128,7 +128,7 @@ repository for more example scripts.
 
 ## Custom colours in the status
 
-All statuses have support for the [status2d](status2d) markup which allows for control of text
+All statuses have support for the [[status2d]] markup which allows for control of text
 foreground and background colours as well as simple drawing mechanisms.
 
 Additionally custom colour schemes can be created and set as the `scheme` value
@@ -148,4 +148,4 @@ support for updating the individual statuses of dusk on a per block basis.
 
 ---
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

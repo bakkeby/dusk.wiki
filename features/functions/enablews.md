@@ -9,6 +9,6 @@ There are no default keybindings for this function.
 
 There are no external commands for this function.
 
-See the [enablewsbyname](enablewsbyname) function.
+See the [[enablewsbyname]] function.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

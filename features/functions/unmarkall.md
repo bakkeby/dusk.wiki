@@ -12,6 +12,6 @@ External commands:
 $ duskc run_command unmarkall  # unmark all marked clients across all workspaces
 ```
 
-Also see the [markall](markall) and [togglemark](togglemark) functions.
+Also see the [[markall]] and [[togglemark]] functions.
 
-Back to [Functions](Functions) > [Marking](Marking).
+Back to [[Functions]] > [[Marking]].

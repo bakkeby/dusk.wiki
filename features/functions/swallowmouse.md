@@ -4,7 +4,7 @@
 
 The `swallowmouse` function allows for one window to swallow another using the mouse.
 
-Refer to the [Swallow](Swallow) functionality for general information about window swallowing.
+Refer to the [[Swallow]] functionality for general information about window swallowing.
 
 The general expected behaviour of this function is that you start off with a selected client,
 trigger the function via a button binding, then drag the mouse cursor to another window.
@@ -37,6 +37,6 @@ swallowing occurs as normal and the marked clients remain marked.
 
 There are no external commands for this function.
 
-Also see the [unswallow](unswallow) function.
+Also see the [[unswallow]] function.
 
-Back to [Functions](Functions) > [Window](Window).
+Back to [[Functions]] > [[Window]].

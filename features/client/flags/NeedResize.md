@@ -5,9 +5,9 @@ the window will not change size or position.
 change in size or position is applied when the window is made visible (e.g. when the workspace the
 window belongs to is shown).
 
-The flag is also set automatically when the [placemouse](placemouse) feature is used (see
-[MovePlace](MovePlace)).
+The flag is also set automatically when the [[placemouse]] feature is used (see
+[[MovePlace]]).
 
 Setting this flag via client [rules](Client_Rules) serves no purpose.
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

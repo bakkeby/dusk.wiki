@@ -30,6 +30,6 @@ External command:
 $ duskc run_command rioresize  # resize the current window using slop
 ```
 
-Also see [riospawn](riospawn) and [RioDrawIncludeBorders](RioDrawIncludeBorders).
+Also see [[riospawn]] and [[RioDrawIncludeBorders]].
 
-Back to [Functions](Functions) > [Floating](Floating).
+Back to [[Functions]] > [[Floating]].

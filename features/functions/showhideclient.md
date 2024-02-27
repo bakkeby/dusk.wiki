@@ -9,7 +9,7 @@ This feature is also available via the `Super+z` keybinding in which case the cu
 window will be hidden.
 
 It is possible to reveal hidden clients using the same keybinding, but this depends on the client
-being selected first using the special [focusstack](focusstack) feature that allows for focusing
+being selected first using the special [[focusstack]] feature that allows for focusing
 on hidden clients.
 
 External command:
@@ -18,4 +18,4 @@ External command:
 $ duskc run_command showhideclient  # hides the currently selected client
 ```
 
-Back to [Functions](Functions) > [Bar](Bar).
+Back to [[Functions]] > [[Bar]].

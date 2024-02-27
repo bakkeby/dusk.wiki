@@ -7,7 +7,7 @@ The `spawn` function is used to start new processes.
 This is used:
    - directly via keybindings to open specific programs
    - internally when spawning [scratchpads](Scratchpads)
-   - internally when using the [riospawn](riospawn) feature
+   - internally when using the [[riospawn]] feature
 
 The `Super+d` keybinding launches [dmenu](System#launcher) via the `spawn` function.
 
@@ -33,7 +33,7 @@ static const char *spcmd[] = {"w", "st", "-n", "spterm (w)", "-g", "120x34", NUL
 static const char *statusclickcmd[] = { NULL, "/path/to/statusclick", NULL };
 ```
 
-Also see the [SpawnCwd](SpawnCwd) functionality.
+Also see the [[SpawnCwd]] functionality.
 
 There are no external commands for this function.
 
@@ -51,4 +51,4 @@ The benefits are that:
 
 ---
 
-Back to [Functions](Functions) > [Window](Window).
+Back to [[Functions]] > [[Window]].

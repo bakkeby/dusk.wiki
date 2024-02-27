@@ -61,4 +61,4 @@ fi
 duskc run_command setgapsex $(((oh << 24) + (ov << 16) + (ih << 8) + iv))
 ```
 
-Back to [Functions](Functions) > [Gaps](Gaps).
+Back to [[Functions]] > [[Gaps]].

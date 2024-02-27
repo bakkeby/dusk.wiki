@@ -17,4 +17,4 @@ be updated in the X resources database first:
 $ xrdb ~/.Xresources
 ```
 
-Back to [Functions](Functions) > [Xresources](Xresources).
+Back to [[Functions]] > [[Xresources]].

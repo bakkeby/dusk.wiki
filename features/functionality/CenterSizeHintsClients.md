@@ -8,4 +8,4 @@ Example showing mpv being centered:
 
 ![CenterSizeHintsClients.jpg](features/functionality/CenterSizeHintsClients.jpg)
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].

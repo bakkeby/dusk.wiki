@@ -25,4 +25,4 @@ External commands:
 $ duskc run_command setlayout 3  # change to monocle layout
 ```
 
-Back to [Functions](Functions) > [Layout](Layout).
+Back to [[Functions]] > [[Layout]].

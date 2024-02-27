@@ -15,6 +15,6 @@ External command:
 $ duskc run_command movetowsbyindex "6"  # move the selected client to the 6th workspace
 ```
 
-Also see [clienttomon](clienttomon) and [sendtowsbyindex](sendtowsbyindex).
+Also see [[clienttomon]] and [[sendtowsbyindex]].
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

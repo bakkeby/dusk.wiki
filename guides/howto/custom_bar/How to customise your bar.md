@@ -15,7 +15,7 @@ static const BarDef bars[] = {
 ```
 
 Now we will start with an empty bar, so remove the existing `barrules` settings. If you are unsure
-of what the different columns are then refer to the [Bar Rules](Bar_Rules) page.
+of what the different columns are then refer to the [[Bar Rules]] page.
 
 
 ```c
@@ -150,7 +150,7 @@ you would use -1 as the value for the monitor, except for the systray which shou
 on a designated monitor or on the active monitor using the the value of `'A'`.
 
 When it comes to customising individual bar modules refer to the respective bar module page. For
-information on how to create your own bar modules refer to the [Bar Modules](Bar_Modules) page.
+information on how to create your own bar modules refer to the [[Bar Modules]] page.
 
 Here are some example configurations for inspiration.
 
@@ -243,4 +243,4 @@ static const BarRule barrules[] = {
 
 ---
 
-Back to [Guides](Guides).
+Back to [[Guides]].

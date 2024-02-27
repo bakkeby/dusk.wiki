@@ -16,14 +16,14 @@ Here is a list of functions relating to focus.
 
 | Function  | Description  |
 |-----------|--------------|
-| [focuswin](focuswin) | Allows focusing on clients by left-clicking window titles in the bar |
-| [focusdir](focusdir) | Directional focus on clients rather than just up and down the stack |
-| [focusmaster](focusmaster) | Change focus to the first tiled client on the active workspace |
-| [focusmon](focusmon) | Changes which monitor has focus |
-| [focusstack](focusstack) | Focus on clients up and down the stack across workspaces |
-| [focusurgent](focusurgent) | Focus on the first client marked as being urgent |
-| [stackfocus](stackfocus) | Focus clients at specific positions in the client stack on a workspace |
-| [switchcol](switchcol) | Changes focus between the master area and the stack area |
+| [[focuswin]] | Allows focusing on clients by left-clicking window titles in the bar |
+| [[focusdir]] | Directional focus on clients rather than just up and down the stack |
+| [[focusmaster]] | Change focus to the first tiled client on the active workspace |
+| [[focusmon]] | Changes which monitor has focus |
+| [[focusstack]] | Focus on clients up and down the stack across workspaces |
+| [[focusurgent]] | Focus on the first client marked as being urgent |
+| [[stackfocus]] | Focus clients at specific positions in the client stack on a workspace |
+| [[switchcol]] | Changes focus between the master area and the stack area |
 
 ## Functionality
 
@@ -31,12 +31,12 @@ Here is a list of functionality that is related to focus.
 
 | Functionality  | Description  |
 |----------------|--------------|
-| [FocusFollowMouse](FocusFollowMouse) | Focus reverts to window beneath the mouse cursor rather than the most recently focused window |
-| [FocusOnClick](FocusOnClick) | Disables sloppy focus and requires mouse click to change focus between windows |
-| [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows |
-| [FocusOnNetActive](FocusOnNetActive) | Allow windows demanding attention to receive focus automatically |
-| [RestrictFocusstackToMonitor](RestrictFocusstackToMonitor) | Option to restrict focusstack to only operate within the monitor |
-| [Warp](Warp) | Warp cursor to currently focused window |
+| [[FocusFollowMouse]] | Focus reverts to window beneath the mouse cursor rather than the most recently focused window |
+| [[FocusOnClick]] | Disables sloppy focus and requires mouse click to change focus between windows |
+| [[FocusedOnTop]] | Allows focused window to stay on top of other windows |
+| [[FocusOnNetActive]] | Allow windows demanding attention to receive focus automatically |
+| [[RestrictFocusstackToMonitor]] | Option to restrict focusstack to only operate within the monitor |
+| [[Warp]] | Warp cursor to currently focused window |
 
 ## Flags
 
@@ -44,9 +44,9 @@ Here is a list of flags that related to focus.
 
 | Flag   | Description   |
 |--------|---------------|
-| [NoFocusOnNetActive](NoFocusOnNetActive) | Disables the [FocusOnNetActive](FocusOnNetActive) functionality for the client |
-| [NeverFocus](NeverFocus) | Indicates that the client should never receive focus | [Focus](Focus) |
+| [[NoFocusOnNetActive]] | Disables the [[FocusOnNetActive]] functionality for the client |
+| [[NeverFocus]] | Indicates that the client should never receive focus | [[Focus]] |
 
 ---
 
-Back to [Features](Features).
+Back to [[Features]].

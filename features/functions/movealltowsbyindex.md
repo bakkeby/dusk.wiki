@@ -15,6 +15,6 @@ External command:
 $ duskc run_command movealltowsbyindex "6"  # move all clients to the 6th workspace on current monitor
 ```
 
-Also see [clientstomon](clientstomon) and [moveallfromwsbyindex](moveallfromwsbyindex).
+Also see [[clientstomon]] and [[moveallfromwsbyindex]].
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

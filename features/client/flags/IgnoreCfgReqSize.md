@@ -5,6 +5,6 @@ This is primarily used as a workaround for buggy clients that do not behave.
 
 There are no known cases that require this and the option has merely been added for completeness.
 
-Also see [IgnoreCfgReq](IgnoreCfgReq) and [IgnoreCfgReqPos](IgnoreCfgReqPos).
+Also see [[IgnoreCfgReq]] and [[IgnoreCfgReqPos]].
 
-Back to [Features](Features) > [Flags](Flags).
+Back to [[Features]] > [[Flags]].

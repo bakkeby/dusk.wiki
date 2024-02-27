@@ -7,8 +7,8 @@ The `sendtowsbyname` function moves the currently active window to the workspace
 The default configuration is such that the keybinding of `Super+Ctrl+6` will move the selected
 window to workspace number 6.
 
-This function differs from the [movetowsbyname](movetowsbyname) function in that it toggles
-the [ViewOnWs](ViewOnWs) functionality before and after the client has been moved.
+This function differs from the [[movetowsbyname]] function in that it toggles
+the [[ViewOnWs]] functionality before and after the client has been moved.
 
 This means that if you have the `ViewOnWs` functionality enabled and using the `movetowsbyname`
 function then the view is also moved to the workspace the client is being moved to. Some times you
@@ -25,6 +25,6 @@ External command:
 $ duskc run_command sendtowsbyname "6"  # move the selected client to workspace 6
 ```
 
-Also see [clienttomon](clienttomon) and [movetowsbyname](movetowsbyname).
+Also see [[clienttomon]] and [[movetowsbyname]].
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

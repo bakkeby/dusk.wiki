@@ -9,4 +9,4 @@ completely independent of each other by ensuring that either of the two have the
 `SwallowRetainSize` flag set via client [rules](Client_Rules). This will allow both windows to
 retain their original size when being swallowed / unswallowed.
 
-Back to [Features](Features) > [Flags](Flags) > [Swallow](Swallow).
+Back to [[Features]] > [[Flags]] > [[Swallow]].

@@ -20,6 +20,6 @@ External command:
 $ duskc run_command enablewsbyname "6"  # enables workspace 6 in addition to the current workspace
 ```
 
-Also see the [EnableWorkspace](EnableWorkspace) flag.
+Also see the [[EnableWorkspace]] flag.
 
-Back to [Functions](Functions) > [Workspace](Workspace).
+Back to [[Functions]] > [[Workspace]].

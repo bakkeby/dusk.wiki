@@ -14,7 +14,7 @@ The module is controlled by this entry in the `barrules` array in
 { -1, 1, 0, 0, 0, 0, BAR_ALIGN_RIGHT_RIGHT, size_wintitle_hidden, draw_wintitle_hidden, click_wintitle_hidden, "wintitle_hidden" },
 ```
 
-The above can be removed if not required. Refer to the [Bar Rules](Bar_Rules) page for general
+The above can be removed if not required. Refer to the [[Bar Rules]] page for general
 information on rules configuration.
 
 ### Clicks
@@ -44,14 +44,14 @@ colour schemes for floating windows.
 
 | Colour Scheme                  | Description                                                     |
 |--------------------------------|-----------------------------------------------------------------|
-| [SchemeHidNorm](SchemeHidNorm) | The window is hidden                                            |
-| [SchemeHidSel](SchemeHidSel)   | The window is hidden, but selected                              |
+| [[SchemeHidNorm]] | The window is hidden                                            |
+| [[SchemeHidSel]]   | The window is hidden, but selected                              |
 
 The `SchemeHidSel` scheme is a special case to highlight clients that are hidden but are still
-selected using keyboard shortcuts. Refer to the [focusstack](focusstack) function for more on this.
+selected using keyboard shortcuts. Refer to the [[focusstack]] function for more on this.
 
-Also refer to the [Xresources](Xresources) page.
+Also refer to the [[Xresources]] page.
 
 ---
 
-Back to [Bar](Bar) > [Bar Modules](Bar_Modules).
+Back to [[Bar]] > [[Bar Modules]].

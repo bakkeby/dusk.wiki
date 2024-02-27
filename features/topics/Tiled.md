@@ -7,7 +7,7 @@ This is the opposite of [floating](Floating) windows which are freely placed and
 
 ## Arrangements
 
-Refer to the [Layout](Layout) topic for details on how client windows are tiled / arranged.
+Refer to the [[Layout]] topic for details on how client windows are tiled / arranged.
 
 ## Above and beneath
 
@@ -22,7 +22,7 @@ which dictates which window is shown on top of others. The point of reference fo
 is the primary (first) bar on each monitor. Tiled windows are placed below this bar while floating
 windows are placed above it.
 
-A semi-exeption to this rule is that if the [FocusedOnTop](FocusedOnTop) functionality is enabled
+A semi-exeption to this rule is that if the [[FocusedOnTop]] functionality is enabled
 then tiled windows will display on top of floating windows as long as they are focused. Once a
 tiled window loses focus it is placed back beneath floating windows.
 
@@ -37,7 +37,7 @@ This is controlled by the `tiledindicatortype` setting in [config.h](Configurati
 static int tiledindicatortype = INDICATOR_NONE;
 ```
 
-Refer to the [Bar Indicators](Bar_Indicators) page for options.
+Refer to the [[Bar Indicators]] page for options.
 
 ## Functions
 
@@ -45,26 +45,26 @@ Here is a list of functions relating to tiled windows.
 
 | Function  | Description  |
 |-----------|--------------|
-| [dragcfact](dragcfact) | Adjusts the tiled size of a client window compared to other clients within the same area |
-| [dragmfact](dragmfact) | Adjusts the master area size of the layout compared to the stack area(s) |
-| [dragwfact](dragwfact) | Adjusts the size of the workspace compared to other workspaces when viewing multiple side-by-side |
-| [incnmaster](incnmaster) | Increases or decreases the number of clients in the master area |
-| [incnstack](incnstack) | Increases or decreases the number of clients in the primary stack area for dual stack layouts |
-| [rotatestack](rotatestack) | Rotate all clients around to have the desired client become the master window |
-| [inplacerotate](inplacerotate) | Rotates all clients around within their respective area (master or stack) |
-| [placedir](placedir) | Directional movement of clients rather than just up and down the stack |
-| [placemouse](placemouse) | Change the tiled position of a window using the mouse |
-| [pushup](pushup) | Push a client up the client stack on a workspace |
-| [pushdown](pushdown) | Push a client down the client stack on a workspace |
-| [setcfact](setcfact) | Increases or decreases the the size of the client respective to other client windows in the same area |
-| [setmfact](setmfact) | Increases or decreases the the size of the master area |
-| [setwfact](setwfact) | Increases or decreases the the size of the workspace relative to other workspaces when viewing multiple |
-| [stackpush](stackpush) | Push clients to specific positions in the client stack on a workspace |
-| [stackswap](stackswap) | Swap clients at specific positions in the client stack on a workspace |
-| [togglefloating](togglefloating) | Makes clients switch between tiled and floating mode |
-| [transfer](transfer) | Move a client between master and stack areas while adjusting nmaster |
-| [transferall](transferall) | Swap all clients between master and stack areas while adjusting nmaster |
-| [zoom](zoom) | Moves the currently selected client to become the new master |
+| [[dragcfact]] | Adjusts the tiled size of a client window compared to other clients within the same area |
+| [[dragmfact]] | Adjusts the master area size of the layout compared to the stack area(s) |
+| [[dragwfact]] | Adjusts the size of the workspace compared to other workspaces when viewing multiple side-by-side |
+| [[incnmaster]] | Increases or decreases the number of clients in the master area |
+| [[incnstack]] | Increases or decreases the number of clients in the primary stack area for dual stack layouts |
+| [[rotatestack]] | Rotate all clients around to have the desired client become the master window |
+| [[inplacerotate]] | Rotates all clients around within their respective area (master or stack) |
+| [[placedir]] | Directional movement of clients rather than just up and down the stack |
+| [[placemouse]] | Change the tiled position of a window using the mouse |
+| [[pushup]] | Push a client up the client stack on a workspace |
+| [[pushdown]] | Push a client down the client stack on a workspace |
+| [[setcfact]] | Increases or decreases the the size of the client respective to other client windows in the same area |
+| [[setmfact]] | Increases or decreases the the size of the master area |
+| [[setwfact]] | Increases or decreases the the size of the workspace relative to other workspaces when viewing multiple |
+| [[stackpush]] | Push clients to specific positions in the client stack on a workspace |
+| [[stackswap]] | Swap clients at specific positions in the client stack on a workspace |
+| [[togglefloating]] | Makes clients switch between tiled and floating mode |
+| [[transfer]] | Move a client between master and stack areas while adjusting nmaster |
+| [[transferall]] | Swap all clients between master and stack areas while adjusting nmaster |
+| [[zoom]] | Moves the currently selected client to become the new master |
 
 ## Functionality
 
@@ -72,17 +72,17 @@ Here is a list of functionality that is directly related to tiled windows.
 
 | Functionality  | Description  |
 |----------------|--------------|
-| [AutoReduceNmaster](AutoReduceNmaster) | Automatically reduce the number of master clients if one is closed |
-| [CenterSizeHintsClients](CenterSizeHintsClients) | Center tiled clients subject to size hints within their tiled area |
-| [FocusedOnTop](FocusedOnTop) | Allows focused window to stay on top of other windows |
-| [ResizeHints](ResizeHints) | Respect size hints also when windows are tiled |
-| [NoBorders](NoBorders) | Show no window border when only one client is shown |
-| [SmartLayoutConvertion](SmartLayoutConvertion) | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
-| [SmartGaps](SmartGaps) | Enables no or increased gaps when there is only one visible window |
-| [SmartGapsMonocle](SmartGapsMonocle) | Enforces no gaps in monocle layout |
+| [[AutoReduceNmaster]] | Automatically reduce the number of master clients if one is closed |
+| [[CenterSizeHintsClients]] | Center tiled clients subject to size hints within their tiled area |
+| [[FocusedOnTop]] | Allows focused window to stay on top of other windows |
+| [[ResizeHints]] | Respect size hints also when windows are tiled |
+| [[NoBorders]] | Show no window border when only one client is shown |
+| [[SmartLayoutConvertion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
+| [[SmartGaps]] | Enables no or increased gaps when there is only one visible window |
+| [[SmartGapsMonocle]] | Enforces no gaps in monocle layout |
 
 ---
 
-Also see the [Floating](Floating) topic.
+Also see the [[Floating]] topic.
 
-Back to [Features](Features).
+Back to [[Features]].

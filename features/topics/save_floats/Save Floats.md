@@ -1,8 +1,8 @@
 This window manager supports the saving of the size and position of floating windows.
 
 The floating size and position are stored automatically when:
-* when the client window is moved using the mouse ([movemouse](movemouse))
-* when the client window is resized using the mouse ([resizemouse](resizemouse))
+* when the client window is moved using the mouse ([[movemouse]])
+* when the client window is resized using the mouse ([[resizemouse]])
 * the client is moved from one monitor to another
 * when the client window is maximized horizontally, vertically, or both
 
@@ -24,4 +24,4 @@ and all the floating windows are positioned within their respective workspace.
 
 ---
 
-Back to [Floating](Floating).
+Back to [[Floating]].

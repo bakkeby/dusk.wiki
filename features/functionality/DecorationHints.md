@@ -8,7 +8,7 @@ Example cases include Chromium (and most blink-based browsers for that matter) a
 fullscreen mode.
 
 If `DecorationHints` is enabled then the feature can be disabled on a per client basis by setting
-the [IgnoreDecorationHints](IgnoreDecorationHints) flag via client [rules](Client_Rules).
+the [[IgnoreDecorationHints]] flag via client [rules](Client_Rules).
 
 -----
 
@@ -17,4 +17,4 @@ theming the window with its own icons and decorations.
 
 -----
 
-Back to [Functionality](Functionality).
+Back to [[Functionality]].
