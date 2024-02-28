@@ -5,7 +5,7 @@ Here is a list of the available guides.
       - [[How to customise your bar]]
       - [[How to add float border colour]]
       - [[How to theme dusk using templates]]
-      - [[How to create your own template]]
+      - [[How to create your own template themes]]
       - [[How to add new colour schemes]]
    - [[How to add extra workspaces]]
    - [[How to set up workspaces per monitor]]

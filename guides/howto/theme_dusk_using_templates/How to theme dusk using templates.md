@@ -37,6 +37,12 @@ xrdb ~/.Xresources
 Tip: if you want to actually _see_ what resources have been set then try this command.
 
 ```sh
+xrdb -query
+```
+
+or alternatively
+
+```sh
 xprop -root  | grep "RESOURCE_MANAGER" | xargs echo -e
 ```
 
@@ -63,8 +69,8 @@ and reload.
 ## template.txt
 
 Now before getting settled I'd recommend having a look at the `~/.config/dusk/themes/template.txt`
-file as it contains a few resource bindings for additional tools such as `xmenu`, `slock`, `Sxiv`,
-`Nsxiv`, `pmenu` and `dunst`. You may want to remove the resource properties for tools that you do
+file as it contains a few resource bindings for additional tools such as `xmenu`, `slock`, `sxiv`,
+`nsxiv`, `pmenu` and `dunst`. You may want to remove the resource properties for tools that you do
 not use, and/or optionally add properties for additional tools that you use.
 
 -----

@@ -26,20 +26,20 @@ These should map to the individual colours in the dusk configuration.
 
 ```c
 static char *colors[SchemeLast][4] = {
-	/*                       fg         bg         border     resource prefix */
-	[SchemeNorm]         = { "#D9CFC5", "#492B2D", "#492B2D", "norm" },
-	[SchemeTitleNorm]    = { "#D9CFC5", "#492B2D", "#643B3E", "titlenorm" },
-	[SchemeTitleSel]     = { "#D9CFC5", "#82363A", "#82363A", "titlesel" },
-	[SchemeScratchNorm]  = { "#D9CFC5", "#492B2D", "#643B3E", "scratchnorm" },
-	[SchemeScratchSel]   = { "#D9CFC5", "#82363A", "#82363A", "scratchsel" },
-	[SchemeHidNorm]      = { "#D9CFC5", "#492B2D", "#000000", "hidnorm" },
-	[SchemeHidSel]       = { "#D9CFC5", "#82363A", "#000000", "hidsel" },
-	[SchemeUrg]          = { "#E0E0E0", "#A23419", "#A23419", "urg" },
-	[SchemeMarked]       = { "#DDC470", "#724559", "#724559", "marked" },
-	[SchemeWsNorm]       = { "#D9CFC5", "#492B2D", "#000000", "wsnorm" },
-	[SchemeWsVisible]    = { "#D9CFC5", "#82363A", "#000000", "wsvis" },
-	[SchemeWsSel]        = { "#D9CFC5", "#82363A", "#000000", "wssel" },
-	[SchemeWsOcc]        = { "#D9CFC5", "#492B2D", "#000000", "wsocc" },
+	/*                       fg         bg         border    */
+	[SchemeNorm]         = { "#D9CFC5", "#492B2D", "#492B2D" },
+	[SchemeTitleNorm]    = { "#D9CFC5", "#492B2D", "#643B3E" },
+	[SchemeTitleSel]     = { "#D9CFC5", "#82363A", "#82363A" },
+	[SchemeScratchNorm]  = { "#D9CFC5", "#492B2D", "#643B3E" },
+	[SchemeScratchSel]   = { "#D9CFC5", "#82363A", "#82363A" },
+	[SchemeHidNorm]      = { "#D9CFC5", "#492B2D", "#000000" },
+	[SchemeHidSel]       = { "#D9CFC5", "#82363A", "#000000" },
+	[SchemeUrg]          = { "#E0E0E0", "#A23419", "#A23419" },
+	[SchemeMarked]       = { "#DDC470", "#724559", "#724559" },
+	[SchemeWsNorm]       = { "#D9CFC5", "#492B2D", "#000000" },
+	[SchemeWsVisible]    = { "#D9CFC5", "#82363A", "#000000" },
+	[SchemeWsSel]        = { "#D9CFC5", "#82363A", "#000000" },
+	[SchemeWsOcc]        = { "#D9CFC5", "#492B2D", "#000000" },
 };
 ```
 
@@ -57,8 +57,8 @@ There are also these shorthand aliases for some of the macros.
 | WARNING          | WARNING_BG_COLOR               | Used by dmenu and slock                 |
 | URGENT           | URGENT_BG_COLOR                |                                         |
 | MARKED           | MARKED_BG_COLOR                |                                         |
-| FLOATNORM        | FLOAT_NORM_BG_COLOR            | Depends on the presence of float scheme |
-| FLOATSEL         | FLOAT_SEL_BG_COLOR             | Depends on the presence of float scheme |
+| FLOATNORM        | FLOAT_NORM_BG_COLOR            |                                         |
+| FLOATSEL         | FLOAT_SEL_BG_COLOR             |                                         |
 | WSNORM           | WS_NORM_BG_COLOR               |                                         |
 | WSOCC            | WS_OCC_BG_COLOR                |                                         |
 | WSSEL            | WS_SEL_BG_COLOR                |                                         |
@@ -116,8 +116,8 @@ Here is a rundown of which macros are derived from what.
 | -                     | SCRATCH_SEL_BG_COLOR           |                                         |
 | SCRATCH_SEL_BG_COLOR  | SCRATCH_SEL_BORDER_COLOR       |                                         |
 | WS_SEL_BG_COLOR       | WS_VIS_BG_COLOR                |                                         |
-| FLOAT_NORM_BG_COLOR   | FLOAT_NORM_BORDER_COLOR        | Depends on the presence of float scheme |
-| FLOAT_SEL_BG_COLOR    | FLOAT_SEL_BORDER_COLOR         | Depends on the presence of float scheme |
+| FLOAT_NORM_BG_COLOR   | FLOAT_NORM_BORDER_COLOR        |                                         |
+| FLOAT_SEL_BG_COLOR    | FLOAT_SEL_BORDER_COLOR         |                                         |
 
 As a practical example let's have a look at the dwm theme and the macros it defines.
 
