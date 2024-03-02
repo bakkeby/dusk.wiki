@@ -7,6 +7,7 @@ Here is a list of the available guides.
       - [[How to theme dusk using templates]]
       - [[How to create your own template themes]]
       - [[How to add new colour schemes]]
+      - [[How to have a bar with rounded corners]]
    - [[How to add extra workspaces]]
    - [[How to set up workspaces per monitor]]
    - [[How to add host specific configuration]]

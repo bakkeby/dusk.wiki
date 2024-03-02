@@ -23,6 +23,7 @@ Here are a few guides that may help you get started with ricing dusk:
    - [[How to theme dusk using templates]]
    - [[How to create your own template themes]]
    - [[How to add new colour schemes]]
+   - [[How to have a bar with rounded corners]]
 
 ---
 
