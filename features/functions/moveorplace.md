@@ -22,4 +22,6 @@ of the `placemouse` function.
 
 There are no external commands for this function.
 
+Also see [[togglemoveorplace]].
+
 Back to [[Functions]] > [[Floating]].
