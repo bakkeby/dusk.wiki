@@ -85,7 +85,7 @@ Here is an example shell script that continuously updates the status by evaluati
 ##### status_updater.sh
 
 ```bash
-#!/bin/sh
+#!/bin/bash
 
 for pid in $(pidof -x "status_updater.sh"); do
     if [ $pid != $$ ]; then
