@@ -179,7 +179,7 @@ config.keycodes.h:123: note: this is the location of the previous definition
 The reason for this is that some keysyms map to more than one key code.
 
 I would recommend commenting out those that are duplicates in the first instance and cross-check
-with e.g. `xev` if you happen to need to add a keybinding that involves some of the duplicates.
+with e.g. `xev` if you happen to need to add a keybinding that involves one of the duplicates.
 
 If everything has gone according to plan then you should now be using key codes rather than keysyms
 for your keybindings, which should all work as-is regardless of which keyboard layout you switch to.
