@@ -13,6 +13,7 @@ Here is a list of the available guides.
    - [[How to add host specific configuration]]
    - [[How to make configuration more manageable]]
    - [[How to override fonts using Xresources]]
+   - [[How to set up keycodes]]
    - [[How to set up scratchpads]]
 
 # Known Issues
