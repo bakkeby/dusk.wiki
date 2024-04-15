@@ -94,7 +94,8 @@ Here is a list of functionality that are related to the bar itself or individual
 | [[Status2DNoAlpha]] | Option to not use alpha when drawing status2d text |
 | [[Systray]] | Enables a systray in the bar |
 | [[WinTitleIcons]] | Enables icons next to window titles in the bar |
-| [[WorkspaceLabels]] | Adds the class of the primary client next to the workspace icon in the bar | [[Bar]] |
+| [[StackerIcons]] | Adds stacker keyboard shortcut hints next to window titles in the bar |
+| [[WorkspaceLabels]] | Adds the class of the primary client next to the workspace icon in the bar |
 | [[WorkspacePreview]] | Enables preview images to be shown when hovering workspace icons in the bar that has clients |
 
 ---

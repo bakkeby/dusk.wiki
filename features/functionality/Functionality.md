@@ -43,6 +43,7 @@ Here is the list of options:
 | [[Status2DNoAlpha]] | Option to not use alpha when drawing status2d text | [[Bar]] |
 | [[Systray]] | Enables a systray in the bar | [[Bar]] |
 | [[WinTitleIcons]] | Enables icons next to window titles in the bar | [[Bar]] |
+| [[StackerIcons]] | Adds stacker keyboard shortcut hints next to window titles in the bar | [[Bar]] |
 | [[WorkspaceLabels]] | Adds the class of the primary client next to the workspace icon in the bar | [[Bar]] |
 | [[WorkspacePreview]] | Enables preview images to be shown when hovering workspace icons in the bar that has clients | [[Bar]] |
 | [[DecorationHints]] | Omit drawing the window border if the applications asks not to | [[EWMH]] |

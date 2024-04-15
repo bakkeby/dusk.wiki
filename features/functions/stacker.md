@@ -137,4 +137,13 @@ within the respective tiled area.
 
 ----
 
+### Stacker hints
+
+Optionally keyboard shortcut hints for clients accessible via stacker bindings can be added to the
+window titles where applicable.
+
+Refer to the [[StackerIcons]] functionality for more details.
+
+----
+
 Back to [[Functions]] > [[Functionality]].

@@ -773,6 +773,26 @@ keybindings that it consumes.
 
 Refer to the [[stacker]] page for more details.
 
+### stackericons
+
+```c
+/* This relates to the StackerIcons functionality and should mirror the STACKKEYS list above. */
+static const StackerIcon stackericons[] = {
+	{ "[j] ", {.i = INC(+1) } },
+	{ "[k] ", {.i = INC(-1) } },
+	{ "[s] ", {.i = PREVSEL } },
+	{ "[w] ", {.i = 1 } },
+	{ "[e] ", {.i = 2 } },
+	{ "[a] ", {.i = 3 } },
+	{ "[z] ", {.i = LASTTILED } },
+};
+```
+
+The `stackericons` array complements the [[stacker]] utilities by providing keyboard shortcut hints
+that are added to client window titles where applicable.
+
+Refer to the [[StackerIcons]] functionality for more details.
+
 ### SHCMD
 
 ```c
