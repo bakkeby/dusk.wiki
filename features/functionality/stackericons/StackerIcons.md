@@ -63,7 +63,7 @@ The disadvantage of having the hint as a suffix is that if the window title is t
 will be cut off and the hint will not be visible. Because of this the default configuration favours
 adding the icons as a prefix.
 
-Stacker hints will only show for the active workspace and never for the selected client.
+Stacker hints will only show for the active workspace.
 
 Something worth noting is that [[status2d]] markup can be used to decorate the stacker icons.
 
