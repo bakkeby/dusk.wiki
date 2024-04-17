@@ -5,13 +5,13 @@ When enabled the `stackericons` array in the configuration controls what hints a
 
 ```c
 static const StackerIcon stackericons[] = {
-	{ "[j] ", {.i = INC(+1) } },
-	{ "[k] ", {.i = INC(-1) } },
-	{ "[s] ", {.i = PREVSEL } },
-	{ "[w] ", {.i = 1 } },
-	{ "[e] ", {.i = 2 } },
-	{ "[a] ", {.i = 3 } },
-	{ "[z] ", {.i = LASTTILED } },
+	{ "[j]", {.i = INC(+1) } },
+	{ "[k]", {.i = INC(-1) } },
+	{ "[s]", {.i = PREVSEL } },
+	{ "[w]", {.i = 1 } },
+	{ "[e]", {.i = 2 } },
+	{ "[a]", {.i = 3 } },
+	{ "[z]", {.i = LASTTILED } },
 };
 ```
 
@@ -27,24 +27,24 @@ same argument that is listed in the `STACKKEYS` macro.
 
 There is a bit more to this than that though.
 
-In the default configuration the icons (hints) have a trailing space - this is to add a space
-between the hint and the window title. What this specifically implies is that the hints are added
-as a _prefix_ in the window title.
+By default stacker hints are treated the same way as window title icons are if the [[WinTitleIcons]]
+functionality is enabled. This means that there will be a gap between the stacker hint and the
+window title that is controlled via the [iconspacing](Configuration#icon-size) configuration item.
 
-If the [[WinTitleIcons]] functionality is enabled then the icon will be to the left of this prefix.
+If window title icons are present then the stacker hint will by default be placed to the right of
+the window icon.
 
-It is possible to make the stacker icons appear as a _suffix_ (to the right of the window title) by
-adding a third value (`1`) to the list, e.g.
+It is possible to change the position of the stacker hint by adding a third value to the list, e.g.
 
 ```c
 static const StackerIcon stackericons[] = {
-	{ " [j]", {.i = INC(+1) }, 1 },
-	{ " [k]", {.i = INC(-1) }, 1 },
-	{ " [s]", {.i = PREVSEL }, 1 },
-	{ " [w]", {.i = 1 }, 1 },
-	{ " [e]", {.i = 2 }, 1 },
-	{ " [a]", {.i = 3 }, 1 },
-	{ " [z]", {.i = LASTTILED }, 1 },
+	{ "[j]", {.i = INC(+1) }, StackerTitlePrefix },
+	{ "[k]", {.i = INC(-1) }, StackerTitlePrefix },
+	{ "[s]", {.i = PREVSEL }, StackerTitlePrefix },
+	{ "[w]", {.i = 1 }, StackerTitlePrefix },
+	{ "[e]", {.i = 2 }, StackerTitlePrefix },
+	{ "[a]", {.i = 3 }, StackerTitlePrefix },
+	{ "[z]", {.i = LASTTILED }, StackerTitlePrefix },
 };
 ```
 
@@ -59,9 +59,21 @@ typedef struct {
 } StackerIcon;
 ```
 
+The position options are:
+
+| Position                 | Description                                                                          |
+|--------------------------|--------------------------------------------------------------------------------------|
+| StackerRightOfWindowIcon | Hint is treated as a window icon (placed to the right of the window icon if present) |
+| StackerLeftOfWindowIcon  | Hint is treated as a window icon (placed to the left of the window icon if present)  |
+| StackerTitlePrefix       | Hint is added at the start of the window title (prefix)                              |
+| StackerTitleSuffix       | Hint is added at the end of the window title (suffix)                                |
+| StackerTitleEllipsis     | Hint is added at the end of the window title (but overwrites ellipsis if truncated)  |
+
 The disadvantage of having the hint as a suffix is that if the window title is too long then it
-will be cut off and the hint will not be visible. Because of this the default configuration favours
-adding the icons as a prefix.
+will be cut off and the hint will not be visible. As an alternative to this the ellipsis option
+which behaves the same as the suffix, but will still be printed on top of the ellipsis if the title
+is truncated / cut off. This can cause some graphical artefacts where a character may be partially
+overwritten.
 
 Stacker hints will only show for the active workspace.
 
