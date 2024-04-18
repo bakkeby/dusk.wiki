@@ -31,6 +31,13 @@ specify a unique "scratch key" character that is set on a client identifying it 
 scratchpad. A client [rule](Client_Rule) is also set up to set the scratch key for the window when
 it is managed.
 
+Synopsis for scratchpad commands:
+
+```c
+/* Scratch command:            scratchkey, command, argument, argument, ..., NULL */
+static const char *spcmd[] = { "s",        command, argument, argument, ..., NULL };
+```
+
 Example configuration:
 
 ```c

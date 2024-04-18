@@ -16,24 +16,33 @@ The `Super+enter` keybinding opens a [terminal](System#terminal) window via the 
 The argument is a list of strings that make up an execvp command, which basically just means that
 the command and command line arguments are separate strings.
 
-Additionally the first value in the list is reserved for the scratchkey string, which should be
-`NULL` for non-scratchpad commands.
-
 Synopsis:
 
 ```c
-/* Scratch/Spawn commands:      scratchkey, command, argument, argument, ..., NULL */
-static const char *mycmd[]  = { NULL,       command, argument, argument, ..., NULL };
+/* Spawn command:               command, argument, argument, ..., NULL */
+static const char *mycmd[]  = { command, argument, argument, ..., NULL };
 ```
 
 Example implementations:
 
 ```c
 static const char *spcmd[] = {"w", "st", "-n", "spterm (w)", "-g", "120x34", NULL };
-static const char *statusclickcmd[] = { NULL, "/path/to/statusclick", NULL };
+static const char *statusclickcmd[] = { "~/bin/statusbar/statusclick.sh", NULL };
 ```
 
-Also see the [[SpawnCwd]] functionality.
+The `spawn` function will skip the very first item of the command array if it is `NULL` or if it
+contains a single character.
+
+This has to do with that scratchpad commands start with a scratchkey character ("w" in the first
+example above) which are not part of the command.
+
+If any part of the command starts with `~/` then the tilde character will be replaced with the value
+of the `HOME` environment variable.
+
+The spawned program can also start in the working directory of the currently selected client if the
+selected client contains a file path in the window title.
+
+Refer to the [[SpawnCwd]] functionality for more information.
 
 There are no external commands for this function.
 

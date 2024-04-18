@@ -796,7 +796,7 @@ Refer to the [[StackerIcons]] functionality for more details.
 ### SHCMD
 
 ```c
-#define SHCMD(cmd) { .v = (const char*[]){ "/bin/sh", "-c", cmd, NULL } }
+#define SHCMD(cmd) { .v = (const char*[]){ NULL, "/bin/sh", "-c", cmd, NULL } }
 ```
 
 The `SHCMD` macro is primarily intended for programs that need a shell to run and a typical example
@@ -811,7 +811,7 @@ Refer to the [CMD](#cmd) macro below instead.
 ### CMD
 
 ```c
-#define CMD(...)   { .v = (const char*[]){ __VA_ARGS__, NULL } }
+#define CMD(...) { .v = (const char*[]){ NULL, __VA_ARGS__, NULL } }
 ```
 
 The `CMD` macro can make it easier to add keybindings that launch programs within the window
@@ -820,7 +820,7 @@ manager.
 E.g. instead of using variables and spawning programs like this:
 
 ```c
-static const char *mycmd[] = {NULL, "/path/to/mycmd.sh", "-c", "34", NULL };
+static const char *mycmd[] = {"/path/to/mycmd.sh", "-c", "34", NULL };
 ...
     { KeyPress,   MODKEY,   XK_m,   spawn,   {.v = mycmd } }, // spawn spawn mycmd
 ```
@@ -837,10 +837,9 @@ more information on launching programs within the window manager.
 ### commands
 
 ```c
-/* Scratch/Spawn commands:        NULL (scratchkey), command, argument, argument, ..., NULL */
-static const char *termcmd[]  = { NULL, "st", NULL };
+/* Spawn command:                 command, argument, argument, ..., NULL */
+static const char *termcmd[]  = { "st", NULL };
 static const char *dmenucmd[] = {
-	NULL,
 	"dmenu_run",
 	"-fn", dmenufont,
 	"-nb", dmenunormbgcolor,
@@ -885,7 +884,7 @@ Refer to the [[Scratchpads]] topic for further configuration details.
 ### statusclickcmd
 
 ```c
-static const char *statusclickcmd[] = { NULL, "bin/statusbar/statusclick.sh", NULL };
+static const char *statusclickcmd[] = { "~/bin/statusbar/statusclick.sh", NULL };
 ```
 
 Button clicks that fall on top of statuses on the bar are forwarded to an external script defined
