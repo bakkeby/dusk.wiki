@@ -15,6 +15,7 @@ as well such as the indicators, layout symbols and workspace icons.
 | **^d^**        | Reset colours back to default                                                   |
 | **^C\<num\>^** | Set foreground colour to terminal colour 0-15                                   |
 | **^B\<num\>^** | Set background colour to terminal colour 0-15                                   |
+| **^S\<num\>^** | Set a specific colour scheme via index                                          |
 | **^w^**        | Swaps the current foreground/background colours. Useful when drawing multiple rectangles on top of one another. |
 | **^v^**        | Saves the current colour scheme so it can be restored later with the **^t^** tag. This way a script can modify colours in the middle of the bar agnostic to what colour was set previously. |
 | **^t^**        | Restores the last colour scheme saved by the **^v^** tag                        |
