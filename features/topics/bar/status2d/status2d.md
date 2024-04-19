@@ -11,6 +11,7 @@ as well such as the indicators, layout symbols and workspace icons.
 | **^b#55CDFC^** | Set background colour, only applies to text                                     |
 | **^f\<px\>^**  | Move the X drawing cursor forward by \<px\> pixels. Note that you have to move the cursor forward enough to display your drawing (by the width of your drawing) as otherwise it may be overwritten by text. |
 | **^fp^**       | Move the X drawing cursor forward by left padding (`lpad`) amount of pixels     |
+| **^i\<filepath\>^** | Draw an image in the bar specifying the path to the image                  |
 | **^d^**        | Reset colours back to default                                                   |
 | **^C\<num\>^** | Set foreground colour to terminal colour 0-15                                   |
 | **^B\<num\>^** | Set background colour to terminal colour 0-15                                   |
@@ -61,6 +62,43 @@ Here is a basic example setting different colours:
 ```sh
 $ duskc run_command setstatus 9 "[status2d] ^c#FF0000^red text with blue rectangle^c#55CDFC^^r3,3,14,14^^f20^^c#FFFFFF^^b#F7A8B8^ and white text on pink background"
 ```
+
+## Including images in the status
+
+Images can be included in the status (and other places where status2d markup is supported) by using
+the **i** markup followed by the file path to an image.
+
+For example:
+* "^i~/Pictures/sm.png^"
+* "^i/home/user/Pictures/cat.png^"
+
+For status updates `~/` will expand to the HOME environment variable, but in other places where
+status2d markup is used the full path to image files should be used.
+
+Example where images are included in a status:
+![status2d_img.png](features/topics/bar/status2d/status2d_img.png)
+
+The main restrictions that applies are:
+   - file paths should not exceed 255 characters
+   - the image height should be below 1024 characters
+
+The height limit is because of a suspected bug in imlib2 that causes a segfault when trying to
+downscale larger images to something small (e.g. 1024x1024 to 14x14).
+
+If an image is too large or otherwise can't be loaded then it will simply not display.
+
+Images that are loaded are scaled and cached for performance reasons.
+
+---
+
+Tip: you can use farbfeld images for status updates (it doesn't have to be a .png file).
+
+With the farbfeld utilities most programs read an image from standard in and writes the output
+to standard out, which means that different tools can be chained together using pipes to produce
+the desired output. If you need graphics that are dynamically generated then farbfeld may be
+something to consider.
+
+---
 
 Refer to [custom 2d indicators](Configuration#custom-2d-indicators) configuration and the
 [Bar Indicators](Bar_Indicators#custom-2d-indicators) page for more practical examples.
