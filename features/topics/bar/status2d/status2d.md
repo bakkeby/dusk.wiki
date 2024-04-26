@@ -11,7 +11,8 @@ as well such as the indicators, layout symbols and workspace icons.
 | **^b#55CDFC^** | Set background colour, only applies to text                                     |
 | **^f\<px\>^**  | Move the X drawing cursor forward by \<px\> pixels. Note that you have to move the cursor forward enough to display your drawing (by the width of your drawing) as otherwise it may be overwritten by text. |
 | **^fp^**       | Move the X drawing cursor forward by left padding (`lpad`) amount of pixels     |
-| **^i\<filepath\>^** | Draw an image in the bar specifying the path to the image                  |
+| **^i\<filepath\>^** | Draw an image in the bar by specifying the path to a file (will be cached) |
+| **^I\<filepath\>^** | Draw an image in the bar by specifying the path to a file (cache buster)   |
 | **^d^**        | Reset colours back to default                                                   |
 | **^C\<num\>^** | Set foreground colour to terminal colour 0-15                                   |
 | **^B\<num\>^** | Set background colour to terminal colour 0-15                                   |
@@ -71,7 +72,7 @@ the **i** markup followed by the file path to an image.
 
 For example:
 * "^i~/Pictures/sm.png^"
-* "^i/home/user/Pictures/cat.png^"
+* "^I/home/user/Pictures/cat.png^"
 
 For status updates `~/` will expand to the HOME environment variable, but in other places where
 status2d markup is used the full path to image files should be used.
@@ -81,14 +82,26 @@ Example where images are included in a status:
 
 The main restrictions that applies are:
    - file paths should not exceed 255 characters
-   - the image height should be below 1024 characters
-
-The height limit is because of a suspected bug in imlib2 that causes a segfault when trying to
-downscale larger images to something small (e.g. 1024x1024 to 14x14).
-
-If an image is too large or otherwise can't be loaded then it will simply not display.
 
 Images that are loaded are scaled and cached for performance reasons.
+
+The capital **I** markup can be used as a cache buster in that it will force the image to be read
+from file again rather than retrieving the image from cache.
+
+Technically what is happening internally when this option is used is that:
+   - the previous image will still be looked up from the cache based on the file path
+   - if found then the previous image will be freed
+   - the (new) image will be read from file
+   - that image will be cached
+   - the **I** markup in the status string will be changed to a normal **i** to avoid repeatedly
+     reading the image from file every time the bar is drawn (e.g. on focus change)
+
+This can be used for status images that dynamically change over time. The use of a ramdisk in this
+situation can help avoid wear and tear on SSDs or hard drives if you are considering having a status
+with dynamically generated images.
+
+Unfortunately due to a limitation in Imlib the image file path has to lead to an actual file - it
+can not be a pipe.
 
 ---
 
