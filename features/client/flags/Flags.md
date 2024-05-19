@@ -84,7 +84,7 @@ These are generally not intended to be manually set via client rules or otherwis
 | [[MoveResize]] | Used internally to indicate that the client is being moved or resized | [[Floating]] |
 | [[MovePlace]] | Used internally to indicate that the client is being moved within stack | [[Floating]] |
 | [[NeverFocus]] | Indicates that the client should never receive focus | [[Focus]] |
-| [[Locked]] | Used by setfullscreen, prevents state change | [[Fullscreen]] |
+| [[Locked]] | Restrict movement of client windows in certain situations | [[Fullscreen]] |
 | [[RestoreFakeFullScreen]] | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen | [[Fullscreen]] |
 | [[Marked]] | Indicates that the client has been marked for group action | [[Marking]] |
 | [[Invisible]] | By default all clients are visible, used by scratchpads to hide clients | [[Scratchpads]] |
