@@ -119,9 +119,9 @@ We will create a file \~/.config/wal/templates/dusk.Xresources that contains the
 ```
 dusk.norm.bg.color: {color1}
 dusk.norm.border.color: {color0}
-dusk.titlenorm.bg.color: {color3}
+dusk.titlenorm.bg.color: {color1}
 dusk.titlesel.bg.color: {color2}
-dusk.scratchnorm.bg.color: {color3}
+dusk.scratchnorm.bg.color: {color1}
 dusk.scratchsel.bg.color: {color9}
 dusk.hidnorm.bg.color: {color1}
 dusk.hidsel.bg.color: {color2}
@@ -148,9 +148,9 @@ looks something like this:
 ```
 dusk.norm.bg.color: #693D42
 dusk.norm.border.color: #0A0A0D
-dusk.titlenorm.bg.color: #635057
+dusk.titlenorm.bg.color: #693D42
 dusk.titlesel.bg.color: #3E444F
-dusk.scratchnorm.bg.color: #635057
+dusk.scratchnorm.bg.color: #693D42
 dusk.scratchsel.bg.color: #693D42
 dusk.hidnorm.bg.color: #693D42
 dusk.hidsel.bg.color: #3E444F
@@ -391,6 +391,11 @@ In such case you can refer to this snippet that only restores colours for intera
 non-login shells:
    - [wal_restore.inc](https://github.com/bakkeby/pywal-restore-colorscheme/blob/master/wal_restore.inc)
 
+Alternatively, if you do not want to deal with escape code sequences when you launch a terminal,
+then note that you can also add a template that generates configuration for your terminal of choice.
+
+For some terminals generating Xresources may be sufficient.
+
 ## Scripting
 
 Having worked out how to apply pywal generated colour schemes to dusk you may want to make things
@@ -501,6 +506,36 @@ Tip: If you are running a multi-monitor setup and you want to use separate wallp
 then you can pass the `-n` argument to `wal` to skip setting the wallpaper. You can then use other
 programs such as `feh` to handle the setting of the background wallpaper while `wal` takes care of
 the theme generation.
+
+---
+
+Tip: A hybrid theme approach may help if want a more consistent look and feel.
+
+By hybrid I mean that you have consistent base colours for the bar, and the wal generated colour
+scheme is only used for highlights (for example what window or workspace is selected).
+
+The approach is relatively simple; just hardcode fixed colour values in the template files.
+
+For the Xresource template hardcode the following resources:
+
+```
+dusk.norm.bg.color: #26241d
+dusk.norm.fg.color: #cbc3a9
+dusk.titlenorm.bg.color: #26241d
+dusk.titlenorm.fg.color: #cbc3a9
+dmenu.norm.bg.color: #26241d
+dmenu.norm.fg.color: #cbc3a9
+```
+
+and with the dusk resource template:
+
+```
+#define BASE_BACKGROUND #26241d
+#define BASE_FOREGROUND #cbc3a9
+```
+
+Alternatively with the Xresource template approach if you do not specify a resource then it will
+fall back to whatever colour scheme is defined in the configuration file.
 
 ---
 
