@@ -72,7 +72,7 @@ the **i** markup followed by the file path to an image.
 
 For example:
 * "^i~/Pictures/sm.png^"
-* "^I/home/user/Pictures/cat.png^"
+* "^I/home/username/Pictures/cat.png^"
 
 For status updates `~/` will expand to the HOME environment variable, but in other places where
 status2d markup is used the full path to image files should be used.
