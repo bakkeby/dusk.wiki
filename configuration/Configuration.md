@@ -983,3 +983,60 @@ void <function>(const Arg args[], int num_args)
 This means that there is a list of arguments and an integer indicating the number of arguments in
 this list. Arguments can then be referenced for example via `args[2].i` or be extracted from the
 list if named argument variables is preferred.
+
+## Refresh rates
+
+When using the mouse to perform certain operations like moving windows around, resizing windows or
+changing the master/stack factor then the refresh rate is by default set to 60 frames per second.
+
+In practice this means that the window manager will only pick up mouse cursor movement
+notifications at that interval. The number 60 is chosen as good middle ground between smooth
+operation and that it will still perform well on a low spec computer.
+
+By default end users are not expected to change the refresh rate values, but users with a performant
+machine and monitors with higher refresh rates may want to increase the refresh rate to e.g. 120Hz.
+
+In general setting a higher refresh rate will make certain operations feel more smooth.
+
+The main risk is that if the handling of a mouse movement notification takes _longer_ than the
+interval at which the window manager picks them up then the window manager may start to lag behind
+with an increasing backlog of notifications to pick up.
+
+In dusk it is possible to specify (override) the default refresh rate by adding a macro in the
+config file:
+
+```c
+#define GLOBAL_HZ 120
+```
+
+This will, as the name suggests, change the refresh rate of all mouse operations globally.
+
+Some mouse operations may be heavier computation wise and result in lag when setting a higher
+refresh rate. As such it is possible to specify the refresh rate on a per function basis so that
+they can be tuned individually.
+
+```c
+#define DRAGCFACT_HZ 60
+#define DRAGFACT_HZ 40
+#define DRAGMFACT_HZ 40
+#define DRAGWFACT_HZ 60
+#define MOVEMOUSE_HZ 60
+#define PLACEMOUSE_HZ 60
+#define RESIZEMOUSE_HZ 60
+#define SWALLOWMOUSE_HZ 60
+#define MARKMOUSE_HZ 60
+```
+
+For reference the above are used in the following places:
+
+```
+lib/dragcfact.c:           if ((ev.xmotion.time - lasttime) <= (1000 / DRAGCFACT_HZ))
+lib/dragfact.c:            if ((ev.xmotion.time - lasttime) <= (1000 / DRAGFACT_HZ))
+lib/dragmfact.c:           if ((ev.xmotion.time - lasttime) <= (1000 / DRAGMFACT_HZ))
+lib/dragwfact.c:           if ((ev.xmotion.time - lasttime) <= (1000 / DRAGWFACT_HZ))
+lib/mark.c:                if ((ev.xmotion.time - lasttime) <= (1000 / MARKMOUSE_HZ))
+lib/movemouse.c:           if ((ev.xmotion.time - lasttime) <= (1000 / MOVEMOUSE_HZ))
+lib/placemouse.c:          if ((ev.xmotion.time - lasttime) <= (1000 / PLACEMOUSE_HZ))
+lib/resizemouse.c:         if ((ev.xmotion.time - lasttime) <= (1000 / RESIZEMOUSE_HZ))
+lib/swallowmouse.c:        if ((ev.xmotion.time - lasttime) <= (1000 / SWALLOWMOUSE_HZ))
+```
