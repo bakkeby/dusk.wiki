@@ -27,6 +27,7 @@ typedef struct {
 	const char swallowedby;
 	const char swallowkey;
 	const char *iconpath;
+	const char *alttitle;
 	int resume;
 } Rule;
 ```
@@ -151,7 +152,7 @@ Only a single rule will match a client window (unless the client has the `resume
 
 If a rule matches a client window then attributes of that rule will be set for the client.
 
-The client rule has five attributes:
+The client rule can have the following attributes:
 * `opacity`
 * `flags`
 * `floatpos`
@@ -161,6 +162,7 @@ The client rule has five attributes:
 * `swallowedby`
 * `swallowkey`
 * `iconpath`
+* `alttitle`
 
 The first sets the opacity / transparency level of the client. For example `.opacity = 0.80` would
 make the window 80% opaque. This depends on a compositor that takes the \_NET\_WM\_WINDOW\_OPACITY
@@ -206,6 +208,9 @@ The `iconpath` attribute is an experimental feature that allows the user to spec
 .png file that is to be used as the window icon instead of the icon that is provided by the window
 itself (if any). The path needs to be 255 or less characters long in order for the icon not to be
 lost when performing a restart of the window manager.
+
+The `alttitle` attributes allows for an alternate window title to be set for the client which will
+be displayed instead of the normal window title if the [[AltWindowTitles]] functionality is enabled.
 
 ## Resume
 

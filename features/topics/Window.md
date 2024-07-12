@@ -18,6 +18,8 @@ Here is a list of functions relating to windows.
 | [[riospawn]] | Draw the area where a window will spawn using a selection tool |
 | [[spawn]] | Used to start new processes like dmenu or a new terminal |
 | [[setborderpx]] | Changes the border size of clients during runtime |
+| [[settitle]] | Sets an alternative window title for the selected client  |
+| [[setwintitle]] | Sets an alternative window title for a specific client |
 
 ## Functionality
 
@@ -26,6 +28,7 @@ Here is a list of functionality that is related to windows.
 | Functionality  | Description  |
 |----------------|--------------|
 | [[AllowNoModifierButtons]] | Allow some window operations, like move and resize, to work without having to hold down a modifier key |
+| [[AltWindowTitles]] | Show alternative window titles for clients, if present |
 | [[FocusedOnTop]] | Allows focused window to stay on top of other windows |
 | [[NoBorders]] | Show no window border when only one client is shown |
 | [[SnapToWindows]] | Allows a floating window to snap to other floating windows when moved |

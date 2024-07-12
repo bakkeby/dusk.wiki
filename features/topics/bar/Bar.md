@@ -83,6 +83,7 @@ Here is a list of functionality that are related to the bar itself or individual
 
 | Functionality   | Description   |
 |-----------------|---------------|
+| [[AltWindowTitles]] | Show alternative window titles for clients, if present |
 | [[AltWorkspaceIcons]] | Show workspace names instead of icons |
 | [[BarActiveGroupBorderColor]] | Use border color of the active window group for the bar |
 | [[BarMasterGroupBorderColor]] | Use border color of the master window group for the bar |

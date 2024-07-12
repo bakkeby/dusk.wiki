@@ -32,6 +32,7 @@ Here is the list of options:
 
 | Functionality   | Description   | Topic          |
 |-----------------|---------------|----------------|
+| [[AltWindowTitles]] | Show alternative window titles for clients, if present | [[Bar]] |
 | [[AltWorkspaceIcons]] | Show workspace names instead of icons | [[Bar]] |
 | [[BarActiveGroupBorderColor]] | Use border color of the active window group for the bar | [[Bar]] |
 | [[BarMasterGroupBorderColor]] | Use border color of the master window group for the bar | [[Bar]] |

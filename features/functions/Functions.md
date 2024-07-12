@@ -114,6 +114,8 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Window]] | [[riospawn]] | Draw the area where a window will spawn using a selection tool |
 | [[Window]] | [[spawn]] | Used to start new processes like dmenu or a new terminal |
 | [[Window]] | [[setborderpx]] | Changes the border size of clients during runtime |
+| [[Window]] | [[settitle]] | Sets an alternative window title for the selected client |
+| [[Window]] | [[setwintitle]] | Sets an alternative window title for a specified client |
 | [[Window]] | [[togglekeybindings]] | Enables or disables dusk keybindings |
 | [[Window]] | [[togglenomodbuttons]] | Enables or disables the use of button bindings that have no modifiers |
 | [[Workspaces]] | [[enablews]] | Enables or disables a workspace by right-clicking the workspace icon on the bar |
