@@ -51,6 +51,7 @@ Below is the list of available flags:
 | [[SemiScratchpad]] | A window that switches between being a normal window and a scratchpad window | [[Scratchpads]] |
 | [[NoSwallow]] | Indicates that the client should never swallow a terminal window | [[Swallow]] |
 | [[SwallowRetainSize]] | Allow swallowed windows to retain their own size | [[Swallow]] |
+| [[SwallowNoInheritFullScreen]] | Prevents the client from inheriting the fullscreen property when swallowed / unswallowed | [[Swallow]] |
 | [[Terminal]] | Indicates that the client is a terminal, used by swallow | [[Swallow]] |
 | [[RioDrawNoMatchPID]] | Do not match PID for this client when spawning via riospawn | [[Spawn]] |
 | [Debug](Debug_(flag)) | Enables debug logging on a per client basis | [[Window]] |
