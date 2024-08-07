@@ -11,7 +11,7 @@ To make it simple we will start with a single top bar that is placed on the firs
 static const BarDef bars[] = {
 	/* monitor idx  vert   x     y      w     h     name  */
 	{  0,      0,   0,    "0%    0%     100% -1h ", "Primary top" },
-}
+};
 ```
 
 Now we will start with an empty bar, so remove the existing `barrules` settings. If you are unsure
