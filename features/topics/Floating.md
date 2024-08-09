@@ -45,6 +45,9 @@ Here is a list of functions relating to floating windows.
 | Function  | Description  |
 |-----------|--------------|
 | [[floatpos]] | Used to control the size and position of floating windows |
+| [[maximize]] | Maximize a window in the window area |
+| [[maximizevert]] | Maximize a window vertically in the window area |
+| [[maximizehorz]] | Maximize a window horizontally in the window area |
 | [[movemouse]] | Move floating windows around using the mouse |
 | [[moveorplace]] | Move or place the window depending on whether it is floating or not |
 | [[resizemouse]] | Change the size of floating windows using the mouse |

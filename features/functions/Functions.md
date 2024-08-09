@@ -39,6 +39,9 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Bar]] | [[statusclick]] | Handles button clicks for statuses on the bar |
 | [[Flags]] | [[toggleclientflag]] | Manually toggle client flags for testing purposes |
 | [[Floating]] | [[floatpos]] | Used to control the size and position of floating windows |
+| [[Floating]] | [[maximize]] | Maximize a window in the window area |
+| [[Floating]] | [[maximizevert]] | Maximize a window vertically in the window area |
+| [[Floating]] | [[maximizehorz]] | Maximize a window horizontally in the window area |
 | [[Floating]] | [[movemouse]] | Move floating windows around using the mouse |
 | [[Floating]] | [[moveorplace]] | Move or place the window depending on whether it is floating or not |
 | [[Floating]] | [[resizemouse]] | Change the size of floating windows using the mouse |
