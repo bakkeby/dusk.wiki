@@ -34,11 +34,11 @@ Also refer to the weights section of the [FlexWinTitle](FlexWinTitle_Module#weig
 
 ### Indicators
 
-The indicator for floating windows can be controlled by the `floatindicatortype` setting in
+The indicator for floating windows can be controlled by the `indicators` setting in
 [config.h](Configuration#indicator-types)
 
 ```c
-static int floatindicatortype = INDICATOR_TOP_LEFT_LARGER_SQUARE;
+	[IndicatorFloating] = INDICATOR_TOP_LEFT_LARGER_SQUARE,
 ```
 
 Refer to the [[Bar Indicators]] page for options.

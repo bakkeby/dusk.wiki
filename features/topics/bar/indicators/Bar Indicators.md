@@ -66,25 +66,29 @@ These indicators can be customised via the `custom_2d_indicator_#` config items 
 
 ## Workspaces
 
-For workspaces there are two states where indicators may be used.
+For workspaces the following types of indicators may be used.
 
 These are:
-   - `wsindicatortype` - indicator when the workspace is occupied by clients and
-   - `wspinnedindicatortype` - indicator highlighting that the workspace is pinned
+   - `IndicatorWs` - indicator when the workspace is occupied by clients and
+   - `IndicatorPinnedWs` - indicator highlighting that the workspace is pinned
 
 Refer to the above settings in [config.h](Configuration#indicator-types).
 
 ## Window titles
 
-For window titles there are four states where indicators may be used.
+For window titles there are several states where indicators may be used.
 
 These are:
-   - `fakefsindicatortype` - indicator highlighting that the window has
-     [fake fullscreen](Fullscreen#fake-fullscreen) enabled
-   - `floatfakefsindicatortype` - indicator highlighting that the window is [floating](Floating) and
-     has [fake fullscreen](Fullscreen#fake-fullscreen) enabled
-   - `floatindicatortype` - indicator highlighting that the window is [floating](Floating)
-   - `tiledindicatortype` - indicator highlighting that the window is [tiled](Tiled)
+   - `IndicatorFakeFullScreen` - indicator highlighting that the window is available for
+     [fake fullscreen](Fullscreen#fake-fullscreen)
+   - `IndicatorFakeFullScreenActive` - indicator highlighting that the window is in
+     [fake fullscreen](Fullscreen#fake-fullscreen)
+   - `IndicatorFloatFakeFullScreen` - indicator highlighting that the window is [floating](Floating)
+     and is available for [fake fullscreen](Fullscreen#fake-fullscreen)
+   - `IndicatorFloatFakeFullScreenActive` - - indicator highlighting that the window is
+     [floating](Floating) and is in [fake fullscreen](Fullscreen#fake-fullscreen)
+   - `IndicatorFloating` - indicator highlighting that the window is [floating](Floating)
+   - `IndicatorTiled` - indicator highlighting that the window is [tiled](Tiled)
 
 Refer to the above settings in [config.h](Configuration#indicator-types).
 

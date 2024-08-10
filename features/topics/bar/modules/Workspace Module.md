@@ -123,14 +123,14 @@ display purposes.
 The workspace module has two indicators defined in [config.h](Configuration#indicator-types).
 
 ```c
-static int wsindicatortype       = INDICATOR_BOTTOM_BAR_SLIM;
-static int wspinnedindicatortype = INDICATOR_TOP_RIGHT_PIN;
+	[IndicatorWs] = INDICATOR_NONE,
+	[IndicatorPinnedWs] = INDICATOR_NONE,
 ```
 
-The `wsindicatortype` is an indicator highlighting that the workspace has clients on it. This can
+`IndicatorWs` is an indicator highlighting that the workspace has clients on it. This can
 be used in addition to or instead of occupied workspace icons.
 
-The `wspinnedindicatortype` is an indicator highlighting that the workspace is pinned to a monitor,
+`IndicatorPinnedWs` is an indicator highlighting that the workspace is pinned to a monitor,
 which means that the workspace will not be moved between monitors when activated.
 
 Refer to the [[Bar Indicators]] page for options.

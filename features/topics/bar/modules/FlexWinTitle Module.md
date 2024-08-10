@@ -95,20 +95,18 @@ If both functionalities are disabled then the bar separator colour will be that 
 
 ### Indicators
 
-The indicator for floating windows can be controlled by the `tiledindicatortype` and
-`floatindicatortype` settings in [config.h](Configuration#indicator-types):
+The indicator for floating windows can be controlled by the `indicators` settings in
+[config.h](Configuration#indicator-types):
 
 ```c
-static int fakefsindicatortype = INDICATOR_PLUS;
-static int floatfakefsindicatortype = INDICATOR_PLUS_AND_LARGER_SQUARE;
-static int floatindicatortype = INDICATOR_TOP_LEFT_LARGER_SQUARE;
-static int tiledindicatortype = INDICATOR_NONE;
+	[IndicatorTiled] = INDICATOR_NONE,
+	[IndicatorFloating] = INDICATOR_TOP_LEFT_LARGER_SQUARE,
 ```
 
 By default tiled window titles have no special indicators.
 
-The `fakefsindicatortype` and `floatfakefsindicatortype` settings are specifically for windows where
-[fake fullscreen](FakeFullScreen) has been enabled.
+There are also indicators specifically for windows where [fake fullscreen](FakeFullScreen) has been
+enabled.
 
 Refer to the [[Bar Indicators]] page for options.
 

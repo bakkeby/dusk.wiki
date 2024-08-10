@@ -230,23 +230,27 @@ Refer to the [[placemouse]] function.
 
 ```c
 /* Indicators: see lib/bar_indicators.h for options */
-static int wsindicatortype               = INDICATOR_NONE;
-static int wspinnedindicatortype         = INDICATOR_NONE;
-static int fakefsindicatortype           = INDICATOR_PLUS;
-static int floatfakefsindicatortype      = INDICATOR_PLUS_AND_LARGER_SQUARE;
-static int floatindicatortype            = INDICATOR_TOP_LEFT_LARGER_SQUARE;
-static int tiledindicatortype            = INDICATOR_NONE;
+static int indicators[IndicatorLast] = {
+	[IndicatorWs] = INDICATOR_NONE,
+	[IndicatorPinnedWs] = INDICATOR_NONE,
+	[IndicatorFakeFullScreen] = INDICATOR_PLUS,
+	[IndicatorFakeFullScreenActive] = INDICATOR_PLUS_AND_LARGER_SQUARE,
+	[IndicatorFloatFakeFullScreen] = INDICATOR_PLUS,
+	[IndicatorFloatFakeFullScreenActive] = INDICATOR_PLUS_AND_LARGER_SQUARE,
+	[IndicatorTiled] = INDICATOR_NONE,
+	[IndicatorFloating] = INDICATOR_TOP_LEFT_LARGER_SQUARE,
+};
 ```
 
-These define what kind of graphical indicators are used to:
-   - show what workspaces that have clients on them (`wsindicatortype`)
-   - show which workspaces are pinned (`wspinnedindicatortype`), refer to the
+These define what kind of graphical indicators are used on the bar to:
+   - show what workspaces that have clients on them (`IndicatorWs`)
+   - show which workspaces are pinned (`IndicatorPinnedWs`), refer to the
      [[togglepinnedws]] function
-   - highlight that a client window is in fake fullscreen mode (`fakefsindicatortype`), refer to the
+   - highlight that a client window is available for fake fullscreen (`IndicatorFakeFullScreen`), refer to the
      [[FakeFullScreen]] flag
-   - highlight that a client window is floating (`floatindicatortype`), refer to the
+   - highlight that a client window is floating (`IndicatorFloating`), refer to the
      [[Floating]] topic
-   - highlight that a client window is tiled (`tiledindicatortype`), refer to the
+   - highlight that a client window is tiled (`IndicatorTiled`), refer to the
      [[Tiled]] topic
 
 Refer to the [[Bar Indicators]] page.
