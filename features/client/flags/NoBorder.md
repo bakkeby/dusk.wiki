@@ -7,4 +7,7 @@ This also means that the flag only has an effect when set via client [rules](Cli
 the window manager restarts, so enabling the flag during runtime won't affect the border of the
 client window.
 
+If you want to change the border size on a per client basis during runtime then refer to the
+[[setclientborderpx]] function.
+
 Back to [[Features]] > [[Flags]].

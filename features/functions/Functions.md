@@ -116,7 +116,8 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Window]] | [[killunsel]] | Kills all but the selected client on the current workspace |
 | [[Window]] | [[riospawn]] | Draw the area where a window will spawn using a selection tool |
 | [[Window]] | [[spawn]] | Used to start new processes like dmenu or a new terminal |
-| [[Window]] | [[setborderpx]] | Changes the border size of clients during runtime |
+| [[Window]] | [[setborderpx]] | Changes the border size for all clients on the current workspace |
+| [[Window]] | [[setclientborderpx]] | Changes the border size on a per client basis |
 | [[Window]] | [[settitle]] | Sets an alternative window title for the selected client |
 | [[Window]] | [[setwintitle]] | Sets an alternative window title for a specified client |
 | [[Window]] | [[togglekeybindings]] | Enables or disables dusk keybindings |
