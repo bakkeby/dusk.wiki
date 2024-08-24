@@ -32,6 +32,7 @@ Here is a list of functionality that is related to windows.
 | [[AltWindowTitles]] | Show alternative window titles for clients, if present |
 | [[FocusedOnTop]] | Allows focused window to stay on top of other windows |
 | [[NoBorders]] | Show no window border when only one client is shown |
+| [[SnapToGaps]] | Allows a floating window to snap to the outer gaps of the workspace when moved |
 | [[SnapToWindows]] | Allows a floating window to snap to other floating windows when moved |
 
 ## Flags

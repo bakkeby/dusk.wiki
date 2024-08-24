@@ -1,5 +1,5 @@
 The `SnapToWindows` functionality will allow for a [floating](Floating) client window to _snap_ to
-other floating windows when being [moved](movemouse).
+other floating windows when being [moved](movemouse) or [resized](resizemouse).
 
 This allows for floating windows to be arbitrarily tiled, if so desired.
 
@@ -13,5 +13,7 @@ horizontal and vertical gaps.
 
 If the functionality is disabled then floating windows will snap to workspace and monitor edges
 only.
+
+Also see [[SnapToGaps]].
 
 Back to [[Functionality]].

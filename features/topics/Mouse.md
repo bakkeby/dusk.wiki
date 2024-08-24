@@ -30,6 +30,7 @@ Here is a list of functionalities that are specific to mouse actions:
 | [[FocusOnClick]] | Disables sloppy focus and requires mouse click to change focus between windows | [[Focus]] |
 | [[RioDrawIncludeBorders]] | Indicates that the area drawn using slop includes the window borders | [[Spawn]] |
 | [[RioDrawSpawnAsync]] | Spawn the application alongside rather than after drawing area using slop | [[Spawn]] |
+| [[SnapToGaps]] | Allows a floating window to snap to the outer gaps of the workspace when moved | [[Window]] |
 | [[SnapToWindows]] | Allows a floating window to snap to other floating windows when moved | [[Window]] |
 | [[Warp]] | Warp cursor to currently focused window | [[Focus]] |
 

@@ -69,6 +69,7 @@ Here is the list of options:
 | [[AllowNoModifierButtons]] | Allow some window operations, like move and resize, to work without having to hold down a modifier key | [[Window]] |
 | [[FocusedOnTop]] | Allows focused window to stay on top of other windows | [[Window]] |
 | [[NoBorders]] | Show no window border when only one client is shown | [[Window]] |
+| [[SnapToGaps]] | Allows a floating window to snap to the outer gaps of the workspace when moved | [[Window]] |
 | [[SnapToWindows]] | Allows a floating window to snap to other floating windows when moved | [[Window]] |
 | [[ViewOnWs]] | Follow a window to the workspace it is being moved to | [[Workspaces]] |
 | [[GreedyMonitor]] | Disables swap of workspaces between monitors | [[Workspaces]] |

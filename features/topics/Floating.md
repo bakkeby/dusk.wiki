@@ -63,6 +63,7 @@ Here is a list of functionality that is directly related to floating windows.
 
 | Functionality  | Description  |
 |----------------|--------------|
+| [[SnapToGaps]] | Allows a floating window to snap to the outer gaps of the workspace when moved |
 | [[SnapToWindows]] | Allows a floating window to snap to other floating windows when moved |
 
 ## Flags

@@ -25,6 +25,9 @@ will snap to that edge.
 If the [[SnapToWindows]] functionality is enabled then the client window border will
 snap to other floating client windows as well.
 
+If the [[SnapToGaps]] functionality is enabled then the client window border will snap to the
+outer gaps of the workspace.
+
 Optionally the client being moved can have a different transparency level, controlled by the
 `moveopacity` setting in [config.h](Configuration#moveopacity).
 
