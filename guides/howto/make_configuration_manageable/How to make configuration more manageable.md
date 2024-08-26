@@ -64,14 +64,7 @@ static const double placeopacity         = 0;   /* client opacity when being pla
 
 /* Indicators: see lib/bar_indicators.h for options */
 static int indicators[IndicatorLast] = {
-	[IndicatorWs] = INDICATOR_NONE,
-	[IndicatorPinnedWs] = INDICATOR_NONE,
-	[IndicatorFakeFullScreen] = INDICATOR_PLUS,
-	[IndicatorFakeFullScreenActive] = INDICATOR_PLUS_AND_LARGER_SQUARE,
-	[IndicatorFloatFakeFullScreen] = INDICATOR_PLUS,
-	[IndicatorFloatFakeFullScreenActive] = INDICATOR_PLUS_AND_LARGER_SQUARE,
-	[IndicatorTiled] = INDICATOR_NONE,
-	[IndicatorFloating] = INDICATOR_TOP_LEFT_LARGER_SQUARE,
+	[IndicatorFloating] = INDICATOR_NONE,
 };
 
 /* Custom indicators using status2d markup, e.g. enabled via INDICATOR_CUSTOM_3 */

@@ -120,15 +120,26 @@ display purposes.
 
 ### Indicators
 
-The workspace module has two indicators defined in [config.h](Configuration#indicator-types).
+The workspace module has several indicators defined in [config.h](Configuration#indicator-types).
 
 ```c
-	[IndicatorWs] = INDICATOR_NONE,
+	[IndicatorWsOcc] = INDICATOR_NONE,
+	[IndicatorWsSel] = INDICATOR_NONE,
+	[IndicatorWsVis] = INDICATOR_NONE,
+	[IndicatorWsNorm] = INDICATOR_NONE,
 	[IndicatorPinnedWs] = INDICATOR_NONE,
 ```
 
-`IndicatorWs` is an indicator highlighting that the workspace has clients on it. This can
+`IndicatorWsOcc` is an indicator highlighting that the workspace has clients on it. This can
 be used in addition to or instead of occupied workspace icons.
+
+`IndicatorWsSel` is an indicator highlighting which workspace is the selected one. This can be
+used in addition to or instead of the selected workspace colour scheme.
+
+`IndicatorWsVis` is an indicator highlighting which workspaces are visible, but not selected.
+This can be used in addition to or instead of the visible workspace colour scheme.
+
+`IndicatorWsNorm` is an indicator highlighting which workspaces are not visible.
 
 `IndicatorPinnedWs` is an indicator highlighting that the workspace is pinned to a monitor,
 which means that the workspace will not be moved between monitors when activated.

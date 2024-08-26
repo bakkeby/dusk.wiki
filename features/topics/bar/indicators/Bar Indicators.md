@@ -69,7 +69,10 @@ These indicators can be customised via the `custom_2d_indicator_#` config items 
 For workspaces the following types of indicators may be used.
 
 These are:
-   - `IndicatorWs` - indicator when the workspace is occupied by clients and
+   - `IndicatorWsOcc` - indicator when the workspace is occupied by clients
+   - `IndicatorWsSel` - indicator when the workspace is selected
+   - `IndicatorWsVis` - indicator when the workspace is visible, but not selected
+   - `IndicatorWsNorm` - indicator when the workspace is not visible
    - `IndicatorPinnedWs` - indicator highlighting that the workspace is pinned
 
 Refer to the above settings in [config.h](Configuration#indicator-types).

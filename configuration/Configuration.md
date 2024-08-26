@@ -231,7 +231,10 @@ Refer to the [[placemouse]] function.
 ```c
 /* Indicators: see lib/bar_indicators.h for options */
 static int indicators[IndicatorLast] = {
-	[IndicatorWs] = INDICATOR_NONE,
+	[IndicatorWsOcc] = INDICATOR_NONE,
+	[IndicatorWsSel] = INDICATOR_NONE,
+	[IndicatorWsVis] = INDICATOR_NONE,
+	[IndicatorWsNorm] = INDICATOR_NONE,
 	[IndicatorPinnedWs] = INDICATOR_NONE,
 	[IndicatorFakeFullScreen] = INDICATOR_PLUS,
 	[IndicatorFakeFullScreenActive] = INDICATOR_PLUS_AND_LARGER_SQUARE,
@@ -243,7 +246,10 @@ static int indicators[IndicatorLast] = {
 ```
 
 These define what kind of graphical indicators are used on the bar to:
-   - show what workspaces that have clients on them (`IndicatorWs`)
+   - show what workspaces that have clients on them (`IndicatorWsOcc`)
+   - show which workspace is currently selected (`IndicatorWsSel`)
+   - show which workspace is visible, but not selected (`IndicatorWsVis`)
+   - show which workspace is not visible (`IndicatorWsNorm`)
    - show which workspaces are pinned (`IndicatorPinnedWs`), refer to the
      [[togglepinnedws]] function
    - highlight that a client window is available for fake fullscreen (`IndicatorFakeFullScreen`), refer to the
