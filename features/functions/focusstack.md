@@ -1,8 +1,11 @@
-| Function        | Expected argument     | Default keybindings                      |
-|-----------------|-----------------------|------------------------------------------|
-| focusstack      | `1`, `-1`, `2`, `-2`  | Listed separately further down           |
+| Function        | Expected argument         | Default keybindings                      |
+|-----------------|---------------------------|------------------------------------------|
+| focusstack      | `+1`, `-1`, `+2`, or `-2` | Listed separately further down           |
 
 The `focusstack` function allows for focusing on clients up and down the client stack.
+
+Passing `+1` to the function will make it change focus in a clockwise way, while passing `-1` will
+make it change focus in a counterclockwise way.
 
 By default the `focusstack` function will allow the focus to drift across visible workspaces, and
 in turn across monitors.
@@ -12,7 +15,7 @@ function, but focus can still drift from one workspace to another if more than o
 visible on a monitor.
 
 Optionally the function can also be used to focus on [hidden](Hidden) clients (in order to unhide
-them using the keyboard alone).
+them using the keyboard alone). This is done by passing `+2` and `-2` as the function arguments.
 
 | Default keybindings         | Description                                                    |
 |-----------------------------|----------------------------------------------------------------|
@@ -32,4 +35,4 @@ duskc run_command focusstack -2  # focus on the previous client in the stack inc
 
 Also see the [[stackfocus]] function.
 
-Back to [[Functions]] > [[Tiled]].
+Back to [[Functions]] > [[Focus]].

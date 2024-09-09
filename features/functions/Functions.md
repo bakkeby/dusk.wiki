@@ -29,14 +29,13 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 |------------|-----------|--------------|
 | [[Attach]] | [[setattachdefault]] | Changes the default attach method for new client windows |
 | [[Bar]] | [[focuswin]] | Allows focusing on clients by left-clicking window titles in the bar |
-| [[Bar]] | [[showhideclient]] | Allows hiding and revealing hidden clients by right-clicking window titles in the bar |
+| [[Bar]] | [[hidebar]] | Combines with showbar to hide the bar when a key combination is released |
+| [[Bar]] | [[setstatus]] | Used externally to set custom statuses |
+| [[Bar]] | [[showbar]] | Combines with hidebar to temporarily show a bar while a key combination is held down |
+| [[Bar]] | [[statusclick]] | Handles button clicks for statuses on the bar |
 | [[Bar]] | [[togglebar]] | Toggles the display of the bar on and off for the current monitor |
 | [[Bar]] | [[togglebarpadding]] | Helper function to toggle the bar padding on and off |
 | [[Bar]] | [[togglecompact]] | Helper function to toggle compact view on and off |
-| [[Bar]] | [[showbar]] | Combines with hidebar to temporarily show a bar while a key combination is held down |
-| [[Bar]] | [[hidebar]] | Combines with showbar to hide the bar when a key combination is released |
-| [[Bar]] | [[setstatus]] | Used externally to set custom statuses |
-| [[Bar]] | [[statusclick]] | Handles button clicks for statuses on the bar |
 | [[Flags]] | [[toggleclientflag]] | Manually toggle client flags for testing purposes |
 | [[Floating]] | [[floatpos]] | Used to control the size and position of floating windows |
 | [[Floating]] | [[maximize]] | Maximize a window in the window area |
@@ -53,6 +52,7 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Focus]] | [[focusdir]] | Directional focus on clients rather than just up and down the stack |
 | [[Focus]] | [[focusmaster]] | Change focus to the first tiled client on the active workspace |
 | [[Focus]] | [[focusmon]] | Changes which monitor has focus |
+| [[Focus]] | [[focushidden]] | Change focus between hidden clients on the current workspace |
 | [[Focus]] | [[focusstack]] | Focus on clients up and down the stack across workspaces |
 | [[Focus]] | [[focusurgent]] | Focus on the first client marked as being urgent |
 | [[Focus]] | [[stackfocus]] | Focus clients at specific positions in the client stack on a workspace |
@@ -115,13 +115,16 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Window]] | [[killclient]] | Kills the selected client on the current workspace |
 | [[Window]] | [[killunsel]] | Kills all but the selected client on the current workspace |
 | [[Window]] | [[riospawn]] | Draw the area where a window will spawn using a selection tool |
-| [[Window]] | [[spawn]] | Used to start new processes like dmenu or a new terminal |
 | [[Window]] | [[setborderpx]] | Changes the border size for all clients on the current workspace |
 | [[Window]] | [[setclientborderpx]] | Changes the border size on a per client basis |
 | [[Window]] | [[settitle]] | Sets an alternative window title for the selected client |
+| [[Window]] | [[showhideclient]] | Allows for hiding clients or revealing hidden clients |
 | [[Window]] | [[setwintitle]] | Sets an alternative window title for a specified client |
+| [[Window]] | [[spawn]] | Used to start new processes like dmenu or a new terminal |
 | [[Window]] | [[togglekeybindings]] | Enables or disables dusk keybindings |
 | [[Window]] | [[togglenomodbuttons]] | Enables or disables the use of button bindings that have no modifiers |
+| [[Window]] | [[unhideall]] | Reveals all hidden clients on the current workspace |
+| [[Window]] | [[unhidepop]] | Reveals the most recently hidden client on the current workspace |
 | [[Workspaces]] | [[enablews]] | Enables or disables a workspace by right-clicking the workspace icon on the bar |
 | [[Workspaces]] | [[enablewsbyindex]] | Enables the nth workspace on the current monitor in addition to the current workspace |
 | [[Workspaces]] | [[enablewsbyname]] | Enables the workspace with a given name in addition to the current workspace |

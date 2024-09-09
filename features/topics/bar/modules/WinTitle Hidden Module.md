@@ -44,11 +44,12 @@ colour schemes for floating windows.
 
 | Colour Scheme                  | Description                                                     |
 |--------------------------------|-----------------------------------------------------------------|
-| [[SchemeHidNorm]] | The window is hidden                                            |
-| [[SchemeHidSel]]   | The window is hidden, but selected                              |
+| [[SchemeHidNorm]]              | The window is hidden                                            |
+| [[SchemeHidSel]]               | The window is hidden, but selected                              |
 
-The `SchemeHidSel` scheme is a special case to highlight clients that are hidden but are still
-selected using keyboard shortcuts. Refer to the [[focusstack]] function for more on this.
+The `SchemeHidSel` scheme is a special case to highlight clients that are [hidden](Hidden) but are
+still selected using keyboard shortcuts. Refer to the [[focusstack]] and [[focushidden]] functions
+for more on this.
 
 Also refer to the [[Xresources]] page.
 

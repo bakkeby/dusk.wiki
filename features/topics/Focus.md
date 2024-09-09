@@ -20,6 +20,7 @@ Here is a list of functions relating to focus.
 | [[focusdir]] | Directional focus on clients rather than just up and down the stack |
 | [[focusmaster]] | Change focus to the first tiled client on the active workspace |
 | [[focusmon]] | Changes which monitor has focus |
+| [[focushidden]] | Change focus between hidden clients on the current workspace |
 | [[focusstack]] | Focus on clients up and down the stack across workspaces |
 | [[focusurgent]] | Focus on the first client marked as being urgent |
 | [[stackfocus]] | Focus clients at specific positions in the client stack on a workspace |

@@ -68,14 +68,13 @@ Here is a list of functions that are related to the bar.
 | Function  | Description  |
 |-----------|--------------|
 | [[focuswin]] | Allows focusing on clients by left-clicking window titles in the bar |
-| [[showhideclient]] | Allows hiding and revealing hidden clients by right-clicking window titles in the bar |
+| [[hidebar]] | Combines with showbar to hide the bar when a key combination is released |
+| [[setstatus]] | Used externally to set custom statuses |
+| [[showbar]] | Combines with hidebar to temporarily show a bar while a key combination is held down |
+| [[statusclick]] | Handles button clicks for statuses on the bar |
 | [[togglebar]] | Toggles the display of the bar on and off for the current monitor |
 | [[togglebarpadding]] | Helper function to toggle the bar padding on and off |
 | [[togglecompact]] | Helper function to toggle compact view on and off |
-| [[showbar]] | Combines with hidebar to temporarily show a bar while a key combination is held down |
-| [[hidebar]] | Combines with showbar to hide the bar when a key combination is released |
-| [[setstatus]] | Used externally to set custom statuses |
-| [[statusclick]] | Handles button clicks for statuses on the bar |
 
 ### Functionality
 

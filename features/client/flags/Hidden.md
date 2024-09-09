@@ -23,6 +23,11 @@ Notable features:
    - a hidden client that has focus can be unhidden using the same keybinding
    - it is possible to focus on hidden clients by passing +/-2 to the [[focusstack]]
      function (`Super+Alt+Shift+j` and `Super+Alt+Shift+k` by default)
+   - alternatively the [[focushidden]] function can be used to change focus between hidden clients
+     only
+   - it is possible to unhide *all* hidden clients by using the [[unhideall]] function
+   - it is possible to use the [[unhidepop]] function to unhide the most recently hidden client (as
+     in treating hidden clients like a stack)
    - a client window can be hidden by right-clicking on the window title in the bar using the mouse
    - a hidden client can be shown by right-clicking on the window title in the bar using the mouse
    - a hidden client that receives a \_NET\_ACTIVE\_WINDOW client message will automatically be
@@ -33,6 +38,8 @@ Notable features:
      *NormalState* then the window will be shown
    - a [scratchpad](Scratchpads) client that is hidden is shown if the scratchpad is toggled
 
+
+
 The window titles for hidden clients are by default show separately in a secondary bar at the bottom
 of the screen. If you prefer to show hidden windows in the main bar along other windows then you can
 set the weight of hidden windows to `1`.
@@ -41,6 +48,6 @@ set the weight of hidden windows to `1`.
 static int flexwintitle_hiddenweight = 0;  // hidden window title weight
 ```
 
-See [flexwintitle](FlexWinTitle_Module) for more details.
+See [flexwintitle](FlexWinTitle_Module) for more details on that.
 
 Back to [[Features]] > [[Flags]].

@@ -16,11 +16,14 @@ Here is a list of functions relating to windows.
 | [[killclient]] | Kills the selected client on the current workspace |
 | [[killunsel]] | Kills all but the selected client on the current workspace |
 | [[riospawn]] | Draw the area where a window will spawn using a selection tool |
-| [[spawn]] | Used to start new processes like dmenu or a new terminal |
 | [[setborderpx]] | Changes the border size for all clients on the current workspace |
 | [[setclientborderpx]] | Changes the border size on a per client basis |
 | [[settitle]] | Sets an alternative window title for the selected client  |
 | [[setwintitle]] | Sets an alternative window title for a specific client |
+| [[spawn]] | Used to start new processes like dmenu or a new terminal |
+| [[showhideclient]] | Allows for hiding clients or revealing hidden clients |
+| [[unhideall]] | Reveals all hidden clients on the current workspace |
+| [[unhidepop]] | Reveals the most recently hidden client on the current workspace |
 
 ## Functionality
 
