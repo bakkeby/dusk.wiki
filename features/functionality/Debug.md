@@ -1,7 +1,7 @@
 The `Debug` functionality enables additional debug information to be output to standard error.
 
 This is easily observed if the window manager is run via
-[Xephyr](https://wiki.archlinux.org/title/Xephyr).
+[Xephyr](How_to_use_Xephyr_for_testing_changes).
 
 To take advantage of this for the main installation the standard error output must be redirected
 to a file.
