@@ -166,7 +166,7 @@ git clone https://git.suckless.org/dmenu
 
 Then run make compile and install.
 
-```sh
+```
 $ cd dmenu
 $ make
 $ sudo make install
@@ -187,17 +187,17 @@ compile it from scratch as it will make it easier should you want to apply custo
 
 Clone the repository.
 
-```sh
+```
 git clone https://git.suckless.org/st
 ```
 
 or
 
-```sh
+```
 git clone https://github.com/bakkeby/st-flexipatch.git st
 ```
 
-```sh
+```
 $ cd st
 $ make
 $ sudo make install
@@ -213,11 +213,11 @@ Installing `slstatus` is entirely optional, but is recommended for when you want
 
 The `slstatus-for-dusk` fork allows for each of the statuses in dusk to be updated independently.
 
-```sh
+```
 git clone https://github.com/bakkeby/slstatus-for-dusk.git slstatus
 ```
 
-```sh
+```
 $ cd slstatus
 $ make
 $ sudo make install
@@ -232,7 +232,7 @@ The installation of dusk will be similar to installing dmenu or st.
 
 Clone the repository, then compile and install.
 
-```sh
+```
 $ git clone https://github.com/bakkeby/dusk.git
 $ cd dusk
 $ make
