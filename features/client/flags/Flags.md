@@ -60,7 +60,7 @@ Below is the list of available flags:
 | [[Disallowed]] | Indicates that the window is disallowed in the window manager and will be forcibly killed on launch | [[Window]] |
 | [[Permanent]] | If a client is permanent, then the client can not be killed | [[Window]] |
 | [[Hidden]] | Indicates that the client is hidden | [[Window]] |
-| [[Sticky]] | Makes the client sticky (placeholder, not implemented yet) | [[Window]] |
+| [[Sticky]] | Makes the client sticky | [[Window]] |
 | [[OnlyModButtons]] | Restricts button keybindings to those that involve modifiers | [[Window]] |
 | [[NoBorder]] | Indicates that the client should not be drawn with a border around it | [[Window]] |
 | [[NoFocusOnNetActive]] | Disables the [[FocusOnNetActive]] functionality for the client | [[Window]] |
