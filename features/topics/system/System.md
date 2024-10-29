@@ -218,6 +218,7 @@ Typical options include:
 |-------------|---------------|
 | [xcompmgr](https://github.com/freedesktop/xcompmgr) | A basic, light weight and stable compositor |
 | [compton](https://github.com/chjj/compton) | Predecessor to picom, no longer maintained |
+| [fastcompmgr](https://github.com/tycho-kirchner/fastcompmgr) | Fork of an early version of compton |
 | [picom](https://github.com/yshui/picom) | A feature rich compositor with many configuration options |
 
 The use of a compositor is not necessary and is entirely optional.
@@ -228,7 +229,7 @@ dusk comes with system functions to log out of or to restart the window manager.
 
 | Function           | Description                            |
 |--------------------|----------------------------------------|
-| [[restart]] | Seamlessly restarts the window manager |
-| [[quit]]       | Exits the window manager               |
+| [[restart]]        | Seamlessly restarts the window manager |
+| [[quit]]           | Exits the window manager               |
 
 Back to [[Features]] > [[Functions]].
