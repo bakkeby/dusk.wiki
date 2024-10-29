@@ -18,5 +18,8 @@ Here is a list of the available guides.
    - [[How to set up scratchpads]]
    - [[How to use Xephyr for testing changes]]
 
+# Tips:
+   - [[Recommended picom configuration]]
+
 # Known Issues
    - [[Application specific issues]]
