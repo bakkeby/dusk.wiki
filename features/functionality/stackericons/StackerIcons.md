@@ -15,7 +15,7 @@ static const StackerIcon stackericons[] = {
 };
 ```
 
-In principle this should mirror the the bindings in the [STACKKEYS](Configuration#stackkeys) macro,
+In principle this should mirror the bindings in the [STACKKEYS](Configuration#stackkeys) macro,
 but hints like `INC(+1)` can be omitted if so desired.
 
 The functionality should work just fine with traditional stacker bindings, although in practice

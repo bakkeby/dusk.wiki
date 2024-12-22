@@ -191,8 +191,8 @@ Here is a list of functions relating to workspaces.
 | [[viewalloccwsonmon]] | View all workspaces assigned to the current monitor that have clients |
 | [[viewselws]] | Change the view to only show the workspace of the selected client |
 | [[viewws]] | View a workspace by left-clicking on the workspace icon on the bar |
-| [[viewwsbyindex]] | Changes the view to the the nth workspace on the current monitor |
-| [[viewwsbyname]] | Changes the view to the the workspace with a given name |
+| [[viewwsbyindex]] | Changes the view to the nth workspace on the current monitor |
+| [[viewwsbyname]] | Changes the view to the workspace with a given name |
 | [[viewwsdir]] | View the workspace on the immediate left or right of the active workspace |
 
 ## Functionality

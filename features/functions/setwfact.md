@@ -2,7 +2,7 @@
 |-----------------|-------------------------------|------------------------------------------|
 | setwfact        | float, e.g. `0.25` or `-0.25` | N/A                                      |
 
-The `setwfact` function increases or decreases the the size of the selected workspace in relation
+The `setwfact` function increases or decreases the size of the selected workspace in relation
 to other workspaces currently being viewed.
 
 More precisely it changes the [wfact](Configuration#wfact) (workspace factor) variable for the

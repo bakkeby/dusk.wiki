@@ -104,8 +104,8 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Tiled]] | [[placemouse]] | Change the tiled position of a window using the mouse |
 | [[Tiled]] | [[pushup]] | Push a client up the client stack on a workspace |
 | [[Tiled]] | [[pushdown]] | Push a client down the client stack on a workspace |
-| [[Tiled]] | [[setcfact]] | Increases or decreases the the size of the client respective to other client windows in the same area |
-| [[Tiled]] | [[setmfact]] | Increases or decreases the the size of the master area |
+| [[Tiled]] | [[setcfact]] | Increases or decreases the size of the client respective to other client windows in the same area |
+| [[Tiled]] | [[setmfact]] | Increases or decreases the size of the master area |
 | [[Tiled]] | [[stackpush]] | Push clients to specific positions in the client stack on a workspace |
 | [[Tiled]] | [[stackswap]] | Swap clients at specific positions in the client stack on a workspace |
 | [[Tiled]] | [[transfer]] | Move a client between master and stack areas while adjusting nmaster |
@@ -149,8 +149,8 @@ The output of the command can be silenced with the `--ignore-reply` flag.
 | [[Workspaces]] | [[viewalloccwsonmon]] | View all workspaces assigned to the current monitor that have clients |
 | [[Workspaces]] | [[viewselws]] | Change the view to only show the workspace of the selected client |
 | [[Workspaces]] | [[viewws]] | View a workspace by left-clicking on the workspace icon on the bar |
-| [[Workspaces]] | [[viewwsbyindex]] | Changes the view to the the nth workspace on the current monitor |
-| [[Workspaces]] | [[viewwsbyname]] | Changes the view to the the workspace with a given name |
+| [[Workspaces]] | [[viewwsbyindex]] | Changes the view to the nth workspace on the current monitor |
+| [[Workspaces]] | [[viewwsbyname]] | Changes the view to the workspace with a given name |
 | [[Workspaces]] | [[viewwsdir]] | View the workspace on the immediate left or right of the active workspace |
 | [[Xresources]] | [[xrdb]] | Reload X resources during runtime |
 

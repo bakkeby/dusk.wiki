@@ -2,7 +2,7 @@
 |-----------------|-------------------------------|------------------------------------------|
 | setmfact        | float, e.g. `0.05` or `-0.05` | `Super+h`, `Super+l`                     |
 
-The `setmfact` function increases or decreases the the size of the master area.
+The `setmfact` function increases or decreases the size of the master area.
 
 ![setmfact.gif](features/functions/setmfact.gif)
 

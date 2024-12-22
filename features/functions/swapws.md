@@ -2,7 +2,7 @@
 |-----------------|-------------------------|-------------------------------------------|
 | swapws          | client pointer          | N/A                                       |
 
-The `swapws` function is used to swap all clients on the the current workspace with all the clients
+The `swapws` function is used to swap all clients on the current workspace with all the clients
 on another workspace by holding down `Super+Shift+Ctrl` and left-clicking on the workspace icon on
 the bar.
 

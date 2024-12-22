@@ -4,7 +4,7 @@ This guide goes through the basic steps that you can take to make dusk use a sta
 
 ## General idea
 
-Add configuration that will allow dusk to replace the internal bar with the the external bar.
+Add configuration that will allow dusk to replace the internal bar with the external bar.
 
 ## Approach
 

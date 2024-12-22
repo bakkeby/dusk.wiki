@@ -20,7 +20,7 @@ individual programs with that working directory.
 
 In principle it is possible to achieve this with an independent standalone script that looks up the
 current working directory of the process associated with the currently focused window ID. The
-complication with this strategy, however, is that one can't _reliably_ identify the the process
+complication with this strategy, however, is that one can't _reliably_ identify the process
 that holds the current working directory of the program.
 
 xcwd is a program doing exactly that and in the non-presence of a WM_PID property it assumes the

@@ -152,7 +152,7 @@ This prevents the compositor from blurring the background of the transparent sys
 "class_g = 'deepin-screen-recorder'",
 ```
 
-This is program specific, but included here as the Deepin Screen Recorder was found to be practically unusable if e.g. dual kawase blur was applied to the the overlay for the selection tool.
+This is program specific, but included here as the Deepin Screen Recorder was found to be practically unusable if e.g. dual kawase blur was applied to the overlay for the selection tool.
 
 ```tcl
 "_NET_WM_OPAQUE_REGION@:c",

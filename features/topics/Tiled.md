@@ -56,9 +56,9 @@ Here is a list of functions relating to tiled windows.
 | [[placemouse]] | Change the tiled position of a window using the mouse |
 | [[pushup]] | Push a client up the client stack on a workspace |
 | [[pushdown]] | Push a client down the client stack on a workspace |
-| [[setcfact]] | Increases or decreases the the size of the client respective to other client windows in the same area |
-| [[setmfact]] | Increases or decreases the the size of the master area |
-| [[setwfact]] | Increases or decreases the the size of the workspace relative to other workspaces when viewing multiple |
+| [[setcfact]] | Increases or decreases the size of the client respective to other client windows in the same area |
+| [[setmfact]] | Increases or decreases the size of the master area |
+| [[setwfact]] | Increases or decreases the size of the workspace relative to other workspaces when viewing multiple |
 | [[stackpush]] | Push clients to specific positions in the client stack on a workspace |
 | [[stackswap]] | Swap clients at specific positions in the client stack on a workspace |
 | [[togglefloating]] | Makes clients switch between tiled and floating mode |

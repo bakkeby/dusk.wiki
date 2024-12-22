@@ -80,7 +80,7 @@ shortcuts and client rules belong together.
                                       ^^^^^^    ^^^^^^^    ^^^^^^^^^^^^   ^^^^
 ```
 
-Then follows the the actual command to be executed, which in this case is
+Then follows the actual command to be executed, which in this case is
 `kwrite --title scratchpad_w`. The title argument is application specific and allows us to set a
 unique window title for the program. We need a unique window title later on when setting up the
 client rule.

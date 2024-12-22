@@ -99,7 +99,7 @@ decksymbols(Workspace *ws, unsigned int n)
 The underlying flextile layout allows the user to change splits and arrangements on the fly.
 
 As these are ad-hoc layouts there are no predefined symbols representing them and therefore the
-symbol is generated based on the split as well as the the arrangements used.
+symbol is generated based on the split as well as the arrangements used.
 
 The characters used for the layout split and the arrangements can be changed if desired.
 

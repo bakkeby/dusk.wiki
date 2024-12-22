@@ -314,7 +314,7 @@ image) there is no guarantee that the generated colours will complement each oth
 
 It should also be noted that the wal templates above are _examples_ and may need tweaking to fit
 your personal preferences. For example using `color2` to decorate selected windows or workspaces
-may not necessarily be the the best option.
+may not necessarily be the best option.
 
 The `wal` output prints the palette that was generated.
 

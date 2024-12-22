@@ -2,7 +2,7 @@
 |-----------------|-------------------------------|------------------------------------------|
 | setcfact        | float, e.g. `0.25` or `-0.25` | `Super+Shift+h`, `Super+Shift+l`         |
 
-The `setcfact` function increases or decreases the the size of the client respective to other client
+The `setcfact` function increases or decreases the size of the client respective to other client
 windows in the same area.
 
 ![setcfact.gif](features/functions/setcfact.gif)

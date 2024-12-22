@@ -147,7 +147,7 @@ static const BarRule barrules[] = {
 
 This is one bar, for the first monitor. If you would like to have the same bar on all monitors then
 you would use -1 as the value for the monitor, except for the systray which should be either
-on a designated monitor or on the active monitor using the the value of `'A'`.
+on a designated monitor or on the active monitor using the value of `'A'`.
 
 When it comes to customising individual bar modules refer to the respective bar module page. For
 information on how to create your own bar modules refer to the [[Bar Modules]] page.
