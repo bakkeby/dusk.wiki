@@ -106,11 +106,8 @@ manager.
 If you do run a dock then you may want to change the [bar rules](Bar_Rules) to not draw a second
 bar on the monitor.
 
-While it is possible to run external bars such as polybar or lemonbar there is no special
-integration in dusk to make these work properly. If you prefer an external bar over the integrated
-one then consider looking into building your own [dwm](http://dwm.suckless.org/) from scratch using
-the [IPC](https://dwm.suckless.org/patches/ipc/) and
-[anybar](https://dwm.suckless.org/patches/anybar/) patches.
+If you prefer to use an external bar over the integrated one then have a look at the
+[[How to set up external bars]] guide.
 
 ## Systray
 

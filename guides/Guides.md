@@ -9,6 +9,7 @@ Here is a list of the available guides.
       - [[How to add new colour schemes]]
       - [[How to have a bar with rounded corners]]
       - [[How to set up pywal with dusk]]
+      - [[How to set up external bars]]
    - [[How to add extra workspaces]]
    - [[How to set up workspaces per monitor]]
    - [[How to add host specific configuration]]

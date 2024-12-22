@@ -23,9 +23,8 @@ A **w**indow **m**anager is a program that is responsible for controlling the pl
 appearance of windows within a windowing system. It can be part of a desktop environment or be used
 on its own.
 
-[dwm](https://dwm.suckless.org/) is a dynamic tiling window manager for X. Both
-[dawn](https://github.com/bakkeby/dawn/) and [dusk](https://github.com/bakkeby/dusk/) have their
-roots in dwm and all three are standalone window managers.
+[dwm](https://dwm.suckless.org/) is a dynamic tiling window manager for X and dusk is built on
+dwm.
 
 ## Desktop Environment
 
@@ -90,7 +89,7 @@ to the end user as the workspace is embedded in the _Monitor_.
 
 ## Tags
 
-In both dwm and dawn the _Monitor_ holds the set of clients and it controls the display of them
+In dwm the _Monitor_ holds the set of clients and it controls the display of them
 through the use of _tags_.
 
 A client can be displayed on one or more tags.
@@ -113,7 +112,7 @@ similar to how workspaces are presented in dusk.
 
 Within the context of this project a _View_ is the presentation of clients on a per-monitor basis.
 
-In dwm and dawn a view can be for a single tag or multiple tags.
+In dwm a view can be for a single tag or multiple tags.
 
 In dusk a view can be for a single workspace or multiple workspaces.
 
@@ -124,10 +123,8 @@ of clients being shown as well as additional status info.
 
 The bar itself is a separate window that is managed by the window manager.
 
-If you plan to use a standalone / external bar such as polybar or lemonbar then the recommendation
-is that you look into using dwm with the [IPC](https://dwm.suckless.org/patches/ipc/) patch combined
-with the [anybar](https://dwm.suckless.org/patches/anybar/) patch. There is no explicit support for
-the use of external bars in neither of dusk and dawn.
+If you plan on using a standalone / external bar such as polybar or lemonbar then dusk will allow
+for the internal bar(s) to be replaced.
 
 ## Scratchpads
 
@@ -153,6 +150,6 @@ managers and the windows they manage. These standards formulate protocols for th
 access to shared X resources. Communication occurs via X properties and client messages. The EWMH
 is a comprehensive set of protocols to implement a desktop environment.
 
-Compared to a bare 6.2 dwm both dusk and dawn have fairly comprehensive EWMH support. This allows
+Compared to a bare dwm dusk has fairly comprehensive EWMH support. This allows
 external applications like [wmctrl](https://linux.die.net/man/1/wmctrl) to perform a range of
 operations like for example moving between tags or workspaces.

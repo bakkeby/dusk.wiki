@@ -33,6 +33,7 @@ itself from dwm (and perhaps a few other tiling window managers):
 - floating windows can snap to other floating windows
 - highly configurable bar(s)
 - extensive EWMH support (which ultimately gives applications and external tools more control)
+- external bars such as polybar or lemonbar is supported (replaces internal bars)
 - feature rich scratchpads that can be assigned on demand
 - asynchronous status updates with full click support (each status block is updated individually)
 
@@ -46,8 +47,6 @@ that there are no plans to integrate for the time being:
 - manual tiling - while technically not that complicated the general workflow of dynamic tiling is
   just so much faster and ideally the end user should not have to think about where to place the
   next window. If manual tiling is your thing then perhaps refer to herbstluftwm or i3.
-- polybar - no additional support or integration for external bars such as polybar or lemonbar is
-  planned
 - dwmblocks, slstatus, xsetroot, etc. - all these status updater programs for dwm rely on setting
   the X root name to update the status which is not supported here - instead each status block /
   segment is updated individually and asynchronously from other blocks via the external dusk client
