@@ -69,7 +69,6 @@ In the following example we can see that KWrite is started along with some detai
 
 ```
 $ DISPLAY=:3 dusk
-using ipc sock path of /tmp/dusk.sock:3
 showws called for ws 1
 xrandr: Failed to get size of gamma for output default
 xrandr: Failed to get size of gamma for output default

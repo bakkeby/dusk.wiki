@@ -15,8 +15,7 @@ How to do this is entirely up to you, but one approach would be to move all arra
 separate files while keeping minor variables in config.h.
 
 This would leave the main config file at about 85 lines and nine additional files / groups;
-autostart, barrules, clientrules, colors, functionalilty, ipccommands, keybinings, layouts and
-wsrules.
+autostart, barrules, clientrules, colors, functionalilty, keybinings, layouts and wsrules.
 
 The resulting config.h might then look something like this (note the `#include` statements towards
 the end).
@@ -102,7 +101,6 @@ static const int enablegaps  = 1;    /* whether gaps are enabled by default or n
 #include "config.wsrules.h"
 #include "config.layouts.h"
 #include "config.keybindings.h"
-#include "config.ipccommands.h"
 ```
 
 In this example the `config.functionality.h` would only contain the `functionality` variable:
