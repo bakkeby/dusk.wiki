@@ -85,7 +85,7 @@ Here is a list of functionality that is related to the monitor.
 |----------------|--------------|
 | [[GreedyMonitor]] | Disables swap of workspaces between monitors |
 | [[RestrictFocusstackToMonitor]] | Option to restrict focusstack to only operate within the monitor |
-| [[SmartLayoutConvertion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
+| [[SmartLayoutConversion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
 | [[SortScreens]] | Monitors are numbered from left to right |
 
 ## Flags

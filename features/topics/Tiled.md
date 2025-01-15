@@ -77,7 +77,7 @@ Here is a list of functionality that is directly related to tiled windows.
 | [[FocusedOnTop]] | Allows focused window to stay on top of other windows |
 | [[ResizeHints]] | Respect size hints also when windows are tiled |
 | [[NoBorders]] | Show no window border when only one client is shown |
-| [[SmartLayoutConvertion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
+| [[SmartLayoutConversion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
 | [[SmartGaps]] | Enables no or increased gaps when there is only one visible window |
 | [[SmartGapsMonocle]] | Enforces no gaps in monocle layout |
 

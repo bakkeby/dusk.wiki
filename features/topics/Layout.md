@@ -192,7 +192,7 @@ Here is a list of functionality that are related to the layout.
 |-----------------|---------------|
 | [[AutoReduceNmaster]] | Automatically reduce the number of master clients if one is closed |
 | [[CenterSizeHintsClients]] | Center tiled clients subject to size hints within their tiled area |
-| [[SmartLayoutConvertion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
+| [[SmartLayoutConversion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another |
 
 ---
 

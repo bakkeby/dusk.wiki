@@ -6,7 +6,7 @@ The `layoutconvert` function converts the orientation of the layout from horizon
 vertical to horizontal.
 
 In practice this means that a tile layout can become a bottom stack layout and vice versa. This is
-specifically used by the [[SmartLayoutConvertion]] functionality to convert
+specifically used by the [[SmartLayoutConversion]] functionality to convert
 the layout when the workspace is being moved from a horizontal (landscape) monitor to a vertical
 (portrait) monitor.
 

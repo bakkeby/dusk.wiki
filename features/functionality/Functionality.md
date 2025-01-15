@@ -58,7 +58,7 @@ Here is the list of options:
 | [[SmartGapsMonocle]] | Enforces no gaps in monocle layout | [[Gaps]] |
 | [[AutoReduceNmaster]] | Automatically reduce the number of master clients if one is closed | [[Layout]] |
 | [[CenterSizeHintsClients]] | Center tiled clients subject to size hints within their tiled area | [[Layout]] |
-| [[SmartLayoutConvertion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another | [[Layout]] |
+| [[SmartLayoutConversion]] | Automatically adjust layout based on monitor orientation when moving a workspace from one monitor to another | [[Layout]] |
 | [[SortScreens]] | Monitors are numbered from left to right | [[Monitor]] |
 | [[AutoHideScratchpads]] | Automatically hide open scratchpads when moving to another workspace | [[Scratchpads]] |
 | [[RioDrawIncludeBorders]] | Indicates that the area drawn using slop includes the window borders | [[Spawn]] |

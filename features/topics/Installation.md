@@ -13,6 +13,7 @@ location for future reference as you may need to recompile them to apply configu
 ### Dependencies
 
 - base-devel
+- core/dbus
 - extra/git
 - extra/libx11
 - extra/libxcb
@@ -46,6 +47,7 @@ extra/libx11 1.6.12-1 [installed: 1.7.2-1]
 
 - build-essential
 - git
+- libdbus-1-dev
 - libx11-dev
 - libx11-xcb-dev
 - libxcb-res0-dev
