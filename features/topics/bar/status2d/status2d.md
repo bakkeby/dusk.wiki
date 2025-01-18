@@ -86,7 +86,8 @@ The main restrictions that applies are:
 Images that are loaded are scaled and cached for performance reasons.
 
 The capital **I** markup can be used as a cache buster in that it will force the image to be read
-from file again rather than retrieving the image from cache.
+from file again rather than retrieving the image from cache. This should only ever be used for
+status updates.
 
 Technically what is happening internally when this option is used is that:
    - the previous image will still be looked up from the cache based on the file path
@@ -95,6 +96,9 @@ Technically what is happening internally when this option is used is that:
    - that image will be cached
    - the **I** markup in the status string will be changed to a normal **i** to avoid repeatedly
      reading the image from file every time the bar is drawn (e.g. on focus change)
+   - as such the **I** markup should never be used in string literals as those are stored in a
+     read-only section of memory (typically part of the program data), and doing so will result
+     in a segmentation fault
 
 This can be used for status images that dynamically change over time. The use of a ramdisk in this
 situation can help avoid wear and tear on SSDs or hard drives if you are considering having a status
