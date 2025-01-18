@@ -74,8 +74,8 @@ For example:
 * "^i~/Pictures/sm.png^"
 * "^I/home/username/Pictures/cat.png^"
 
-For status updates `~/` will expand to the HOME environment variable, but in other places where
-status2d markup is used the full path to image files should be used.
+Paths starting with `~/` will expand to the HOME environment variable, but full paths can be used
+as well.
 
 Example where images are included in a status:
 ![status2d_img.png](features/topics/bar/status2d/status2d_img.png)
