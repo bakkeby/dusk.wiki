@@ -136,11 +136,17 @@ for the workspace modules in the `barrules` array (defaults to `SchemeNorm`).
 
 ## Can I still use dwmblocks?
 
-No you can't. `dwmblocks` main purpose is to update the whole status in one go via the X root name
+Yes you can. `dwmblocks` main purpose is to update the whole status in one go via the X root name
 and it achieves this by caching data for the individual blocks internally.
 
-There is nothing that reads from the X root name here hence `dwmblocks` and similar tools will have
-no effect.
+dusk will read the X root name into status 0 by default. If the status text separates blocks using
+control characters then the control character indicates which status to update next.
+
+For example the below command adds the date to status 0 and the text "seven" to status 7.
+
+```sh
+$ xsetroot -name "$(date)$(echo -e "\x07")seven"
+```
 
 Alternatively you could have a look at
 [slstatus-for-dusk](https://github.com/bakkeby/slstatus-for-dusk) which is a variant that adds
