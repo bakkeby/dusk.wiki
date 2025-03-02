@@ -1,7 +1,7 @@
 `clientmenu` is an example test script that can be used to inspect client flags during runtime.
 
 It is entirely optional and is not included in the default configuration. The script uses
-[xmenu](https://github.com/phillbush/xmenu) for presentation purposes.
+[xmenu](https://github.com/bakkeby/xmenu) for presentation purposes.
 
 Here is a demonstration holding down `Super+Alt` and right-clicking on a client window:
 

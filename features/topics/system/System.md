@@ -51,7 +51,7 @@ static const char *termcmd[]  = { NULL, "st", NULL };
 The window manager does not come with any special integration with regards to context menus like
 the [awesome](https://awesomewm.org/) window manager is known for.
 
-External context menu tools can be used, however, and [xmenu](https://github.com/phillbush/xmenu) is
+External context menu tools can be used, however, and [xmenu](https://github.com/bakkeby/xmenu) is
 one option.
 
 ![xmenu.jpg](features/topics/system/xmenu.jpg)
