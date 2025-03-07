@@ -2,7 +2,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
 
 # Tools:
    - Menus
-      - `Client context menu` - perform actions on client windows using context menu
+      - [[Client context menu]] - perform actions on client windows using context menu
       - [[Client decoration menu]] - perform actions on client windows using dmenu
       - `OTP menu` - for managing authentication tokens
       - `Bookmarks menu` - store bookmarks and open them in a browser
