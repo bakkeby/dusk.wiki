@@ -10,7 +10,7 @@ and here is the same window with the client menu active:
 
 ![terminal_menu.jpg](guides/tips/client_decoration_menu/terminal_menu.jpg)
 
-The "Toggle flags" option can be used to inspect what client flags are currently set for the window.
+The "Toggle flags" option can be used to inspect what [client flags](Flags) are currently set for the window.
 
 ![terminal_flags.jpg](guides/tips/client_decoration_menu/terminal_flags.jpg)
 
@@ -34,6 +34,14 @@ super + apostrophe
     ~/bin/client_decoration_menu.sh
 ```
 
+Example dusk keybinding:
+
+```c
+{ KeyPress, Super, XK_apostrophe, spawn, CMD("~/bin/client_decoration_menu.sh") }, // spawn client menu
+```
+
+Also see [[Client context menu]].
+
 ---
 
-Back to [[Other_scripts_and_life_hacks]].
+Back to [[Other scripts and life hacks]].
