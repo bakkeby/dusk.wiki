@@ -2,7 +2,7 @@ The client context menu offer various options for the currently focused window.
 
 The menu options are focused on client operations that can be applied through dusk, for example to close, toggling the floating state or making it fullscreen.
 
-Here is an where the context menu is active:
+Here is a screenshot where the context menu is active:
 
 ![menu.jpg](guides/tips/client_context_menu/menu.jpg)
 

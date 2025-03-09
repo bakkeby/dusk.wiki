@@ -92,6 +92,7 @@ These are:
      [floating](Floating) and is in [fake fullscreen](Fullscreen#fake-fullscreen)
    - `IndicatorFloating` - indicator highlighting that the window is [floating](Floating)
    - `IndicatorTiled` - indicator highlighting that the window is [tiled](Tiled)
+   - `IndicatorSelected` - indicator highlighting that the window is selected (focused)
 
 Refer to the above settings in [config.h](Configuration#indicator-types).
 
