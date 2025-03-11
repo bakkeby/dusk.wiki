@@ -6,7 +6,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
       - [[Client decoration menu]] - perform actions on client windows using dmenu
       - `OTP menu` - for managing authentication tokens
       - `Bookmarks menu` - store bookmarks and open them in a browser
-      - `Clipboard menu` - store arbitrary one-liner strings and copy them to clipboard
+      - [[Clipboard menu]] - store arbitrary one-liner strings and copy them to clipboard
       - `Glossary menu` - lookup that TLA you don't remember
    - `drop-it` - applies actions on files based on rules
    - `farbfeld` - the underrated image format
