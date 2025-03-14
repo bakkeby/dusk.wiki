@@ -10,7 +10,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
       - `Glossary menu` - lookup that TLA you don't remember
    - `drop-it` - applies actions on files based on rules
    - `farbfeld` - the underrated image format
-   - `encircle` - wraps the cursor around monitors
+   - [encircle](encircle) - wraps the cursor around monitors
    - `go-west` - bookmark directories in the terminal for quick access
    - `go-execute` - a shell tool for storing commands and aliases
    - `sfxml` - a simple formatter (beautifier) for collapsed XML data
