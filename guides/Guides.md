@@ -21,6 +21,7 @@ Here is a list of the available guides.
 
 # Tips:
    - [[Recommended picom configuration]]
+   - [[Other scripts and life hacks]]
 
 # Known Issues
    - [[Application specific issues]]
