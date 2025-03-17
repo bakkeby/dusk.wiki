@@ -12,7 +12,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
    - `farbfeld` - the underrated image format
    - [encircle](encircle) - wraps the cursor around monitors
    - [go-west](go-west) - bookmark directories in the terminal for quick access
-   - `go-execute` - a shell tool for storing commands and aliases
+   - [go-execute](go-execute) - a shell tool for storing commands and aliases
    - `sfxml` - a simple formatter (beautifier) for collapsed XML data
    - `sfjson` - a simple formatter (beautifier) for collapsed JSON data
 
