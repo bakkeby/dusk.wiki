@@ -8,7 +8,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
       - [[Bookmarks menu]] - store bookmarks and open them in a browser
       - [[Clipboard menu]] - store arbitrary one-liner strings and copy them to clipboard
       - `Glossary menu` - lookup that TLA you don't remember
-   - `drop-it` - applies actions on files based on rules
+   - [drop-it](drop-it) - applies actions on files based on rules
    - `farbfeld` - the underrated image format
    - [encircle](encircle) - wraps the cursor around monitors
    - [go-west](go-west) - bookmark directories in the terminal for quick access
