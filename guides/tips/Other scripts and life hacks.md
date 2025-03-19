@@ -22,7 +22,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
    - `Keyshorts` - a cheatsheet opener tool
 
 # dusk configuration
-   - master stacker \+ stacker icons \+ deck layout
+   - [master stacker \+ stacker icons \+ deck layout](Master-Stacker)
 
 # Third party tools
    - `Borg` - a comprehensive backup solution
