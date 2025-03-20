@@ -13,11 +13,10 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
    - [encircle](encircle) - wraps the cursor around monitors
    - [go-west](go-west) - bookmark directories in the terminal for quick access
    - [go-execute](go-execute) - a shell tool for storing commands and aliases
-   - `sfxml` - a simple formatter (beautifier) for collapsed XML data
-   - `sfjson` - a simple formatter (beautifier) for collapsed JSON data
+   - [sftools](sftools) - a simple formatters (beautifiers) for minified structured data
 
 # Life hacks:
-   - `Writing Jira comments in an editor`
+   - [Drafting Jira comments in a text editor](Open-Note)
    - `Personal knowledge base` - keeping track of notes
    - `Keyshorts` - a cheatsheet opener tool
 
