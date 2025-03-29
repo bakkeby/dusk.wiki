@@ -27,7 +27,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
    - [[playerctl_status.sh]] - a standalone `playerctl` based scrolling status
 
 # Third party tools
-   - `Borg` - a comprehensive backup solution
+   - [[Borg]] - a comprehensive backup solution
 
 ---
 
