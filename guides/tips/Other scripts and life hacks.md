@@ -18,13 +18,13 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
 # Life hacks:
    - [Drafting Jira comments in a text editor](Open-Note)
    - `Personal knowledge base` - keeping track of notes
-   - `Keyshorts` - a cheatsheet opener tool
 
 # dusk configuration
    - [master stacker \+ stacker icons \+ deck layout](Master-Stacker)
 
 # Proof-of-concept
    - [[playerctl_status.sh]] - a standalone `playerctl` based scrolling status
+   - [[Keyshorts]] - a cheatsheet opener tool (keyboard shortcuts)
 
 # Third party tools
    - [[Borg]] - a comprehensive backup solution
