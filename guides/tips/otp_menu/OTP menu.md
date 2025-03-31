@@ -72,5 +72,3 @@ To set this up you will need:
 ---
 
 Back to [[Other scripts and life hacks]].
-
-

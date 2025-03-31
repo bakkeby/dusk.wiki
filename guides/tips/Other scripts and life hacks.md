@@ -7,7 +7,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
       - [[OTP menu]] - for managing oath tokens
       - [[Bookmarks menu]] - store bookmarks and open them in a browser
       - [[Clipboard menu]] - store arbitrary one-liner strings and copy them to clipboard
-      - `Glossary menu` - lookup that TLA you don't remember
+      - [[Glossary menu]] - lookup that TLA you don't remember
    - [drop-it](drop-it) - applies actions on files based on rules
    - [farbfeld](farbfeld) - the underrated image format
    - [encircle](encircle) - wraps the cursor around monitors
