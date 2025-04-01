@@ -17,7 +17,7 @@ In this section I showcase some ideas, scripts, tools and life hacks that I have
 
 # Life hacks:
    - [Drafting Jira comments in a text editor](Open-Note)
-   - `Personal knowledge base` - keeping track of notes
+   - [[Personal knowledge base]] - keeping track of notes
 
 # dusk configuration
    - [master stacker \+ stacker icons \+ deck layout](Master-Stacker)
