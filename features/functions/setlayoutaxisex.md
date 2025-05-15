@@ -43,10 +43,10 @@ Arrangements:
 | `0000`     | Top to bottom         | 1      | 2       | 3       |
 | `0001`     | Left to right         | 5      | 6       | 7       |
 | `0010`     | Monocle               | 9      | 10      | 11      |
-| `0011`     | Gapplessgrid          | 13     | 14      | 15      |
-| `0100`     | Gapplessgrid (cfacts) | 17     | 18      | 19      |
-| `0101`     | Gapplessgrid alt1     | 21     | 22      | 23      |
-| `0110`     | Gapplessgrid alt2     | 25     | 26      | 27      |
+| `0011`     | Gaplessgrid           | 13     | 14      | 15      |
+| `0100`     | Gaplessgrid (cfacts)  | 17     | 18      | 19      |
+| `0101`     | Gaplessgrid alt1      | 21     | 22      | 23      |
+| `0110`     | Gaplessgrid alt2      | 25     | 26      | 27      |
 | `0111`     | Gridmode              | 29     | 30      | 31      |v
 | `1000`     | Horizgrid             | 33     | 34      | 35      |
 | `1001`     | Dwindle               | 37     | 38      | 39      |

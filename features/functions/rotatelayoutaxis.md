@@ -67,10 +67,10 @@ The possible arrangements are:
 | Top to bottom         | Clients arrange vertically                                                            |
 | Left to right         | Clients arrange horizontally                                                          |
 | Monocle               | Clients arrange in deck / monocle mode                                                |
-| Gapplessgrid          | Clients arrange in a gappless grid (original formula)                                 |
-| Gapplessgrid (cfacts) | Clients arrange in a gappless grid that takes cfacts into account                     |
-| Gapplessgrid alt1     | Clients arrange in a gappless grid (alt. 1, fills rows first, cfacts for rows)        |
-| Gapplessgrid alt2     | Clients arrange in a gappless grid (alt. 2, fills columns first, cfacts for columns)  |
+| Gaplessgrid           | Clients arrange in a gapless grid (original formula)                                  |
+| Gaplessgrid (cfacts)  | Clients arrange in a gapless grid that takes cfacts into account                      |
+| Gaplessgrid alt1      | Clients arrange in a gapless grid (alt. 1, fills rows first, cfacts for rows)         |
+| Gaplessgrid alt2      | Clients arrange in a gapless grid (alt. 2, fills columns first, cfacts for columns)   |
 | Gridmode              | Clients arrange in a grid                                                             |
 | Horizgrid             | Clients arrange in a horizontal grid                                                  |
 | Dwindle               | Clients arrange in fibonacci dwindle mode                                             |

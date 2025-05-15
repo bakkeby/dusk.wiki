@@ -68,7 +68,7 @@ window take up the entirety of the screen when it first opens.
 Each area of a layout is arranged independently from other areas.
 
 In a traditional tile layout for example clients are tiled top to bottom in the master area as well
-as in the stack area. Should you want it there is nothing stopping you from having a gappless grid
+as in the stack area. Should you want it there is nothing stopping you from having a gapless grid
 arrangement in the master area and a fibonacci arrangement in the stack area.
 
 The possible arrangements are:
@@ -78,10 +78,10 @@ The possible arrangements are:
 | TOP_TO_BOTTOM         | Clients arrange vertically (like rows)                                                |
 | LEFT_TO_RIGHT         | Clients arrange horizontally (like columns)                                           |
 | MONOCLE               | Clients arrange in deck / monocle mode                                                |
-| GAPPLESSGRID          | Clients arrange in a gappless grid (original formula)                                 |
-| GAPPLESSGRID_CFACTS   | Clients arrange in a gappless grid that takes cfacts into account                     |
-| GAPPLESSGRID_ALT1     | Clients arrange in a gappless grid (alt. 1, fills rows first, cfacts for rows)        |
-| GAPPLESSGRID_ALT2     | Clients arrange in a gappless grid (alt. 2, fills columns first, cfacts for columns)  |
+| GAPLESSGRID           | Clients arrange in a gapless grid (original formula)                                  |
+| GAPLESSGRID_CFACTS    | Clients arrange in a gapless grid that takes cfacts into account                      |
+| GAPLESSGRID_ALT1      | Clients arrange in a gapless grid (alt. 1, fills rows first, cfacts for rows)         |
+| GAPLESSGRID_ALT2      | Clients arrange in a gapless grid (alt. 2, fills columns first, cfacts for columns)   |
 | GRIDMODE              | Clients arrange in a grid                                                             |
 | HORIZGRID             | Clients arrange in a horizontal grid                                                  |
 | DWINDLE               | Clients arrange in fibonacci dwindle mode                                             |
@@ -112,10 +112,10 @@ static const Layout layouts[] = {
 	{ "[D]",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, MONOCLE, 0, NULL }, "deck" },
 	{ "TTT",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL }, "bstack" },
 	{ "===",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL }, "bstackhoriz" },
-	{ "==#",      flextile,         { -1, -1, SPLIT_HORIZONTAL, TOP_TO_BOTTOM, GAPPLESSGRID_CFACTS, 0, NULL }, "bstackgrid" },
+	{ "==#",      flextile,         { -1, -1, SPLIT_HORIZONTAL, TOP_TO_BOTTOM, GAPLESSGRID_CFACTS, 0, NULL }, "bstackgrid" },
 	{ "|M|",      flextile,         { -1, -1, SPLIT_CENTERED_VERTICAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, TOP_TO_BOTTOM, NULL }, "centeredmaster" },
 	{ "-M-",      flextile,         { -1, -1, SPLIT_CENTERED_HORIZONTAL, TOP_TO_BOTTOM, LEFT_TO_RIGHT, LEFT_TO_RIGHT, NULL }, "centeredmaster horiz" },
-	{ ":::",      flextile,         { -1, -1, NO_SPLIT, GAPPLESSGRID_CFACTS, GAPPLESSGRID_CFACTS, 0, NULL }, "gappless grid" },
+	{ ":::",      flextile,         { -1, -1, NO_SPLIT, GAPLESSGRID_CFACTS, GAPLESSGRID_CFACTS, 0, NULL }, "gapless grid" },
 	{ "[\\]",     flextile,         { -1, -1, NO_SPLIT, DWINDLE_CFACTS, DWINDLE_CFACTS, 0, NULL }, "fibonacci dwindle" },
 	{ "(@)",      flextile,         { -1, -1, NO_SPLIT, SPIRAL_CFACTS, SPIRAL_CFACTS, 0, NULL }, "fibonacci spiral" },
 	{ "[T]",      flextile,         { -1, -1, SPLIT_VERTICAL, LEFT_TO_RIGHT, TATAMI_CFACTS, 0, NULL }, "tatami mats" },
