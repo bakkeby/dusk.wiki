@@ -76,8 +76,11 @@ The possible arrangements are:
 | Arrangement           | Description                                                                           |
 |-----------------------|---------------------------------------------------------------------------------------|
 | TOP_TO_BOTTOM         | Clients arrange vertically (like rows)                                                |
+| TOP_TO_BOTTOM_AR      | Clients arrange vertically based on their aspect ratio                                |
 | LEFT_TO_RIGHT         | Clients arrange horizontally (like columns)                                           |
+| LEFT_TO_RIGHT_AR      | Clients arrange horizontally based on their aspect ratio                              |
 | MONOCLE               | Clients arrange in deck / monocle mode                                                |
+| ASPECTGRID            | Clients arrange in a grid based on their aspect ratio                                 |
 | GAPLESSGRID           | Clients arrange in a gapless grid (original formula)                                  |
 | GAPLESSGRID_CFACTS    | Clients arrange in a gapless grid that takes cfacts into account                      |
 | GAPLESSGRID_ALT1      | Clients arrange in a gapless grid (alt. 1, fills rows first, cfacts for rows)         |
