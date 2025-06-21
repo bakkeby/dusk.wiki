@@ -87,6 +87,7 @@ Here is a list of functionality that are related to the bar itself or individual
 | [[BarActiveGroupBorderColor]] | Use border color of the active window group for the bar |
 | [[BarMasterGroupBorderColor]] | Use border color of the master window group for the bar |
 | [[BarBorder]] | Draw a border around the bar |
+| [[BarBorderColBg]] | Makes the bar border have the same colour as the bar background |
 | [[BarPadding]] | Enables bar padding (adds space between the monitor edge and bar) |
 | [[CenteredWindowName]] | Center the window name in the bar |
 | [[ColorEmoji]] | Enables color emoji support (removes Xft workaround) |

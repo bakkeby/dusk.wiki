@@ -37,6 +37,7 @@ Here is the list of options:
 | [[BarActiveGroupBorderColor]] | Use border color of the active window group for the bar | [[Bar]] |
 | [[BarMasterGroupBorderColor]] | Use border color of the master window group for the bar | [[Bar]] |
 | [[BarBorder]] | Draw a border around the bar | [[Bar]] |
+| [[BarBorderColBg]] | Makes the bar border have the same colour as the bar background | [[Bar]] |
 | [[BarPadding]] | Enables bar padding (adds space between the monitor edge and bar) | [[Bar]] |
 | [[CenteredWindowName]] | Center the window name in the bar | [[Bar]] |
 | [[ColorEmoji]] | Enables color emoji support (removes Xft workaround) | [[Bar]] |
