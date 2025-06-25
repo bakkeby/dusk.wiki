@@ -118,10 +118,11 @@ static const ResourcePref resources[] = {
 };
 ```
 
-Each resource preference consists of three fields; the name of the resource string to be looked up,
-the type of value it is (one of `STRING`, `INTEGER` or `FLOAT`), and a reference to the variable
-that is to take the value as defined by the X resource string. The destination variable must also
-not be a constant.
+Each resource preference consists of up to four fields; the name of the resource string to be looked
+up, the type of value it is (one of `STRING`, `INTEGER` or `FLOAT`), and a reference to the variable
+that is to take the value as defined by the X resource string. For strings a fourth argument can be
+passed if the destination array has a specific size. The destination variable must also not be a
+constant.
 
 As an example to allow the master stack factor (`mfact`) to be controlled using X resources the
 `const` indicator for the variable would have to be removed.

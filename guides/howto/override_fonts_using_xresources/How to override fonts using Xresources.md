@@ -35,10 +35,10 @@ After that we add resource hooks for those placeholder variables in the `resourc
 /* Xresources preferences to load at startup. */
 static const ResourcePref resources[] = {
 	...
-	{ "dusk.font1", STRING, &font1 },
-	{ "dusk.font2", STRING, &font2 },
-	{ "dusk.font3", STRING, &font3 },
-	{ "dusk.font4", STRING, &font4 },
+	{ "dusk.font1", STRING, &font1, sizeof(font1) },
+	{ "dusk.font2", STRING, &font2, sizeof(font2) },
+	{ "dusk.font3", STRING, &font3, sizeof(font3) },
+	{ "dusk.font4", STRING, &font4, sizeof(font4) },
 };
 ```
 Now we should be able to add our resource overrides in our .Xresources file. For example:
