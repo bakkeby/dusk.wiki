@@ -5,9 +5,9 @@ considered by many to be the ultimate way to control windows using keyboard shor
 
 The main difference between the dwm patch and the implementation in dusk is that in dwm both
 floating and tiled clients are selected based on the client stack index, whereas in dusk client
-selection is restricted to tiled clients only.
+selection can be specified according to requirements.
 
-Client selection is also restricted to the current workspace.
+Client selection is restricted to the current workspace.
 
 The keybindings are defined in the `STACKKEYS` macro as the same keys are used with different
 modifiers to access different functionality.
@@ -38,15 +38,14 @@ Here is an explanation for the values passed to functions.
 | `-1`           | The last client in the stack                                           |
 | `LASTTILED`    | The last client in the stack                                           |
 
-`1`, `2` and `3` above refers to the nth tiled client, starting from 1. Note that the stacker
-patch for dwm used stack index and started from 0.
+`1`, `2` and `3` above refers to the nth client, starting from 1. The nth client can be floating.
+Note that the stacker patch for dwm used stack index and started from 0.
 
-The nth client will also _reduce_ if there are less tiled clients than the desired number.
-E.g. if there are only 2 tiled clients then focusing on `3` will change focus to the last tiled
-client (`2`).
+The nth client will also _reduce_ if there are less clients than the desired number.
+E.g. if there are only 2 clients then focusing on `3` will change focus to the last client (`2`).
 
-`-1` refers to the last tiled client in the stack. `LASTTILED` can be used as well to make things
-more readable.
+`-1` refers to the last client in the stack. `LASTTILED` is an alias can be used as well to make
+things more readable.
 
 `PREVSEL` refers to the previously selected client _on the current workspace_.
 
@@ -67,9 +66,9 @@ Here is a breakdown of the three functions.
 
 | Function                 | Description                                                  |
 |--------------------------|--------------------------------------------------------------|
-| [[stackfocus]] | Focus on the nth client                                      |
-| [[stackpush]]   | Move the current client above the nth position in the stack  |
-| [[stackswap]]   | Swap the current client with the nth client (like zoomswap)  |
+| [[stackfocus]]           | Focus on the nth client                                      |
+| [[stackpush]]            | Move the current client above the nth position in the stack  |
+| [[stackswap]]            | Swap the current client with the nth client (like zoomswap)  |
 
 More details are to be found on the individual function pages.
 
@@ -104,6 +103,7 @@ Consider the following argument additions.
 |----------------|------------------------------------------------------------------------|
 | `MASTER(n)`    | The nth client in the master area                                      |
 | `STACK(n)`     | The nth client in the stack area                                       |
+| `TILE(n)`      | The nth tiled client (regardless of stack area)                        |
 
 
 The keybindings in the above example may look off because they are for a keyboard layout
