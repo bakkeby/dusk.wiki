@@ -142,6 +142,7 @@ Here is a list of flags that are related to window swallowing.
 |--------|---------------|
 | [[NoSwallow]] | Indicates that the client should never swallow a terminal window |
 | [[SwallowRetainSize]] | Allow swallowed windows to retain their own size |
+| [[Swallowed]] | Used internally to highlight that a client has been swallowed by another |
 | [[SwallowNoInheritFullScreen]] | Prevents the client from inheriting the fullscreen property when swallowed / unswallowed |
 | [[Terminal]] | Indicates that the client is a terminal, used by swallow |
 

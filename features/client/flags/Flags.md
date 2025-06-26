@@ -88,6 +88,7 @@ These are generally not intended to be manually set via client rules or otherwis
 | [[Locked]] | Restrict movement of client windows in certain situations | [[Fullscreen]] |
 | [[RestoreFakeFullScreen]] | Internal flag that indicates that fake fullscreen should be restored when exiting actual fullscreen | [[Fullscreen]] |
 | [[Marked]] | Indicates that the client has been marked for group action | [[Marking]] |
+| [[Swallowed]] | Indicates that the client window has been swallowed by another client | [[Swallow]] |
 | [[Invisible]] | By default all clients are visible, used by scratchpads to hide clients | [[Scratchpads]] |
 | [[Ruled]] | Indicates whether client was subject to client rules (used internally to determine default behaviour) | [[System]] |
 
