@@ -25,7 +25,7 @@ Here is a list of functionalities that are specific to mouse actions:
 |-----------------|---------------|----------------|
 | [[AllowNoModifierButtons]] | Allow some window operations, like move and resize, to work without having to hold down a modifier key | [[Window]] |
 | [[BanishMouseCursor]] | Like xban, hides mouse cursor when using the keyboard | [[System]] |
-| [[BanishMouseCursorToCorner]] | Like xbanish, hides mouse cursor when using the keyboard | [[System]] |
+| [[BanishMouseCursorToCorner]] | On banish move the mouse cursor to one of the corners of the focused window | [[System]] |
 | [[FocusFollowMouse]] | Focus reverts to window beneath the mouse cursor rather than the most recently focused window | [[Focus]] |
 | [[FocusOnClick]] | Disables sloppy focus and requires mouse click to change focus between windows | [[Focus]] |
 | [[RioDrawIncludeBorders]] | Indicates that the area drawn using slop includes the window borders | [[Spawn]] |

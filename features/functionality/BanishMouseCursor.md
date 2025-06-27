@@ -32,8 +32,7 @@ Disclaimer: It should be noted that while the cursor graphics can be hidden it i
 remove the cursor completely. As such things that react to the presence of a mouse cursor will still
 do so; one example being browsers and tool tips that may show up under the mouse cursor when
 scrolling on a web page. It is possible to work around this by artificially moving the mouse cursor
-to one of the corners of the screen when hidden. Unfortunately this will introduce other issues.
-Refer to the [[BanishMouseCursorToCorner]] functionality for more details
-on that.
+to one of the corners of the focused window when hidden.
+Refer to the [[BanishMouseCursorToCorner]] functionality for more details on that.
 
 Back to [[Functionality]].

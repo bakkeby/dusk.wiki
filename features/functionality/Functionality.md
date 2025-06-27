@@ -76,7 +76,7 @@ Here is the list of options:
 | [[GreedyMonitor]] | Disables swap of workspaces between monitors | [[Workspaces]] |
 | [[Xresources]] | Add support for changing colours via Xresources | [[Xresources]] |
 | [[BanishMouseCursor]] | Like xban, hides mouse cursor when using the keyboard | [[System]] |
-| [[BanishMouseCursorToCorner]] | Like xbanish, hides mouse cursor when using the keyboard | [[System]] |
+| [[BanishMouseCursorToCorner]] | On banish move the mouse cursor to one of the corners of the focused window | [[System]] |
 | [[Debug]] | Enables additional debug output | [[System]] |
 
 Back to [[Features]].
