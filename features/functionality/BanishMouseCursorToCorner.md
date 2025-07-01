@@ -8,7 +8,7 @@ This gives behaviour similar to what [xbanish](https://github.com/jcs/xbanish) a
 If there are no windows on the current workspace then the mouse cursor will be moved to the top
 right corner of the current monitor.
 
-The functionality will prioritise corners in the following order: SW, NW, SE, NE
+The functionality will prioritise corners in the following order: NE, NW, SE, SW
 
 If the corner being checked is overlapped by a floating window then the next corner will be checked.
 If all four corners of the window are overlapped by other windows then the mouse cursor will not
