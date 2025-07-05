@@ -11,6 +11,9 @@ as well such as the indicators, layout symbols and workspace icons.
 | **^b#55CDFC^** | Set background colour, only applies to text                                     |
 | **^f\<px\>^**  | Move the X drawing cursor forward by \<px\> pixels. Note that you have to move the cursor forward enough to display your drawing (by the width of your drawing) as otherwise it may be overwritten by text. |
 | **^fp^**       | Move the X drawing cursor forward by left padding (`lpad`) amount of pixels     |
+| **^fx^**       | Move the X drawing cursor back to the start of the text (current position is saved) |
+| **^fs^**       | Saves the current X drawing cursor position                                     |
+| **^fr^**       | Retores the saved X drawing cursor position (current position is saved)         |
 | **^i\<filepath\>^** | Draw an image in the bar by specifying the path to a file (will be cached) |
 | **^I\<filepath\>^** | Draw an image in the bar by specifying the path to a file (cache buster)   |
 | **^d^**        | Reset colours back to default                                                   |
@@ -28,7 +31,8 @@ When drawing rectangles the characters of "w" and "h" can be used in place of nu
 upper boundaries. This can be useful for when the size is not known up front.
 * if the `x` value is "w" then it means start drawing at the far right of the available space
 * similarly if the `y` value is "h" then start drawing at the bottom of the available space
-* if the `w` value is "w" then the width is the maximum available space and
+* if the `w` value is "w" then the width is the maximum available space
+* if the `w` value is "d" then the width is the distance between the current and saved position (delta) and
 * if the `h` value is "h" then the height is the maximum available space
 
 When drawing rectangles negative values can be used to start drawing from the opposite side or to
