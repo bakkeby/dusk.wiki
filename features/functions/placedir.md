@@ -6,13 +6,16 @@ The `placedir` function allows clients to swap places in a directional manner by
 best suitable candidate based on the position and size of all visible windows.
 
 This may be desirable for grid layouts or the fibonacci spiral / dwindle layouts rather than simply
-move clients up and down the stack.
+moving clients up and down the stack.
 
 ![placedir.gif](https://github.com/bakkeby/patches/wiki/dwm/placedir/placedir.gif)
 
 ## Features
 * move a client in any direction (up, down, left, right)
-* wraps around within the same monitor (as opposed to moving a window to an adjacent monitor)
+* swaps places with the target client in the given direction
+* works across workspaces (when more than one workspace is viewed at the same time)
+* will be independently moved to an empty workspace in the given direction
+* wraps around across monitors (as opposed to being isolated to a single monitor)
 * restricted to tiled windows only
 
 External commands:

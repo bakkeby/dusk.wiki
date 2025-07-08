@@ -12,9 +12,11 @@ focusing on clients up and down the stack.
 
 ## Features
 * focus on the next client in any direction (up, down, left, right)
-* focus wraps around within the same monitor (as opposed to focus drifting to an adjacent monitor)
-* supports focusing on stacked clients (e.g. deck layout)
+* focus wraps around across monitors (as opposed to being isolated to a single monitor)
 * focus restricted to floating or tiled windows only (depending on the state of the currently focused client)
+* works across workspaces (when more than one workspace is viewed at the same time)
+* does not support focusing on stacked clients that are not visible (e.g. deck layout)
+* restricted to visible windows only
 
 This is accessible through `Super+<arrow>` directional keys.
 
