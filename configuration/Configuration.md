@@ -1,10 +1,13 @@
-This section outlines the various configuration options in `config.h`, what they do and what to
-refer to.
+This page outlines the compile-time configuration options located in in `config.h`, what
+they do and what to refer to.
+
+For runtime configuration, as in configuration changes that you can make without having to
+recompile dusk refer to the [[Configuration]] page instead.
 
 ### borderpx
 
 ```c
-static const unsigned int borderpx = 5;  /* border pixel of windows */
+static unsigned int borderpx = 5;  /* border pixel of windows */
 ```
 
 The border pixel determines the size of the coloured border around client windows. This will also
@@ -15,7 +18,7 @@ Also refer to the [[setborderpx]] function.
 ### snap
 
 ```c
-static const unsigned int snap = 32;  /* snap pixel */
+static unsigned int snap = 32;  /* snap pixel */
 ```
 
 The `snap` value determines how far (in pixels) the mouse cursor have to move when moving or resizing
@@ -30,10 +33,10 @@ Refer to the [[movemouse]] and [[resizemouse]] functions.
 ### gap sizes
 
 ```c
-static const unsigned int gappih = 5;  /* horiz inner gap between windows */
-static const unsigned int gappiv = 5;  /* vert inner gap between windows */
-static const unsigned int gappoh = 5;  /* horiz outer gap between windows and screen edge */
-static const unsigned int gappov = 5;  /* vert outer gap between windows and screen edge */
+static unsigned int gappih = 5;  /* horiz inner gap between windows */
+static unsigned int gappiv = 5;  /* vert inner gap between windows */
+static unsigned int gappoh = 5;  /* horiz outer gap between windows and screen edge */
+static unsigned int gappov = 5;  /* vert outer gap between windows and screen edge */
 ```
 The gap values determine the default inner and outer horizontal and vertical gap sizes.
 
@@ -42,7 +45,7 @@ Refer to the [[Gaps]] topic.
 ### smartgaps_fact
 
 ```c
-static const unsigned int smartgaps_fact = 0;  /* smartgaps factor when there is only one client; 0 = no gaps, 3 = 3x outer gaps */
+static unsigned int smartgaps_fact = 0;  /* smartgaps factor when there is only one client; 0 = no gaps, 3 = 3x outer gaps */
 ```
 
 The `smartgaps_fact` value either removes or exaggerates gaps when there is only a single client
@@ -63,7 +66,7 @@ Refer to [[Attach]] and the [[setattachdefault]] function.
 ### initshowbar
 
 ```c
-static const int initshowbar = 1;  /* 0 means no bar */
+static int initshowbar = 1;  /* 0 means no bar */
 ```
 
 The `initshowbar` configuration item controls whether or not the bars are shown when the window
@@ -74,7 +77,7 @@ Refer to the [[showbar]] and [[hidebar]] functions.
 ### bar_height
 
 ```c
-static const int bar_height = 0;  /* 0 means derive from font, >= 1 explicit height */
+static int bar_height = 0;  /* 0 means derive from font, >= 1 explicit height */
 ```
 
 By default the height of the bar is derived based on the [font](#fonts) size.
@@ -87,8 +90,8 @@ precedence over the value set here.
 ### bar padding (outer)
 
 ```c
-static const int vertpad = 5;  /* vertical (outer) padding of bar */
-static const int sidepad = 5;  /* horizontal (outer) padding of bar */
+static int vertpad = 5;  /* vertical (outer) padding of bar */
+static int sidepad = 5;  /* horizontal (outer) padding of bar */
 ```
 
 The `vertpad` and `sidepad` settings add vertical and horizontal padding between the bar and the
@@ -97,8 +100,8 @@ edge of the monitor if the [[BarPadding]] functionality is enabled.
 ### icon size
 
 ```c
-static const int iconsize    = 16;  /* icon size */
-static const int iconspacing = 5;   /* space between icon and title */
+static int iconsize    = 16;  /* icon size */
+static int iconspacing = 5;   /* space between icon and title */
 ```
 
 These define the window title icon size and the distance between the icon and the window title text.
@@ -106,6 +109,15 @@ These define the window title icon size and the distance between the icon and th
 Not all applications provide an icon.
 
 Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
+
+### pfact
+
+```c
+static float pfact = 0.25;  /* size of workspace previews relative to monitor size */
+```
+
+The `pfact` (preview factor) value controls the size of the workspace preview, relative to the
+monitor size, when the [[WorkspacePreview]] functionality is enabled.
 
 ### floatpos default grid size
 
@@ -120,8 +132,8 @@ The `floatposgrid_x` and `floatposgrid_y` controls the default grid size when us
 ### bar padding (inner)
 
 ```c
-static const int horizpadbar = 2;  /* horizontal (inner) padding for statusbar (increases lrpad) */
-static const int vertpadbar  = 0;  /* vertical (inner) padding for statusbar (increases bh, overridden by bar_height) */
+static int horizpadbar = 2;  /* horizontal (inner) padding for statusbar (increases lrpad) */
+static int vertpadbar  = 0;  /* vertical (inner) padding for statusbar (increases bh, overridden by bar_height) */
 ```
 
 When text is drawn on the bar there is some blank space that is added on the left of the text and
@@ -164,7 +176,7 @@ the [[rioresize]] function.
 ### systrayspacing
 
 ```c
-static const unsigned int systrayspacing = 2;   /* systray spacing */
+static unsigned int systrayspacing = 2;   /* systray spacing */
 ```
 
 The `systrayspacing` setting controls the spacing between icons in the systray.
@@ -183,7 +195,7 @@ from tiled to floating using the [[togglefloating]] function.
 ### defaultopacity
 
 ```c
-static const double defaultopacity = 0;   /* client default opacity, e.g. 0.75. 0 means don't apply opacity */
+static double defaultopacity = 0;   /* client default opacity, e.g. 0.75. 0 means don't apply opacity */
 ```
 
 The `defaultopacity` config controls the default opacity for new windows by setting the
@@ -196,7 +208,7 @@ Refer to the [[changeopacity]] function.
 ### moveopacity
 
 ```c
-static const double moveopacity = 0;   /* client opacity when being moved, 0 means don't apply opacity */
+static double moveopacity = 0;   /* client opacity when being moved, 0 means don't apply opacity */
 ```
 
 The `moveopacity` config can be used to change the transparency level of a window while it is being
@@ -207,7 +219,7 @@ Refer to the [[movemouse]] function.
 ### resizeopacity
 
 ```c
-static const double resizeopacity = 0;   /* client opacity when being resized, 0 means don't apply opacity */
+static double resizeopacity = 0;   /* client opacity when being resized, 0 means don't apply opacity */
 ```
 
 The `resizeopacity` config can be used to change the transparency level of a window while it is
@@ -218,7 +230,7 @@ Refer to the [[resizemouse]] function.
 ### placeopacity
 
 ```c
-static const double placeopacity = 0;   /* client opacity when being placed, 0 means don't apply opacity */
+static double placeopacity = 0;   /* client opacity when being placed, 0 means don't apply opacity */
 ```
 
 The `placeopacity` config can be used to change the transparency level of a window while it is
@@ -286,7 +298,6 @@ static char *vacant_workspace_label_format = "%s";           /* format of an emp
 static int lowercase_workspace_labels = 1;                   /* whether to change workspace labels to lower case */
 static int prefer_window_icons_over_workspace_labels = 0;    /* whether to use window icons instead of labels if present */
 static int swap_occupied_workspace_label_format_strings = 0; /* 0 gives "icon: label", 1 gives "label: icon" */
-
 ```
 
 These settings influence how workspace labels are presented.
@@ -303,7 +314,7 @@ Refer to the [[WorkspaceLabels]] functionality page for more details.
  *
  * Non-pinned workspaces are always redistributed among the remaining monitors.
  */
-static const int workspaces_per_mon = 0;
+static int workspaces_per_mon = 0;
 ```
 
 This configuration option controls how pinned workspaces are handled when the monitor they are on
@@ -357,6 +368,7 @@ A weight of 0 means above means that hidden and floating windows will not be dra
 master and stack window titles.
 
 The `flexwintitle_separator` value controls the amount of space between window titles in the bar.
+Note that this separator is only used if powerline separators is not used between window titles.
 
 Refer to the [flexwintitle](FlexWinTitle_Module) page for more details.
 
@@ -477,14 +489,14 @@ corresponding enum in dusk.c. Start by searching for "SchemeNorm". There is also
 ```c
 /* List of programs to start automatically during startup only. Note that these will not be
  * executed again when doing a restart. */
-static const char *const autostart[] = {
+static const char *autostart[] = {
 //	"st", NULL,
 	NULL /* terminate */
 };
 
 /* List of programs to start automatically during a restart only. These should usually be short
  * scripts that perform specific operations, e.g. changing a wallpaper. */
-static const char *const autorestart[] = {
+static const char *autorestart[] = {
 	NULL /* terminate */
 };
 ```
@@ -498,7 +510,7 @@ Refer to the [[autostart]] feature.
 ### clientrules
 
 ```c
-static const Rule clientrules[] = {
+static Rule clientrules[] = {
 	...
 	{ .class = "Xephyr", .flags = NoSwallow|Floating|Centered },
 	{ .title = "Event Tester", .flags = NoSwallow },
@@ -513,7 +525,7 @@ Refer to the [[Client Rules]] page.
 ### bars
 
 ```c
-static const BarDef bars[] = {
+static BarDef bars[] = {
 	/* monitor idx  vert   x     y      w     h     name  */
 	{  0,      0,   0,    "0%    0%     100% -1h ", "Primary top" },
 	{  0,      1,   0,    "0%    100%   100% -1h ", "Primary bottom" },
@@ -532,7 +544,7 @@ Refer to the [[Bar]] topic and the [[Bar Placement]] page.
 ### barrules
 
 ```c
-static const BarRule barrules[] = {
+static BarRule barrules[] = {
 	/* monitor  bar    scheme   lpad rpad value  alignment        sizefunc         drawfunc         clickfunc         hoverfunc         name */
 	{ -1,       0,     0,       0,   5,   0,     BAR_ALIGN_LEFT,  size_workspaces, draw_workspaces, click_workspaces, hover_workspaces, "workspaces" },
 	{ 'A',      0,     0,       5,   5,   0,     BAR_ALIGN_RIGHT, size_systray,    draw_systray,    click_systray,    NULL,             "systray" },
@@ -548,7 +560,7 @@ Refer to the [[Bar]] topic and the [[Bar Rules]] page.
 ### wsrules
 
 ```c
-static const WorkspaceRule wsrules[] = {
+static WorkspaceRule wsrules[] = {
 	/*                                                                     ------------------------------- schemes ------------------------------- ------ icons ------
 	   name,  monitor,  pinned,  layout,  mfact,  nmaster,  nstack,  gaps, default,          visible,          selected,         occupied,         def,   vac,  occ,  */
 	{  "1",   -1,       0,       0,       -1,    -1,       -1,      -1,    SchemeWsNorm,     SchemeWsVisible,  SchemeWsSel,      SchemeWsOcc,      "1",   "",   "[1]", },
@@ -567,7 +579,7 @@ Refer to the [[Workspaces]] topic for more details.
 ### mfact
 
 ```c
-static const float mfact = 0.50;  /* factor of master area size [0.05..0.95] */
+static float mfact = 0.50;  /* factor of master area size [0.05..0.95] */
 ```
 
 The `mfact` (master area factor) value controls the size of the master area compared to the stack
@@ -604,7 +616,7 @@ Refer to the [[setwfact]] and [[dragwfact]] functions.
 ### nmaster
 
 ```c
-static const int nmaster = 1;  /* number of clients in master area */
+static int nmaster = 1;  /* number of clients in master area */
 ```
 
 The `nmaster` (number of master) value determines the number of clients that are to be placed in the
@@ -617,7 +629,7 @@ Refer to the [[incnmaster]] function.
 ### nstack
 
 ```c
-static const int nstack = 0;  /* number of clients in primary stack area */
+static int nstack = 0;  /* number of clients in primary stack area */
 ```
 
 The `nstack` (number of stack) value determines the number of clients in the primary stack area
@@ -630,7 +642,7 @@ Refer to the [[incnstack]] function.
 ### enablegaps
 
 ```c
-static const int enablegaps = 1;  /* whether gaps are enabled by default or not */
+static int enablegaps = 1;  /* whether gaps are enabled by default or not */
 ```
 
 The `enablegaps` value determines whether gaps between tiled windows are shown or not.
@@ -643,7 +655,7 @@ Refer to the [[Gaps]] topic and the [[togglegaps]] function.
 
 ```c
 /* layout(s) */
-static const Layout layouts[] = {
+static Layout layouts[] = {
 	/* symbol     arrange function, { nmaster, nstack, layout, master axis, stack axis, secondary stack axis, symbol func }, name */
 	{ "[]=",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, TOP_TO_BOTTOM, 0, NULL }, "tile" },
 	{ "|||",      flextile,         { -1, -1, NO_SPLIT, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL }, "columns" },
@@ -787,7 +799,7 @@ Refer to the [[stacker]] page for more details.
 
 ```c
 /* This relates to the StackerIcons functionality and should mirror the STACKKEYS list above. */
-static const StackerIcon stackericons[] = {
+static StackerIcon stackericons[] = {
 	{ "[j] ", {.i = INC(+1) } },
 	{ "[k] ", {.i = INC(-1) } },
 	{ "[s] ", {.i = PREVSEL } },
@@ -830,7 +842,7 @@ manager.
 E.g. instead of using variables and spawning programs like this:
 
 ```c
-static const char *mycmd[] = {"/path/to/mycmd.sh", "-c", "34", NULL };
+static char *mycmd[] = {"/path/to/mycmd.sh", "-c", "34", NULL };
 ...
     { KeyPress,   MODKEY,   XK_m,   spawn,   {.v = mycmd } }, // spawn spawn mycmd
 ```
@@ -937,60 +949,3 @@ The `buttons` settings is used by the internal key handler to bind mouse button 
 [function](Functions) calls.
 
 Refer to the [[Button Bindings]] page for more details.
-
-## Refresh rates
-
-When using the mouse to perform certain operations like moving windows around, resizing windows or
-changing the master/stack factor then the refresh rate is by default set to 60 frames per second.
-
-In practice this means that the window manager will only pick up mouse cursor movement
-notifications at that interval. The number 60 is chosen as good middle ground between smooth
-operation and that it will still perform well on a low spec computer.
-
-By default end users are not expected to change the refresh rate values, but users with a performant
-machine and monitors with higher refresh rates may want to increase the refresh rate to e.g. 120Hz.
-
-In general setting a higher refresh rate will make certain operations feel more smooth.
-
-The main risk is that if the handling of a mouse movement notification takes _longer_ than the
-interval at which the window manager picks them up then the window manager may start to lag behind
-with an increasing backlog of notifications to pick up.
-
-In dusk it is possible to specify (override) the default refresh rate by adding a macro in the
-config file:
-
-```c
-#define GLOBAL_HZ 120
-```
-
-This will, as the name suggests, change the refresh rate of all mouse operations globally.
-
-Some mouse operations may be heavier computation wise and result in lag when setting a higher
-refresh rate. As such it is possible to specify the refresh rate on a per function basis so that
-they can be tuned individually.
-
-```c
-#define DRAGCFACT_HZ 60
-#define DRAGFACT_HZ 40
-#define DRAGMFACT_HZ 40
-#define DRAGWFACT_HZ 60
-#define MOVEMOUSE_HZ 60
-#define PLACEMOUSE_HZ 60
-#define RESIZEMOUSE_HZ 60
-#define SWALLOWMOUSE_HZ 60
-#define MARKMOUSE_HZ 60
-```
-
-For reference the above are used in the following places:
-
-```
-lib/dragcfact.c:           if ((ev.xmotion.time - lasttime) <= (1000 / DRAGCFACT_HZ))
-lib/dragfact.c:            if ((ev.xmotion.time - lasttime) <= (1000 / DRAGFACT_HZ))
-lib/dragmfact.c:           if ((ev.xmotion.time - lasttime) <= (1000 / DRAGMFACT_HZ))
-lib/dragwfact.c:           if ((ev.xmotion.time - lasttime) <= (1000 / DRAGWFACT_HZ))
-lib/mark.c:                if ((ev.xmotion.time - lasttime) <= (1000 / MARKMOUSE_HZ))
-lib/movemouse.c:           if ((ev.xmotion.time - lasttime) <= (1000 / MOVEMOUSE_HZ))
-lib/placemouse.c:          if ((ev.xmotion.time - lasttime) <= (1000 / PLACEMOUSE_HZ))
-lib/resizemouse.c:         if ((ev.xmotion.time - lasttime) <= (1000 / RESIZEMOUSE_HZ))
-lib/swallowmouse.c:        if ((ev.xmotion.time - lasttime) <= (1000 / SWALLOWMOUSE_HZ))
-```

@@ -11,8 +11,8 @@ The module is controlled by this entry in the `barrules` array in
 { 'A', 0, 0, 5, 5, 0, BAR_ALIGN_RIGHT, size_systray, draw_systray, click_systray, "systray" },
 ```
 
-The spacing between systray icons can be changed via the `systrayspacing` configuration item in
-[config.h](Configuration#systrayspacing).
+The spacing between systray icons can be changed via the `systray_spacing` configuration item in
+[config.h](Configuration#systray_spacing).
 
 The system tray can be explicitly disabled by commenting out the [[Systray]] option
 in the `functionality` settings in [config.h](Configuration#functionality).

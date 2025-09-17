@@ -25,6 +25,16 @@ The arguments passed to the function via keybindings can also use more readable 
 The mark all hidden clients is intended to be used in combination with [[showhideclient]] to unhide
 all hidden clients on the visible workspaces.
 
+Tip: When using runtime configuration the flag name can be passed as the argument, making for
+more readable configuration. The name matching is case-insenstive.
+
+```ruby
+  { modifier = "Super", key = "a", function = "markall", argument = "all" },
+  { modifier = "Super+Ctrl", key = "a", function = "markall", argument = "floating" },
+  { modifier = "Super+Alt", key = "a", function = "markall", argument = "hidden" },
+```
+
+
 External commands:
 
 ```sh

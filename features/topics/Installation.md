@@ -13,6 +13,7 @@ location for future reference as you may need to recompile them to apply configu
 ### Dependencies
 
 - base-devel
+- libconfig
 - core/dbus
 - extra/git
 - extra/libx11
@@ -47,6 +48,8 @@ extra/libx11 1.6.12-1 [installed: 1.7.2-1]
 
 - build-essential
 - git
+- libconfig11
+- libconfig-dev
 - libdbus-1-dev
 - libx11-dev
 - libx11-xcb-dev
@@ -54,6 +57,7 @@ extra/libx11 1.6.12-1 [installed: 1.7.2-1]
 - libxinerama-dev
 - libimlib2-dev
 - libyajl-dev
+- libxft-dev
 
 ### Optional dependencies
 
@@ -62,7 +66,7 @@ extra/libx11 1.6.12-1 [installed: 1.7.2-1]
 - libfribidi-dev
 
 ```sh
-sudo apt install build-essential git libx11-dev libx11-xcb-dev libxcb-res0-dev libxinerama-dev libxft-dev libimlib2-dev libyajl-dev
+sudo apt install build-essential git libx11-dev libx11-xcb-dev libxcb-res0-dev libxinerama-dev libxft-dev libimlib2-dev libyajl-dev libxft-dev
 ```
 
 It is worth checking the version of gcc on debian based systems as they may come with older
@@ -89,6 +93,8 @@ libxcb-res0-dev: /usr/include/xcb/res.h
 ### Dependencies
 
 - base-devel
+- libconfig
+- libconfig-devel
 - libX11-devel
 - libXft-devel
 - libXinerama-devel

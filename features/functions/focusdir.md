@@ -20,6 +20,16 @@ focusing on clients up and down the stack.
 
 This is accessible through `Super+<arrow>` directional keys.
 
+Tip: When using runtime configuration the direction name can be passed as the argument, making for
+more readable configuration. The name matching is case-insenstive.
+
+```ruby
+  { modifier = "Super", key = "Left", function = "focusdir", argument = "left" },
+  { modifier = "Super", key = "Right", function = "focusdir", argument = "right" },
+  { modifier = "Super", key = "Up", function = "focusdir", argument = "up" },
+  { modifier = "Super", key = "Down", function = "focusdir", argument = "down" },
+```
+
 External commands:
 
 ```sh

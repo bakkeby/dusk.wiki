@@ -117,6 +117,8 @@ static uint64_t functionality = 0
 whereas `config.colors.h` would contain all the colour variables, the alpha arrays and the setting
 of all the colour schemes.
 
+Note that this approach also works with runtime configuration using `@included "path"`.
+
 ## Pros
 
 A solution like this can make it easy to get to configuration option that you change more

@@ -18,6 +18,18 @@ moving clients up and down the stack.
 * wraps around across monitors (as opposed to being isolated to a single monitor)
 * restricted to tiled windows only
 
+This is accessible through `Super+Ctrl+<arrow>` directional keys.
+
+Tip: When using runtime configuration the direction name can be passed as the argument, making for
+more readable configuration. The name matching is case-insenstive.
+
+```ruby
+  { modifier = "Super", key = "Left", function = "placedir", argument = "left" },
+  { modifier = "Super", key = "Right", function = "placedir", argument = "right" },
+  { modifier = "Super", key = "Up", function = "placedir", argument = "up" },
+  { modifier = "Super", key = "Down", function = "placedir", argument = "down" },
+```
+
 External commands:
 
 ```sh

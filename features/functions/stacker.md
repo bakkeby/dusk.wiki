@@ -135,6 +135,24 @@ More so doing `MOD+m` when there is only a single master client will select that
 rather than the first client in the stack area. This is due to how the nth client will _reduce_
 within the respective tiled area.
 
+Tip: When using runtime configuration the there are special strings that can be passed as the
+argument similar to how macros are used for the compile-time configuration.
+
+These are on the form:
+   - `"INC(-1)"`, `"INC(+1)"`, `"PREVSEL"`, `"MASTER(#)"`, `"STACK(#)"`, `"LASTILED"`
+
+Example configuration:
+
+```ruby
+  { modifier = "Super", function = "stackfocus", key = "u", argument = "INC(-1)" },
+  { modifier = "Super", function = "stackfocus", key = "i", argument = "INC(+1)" },
+  { modifier = "Super", function = "stackfocus", key = "semicolon", argument = "PREVSEL" },
+  { modifier = "Super", function = "stackfocus", key = "j", argument = "MASTER(1)" },
+  { modifier = "Super", function = "stackfocus", key = "k", argument = "STACK(1)" },
+  { modifier = "Super", function = "stackfocus", key = "l", argument = "STACK(2)" },
+  { modifier = "Super", function = "stackfocus", key = "slash", argument = "LASTILED" },
+```
+
 ----
 
 ### Stacker hints

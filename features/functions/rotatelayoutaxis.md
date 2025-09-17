@@ -14,6 +14,12 @@ There are four axes to consider:
 You may think of this as four wheels on a slot machine where each wheel can be turned for different
 outcomes.
 
+Tip: When using runtime configuration the axis name can be passed as the argument, making for
+more readable configuration. The name matching is case-insenstive.
+
+Valid names include `"LAYOUT"`, `"MASTER"`, `"STACK"`, `"STACK2"`, optionally prefixed with `-` or
+`MIRROR` for mirrored layouts.
+
 ## The layout split
 
 The default tile layout is split vertically - you have the master window on the left and the stack
@@ -66,12 +72,15 @@ The possible arrangements are:
 |-----------------------|---------------------------------------------------------------------------------------|
 | Top to bottom         | Clients arrange vertically                                                            |
 | Left to right         | Clients arrange horizontally                                                          |
+| Top to bottom AR      | Clients arrange vertically, optimising space used based on windows' aspect ratio      |
+| Left to right AR      | Clients arrange horizontally, optimising space used based on windows' aspect ratio    |
 | Monocle               | Clients arrange in deck / monocle mode                                                |
 | Gaplessgrid           | Clients arrange in a gapless grid (original formula)                                  |
 | Gaplessgrid (cfacts)  | Clients arrange in a gapless grid that takes cfacts into account                      |
 | Gaplessgrid alt1      | Clients arrange in a gapless grid (alt. 1, fills rows first, cfacts for rows)         |
 | Gaplessgrid alt2      | Clients arrange in a gapless grid (alt. 2, fills columns first, cfacts for columns)   |
 | Gridmode              | Clients arrange in a grid                                                             |
+| Aspectgrid            | Clients arrange in a grid based on their aspect ratio                                 |
 | Horizgrid             | Clients arrange in a horizontal grid                                                  |
 | Dwindle               | Clients arrange in fibonacci dwindle mode                                             |
 | Dwindle (cfacts)      | Clients arrange in fibonacci dwindle mode and takes cfacts into account               |

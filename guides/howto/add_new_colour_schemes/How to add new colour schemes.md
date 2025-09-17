@@ -121,8 +121,7 @@ Refer to the [[Xresources]] functionality for more details.
 ## Adding the alpha values
 
 If you want your new colour scheme to have a transparency level different to the
-[defaults](Connfiguration#default_alphas) then you can add custom transparency settings via
-Xresources.
+default then you can add custom transparency settings via Xresources.
 
 Example resource strings to set opacity levels.
 

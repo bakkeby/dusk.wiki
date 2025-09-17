@@ -37,6 +37,7 @@ itself from dwm (and perhaps a few other tiling window managers):
 - feature rich scratchpads that can be assigned on demand
 - asynchronous status updates with full click support (each status block is updated individually)
 - dwmblocks, slstatus, xsetroot, etc. can be used to update the status as a fallback option
+- runtime configuration
 
 For a more comprehensive list refer to the [[Features]] page.
 
@@ -48,9 +49,6 @@ that there are no plans to integrate for the time being:
 - manual tiling - while technically not that complicated the general workflow of dynamic tiling is
   just so much faster and ideally the end user should not have to think about where to place the
   next window. If manual tiling is your thing then perhaps refer to herbstluftwm or i3.
-- plain text configuration file - while possible this would make things a lot more complicated and
-  ultimately give the user less configuration options, so re-compilation will still be necessary to
-  apply configuration changes
 - Wayland support
 
 ### Support groups
