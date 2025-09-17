@@ -1,7 +1,7 @@
 This page outlines the runtime configuration, as in configuration changes that you can make without
 having to recompile dusk. These changes come into effect the next time you start, or restart, dusk.
 
-For configuration options located in in `config.h` refer to the [[Compile-time Configuration]] page
+For compile-time configuration options located in in `config.h` refer to the [[Configuration]] page
 instead.
 
 The default runtime configuration file `dusk.cfg` is located in the project directory and should

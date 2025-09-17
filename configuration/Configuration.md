@@ -2,7 +2,7 @@ This page outlines the compile-time configuration options located in in `config.
 they do and what to refer to.
 
 For runtime configuration, as in configuration changes that you can make without having to
-recompile dusk refer to the [[Configuration]] page instead.
+recompile dusk refer to the [[Runtime Configuration]] page instead.
 
 ### borderpx
 
