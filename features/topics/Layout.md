@@ -174,6 +174,40 @@ function for more information on that.
 Last but not least there is an optional symbol function that you can read more about
 [here](LtSymbol_Module#symbol-functions).
 
+## Runtime Configuration
+
+Runtime configuration for layouts is very much aligned with the compile-time configuration above,
+just with some simplifications for convenience.
+
+List of fields:
+   - `name` - the layout name, used as a reference for keybindings
+   - `symbol` - the layout symbol to be displayed in the bar
+   - `function` - the arrange function to use, derived to be `flextile` if a master option is
+                  specified, and defaults to `NULL` - custom layout functions can be mapped in
+                  `lib/conf.c: parse_layout_function`
+
+Flextile specific options:
+   - `nmaster` - number of clients in the master area
+   - `nstack` - number of clients in the primary stack area
+   - `split` - the layout split (note that the "SPLIT_" prefix can be omitted)
+   - `master` - the master area arrangement
+   - `stack` - the primary stack arrangement
+   - `stack2` - the secondary stack arrangement
+   - `symbolfunc` - special function that generates a symbol based on the number of clients
+
+The order of fields is not relevant, fields can be omitted, and matching is generally
+case insensitive.
+
+Example configuration:
+
+```ruby
+layouts = (
+  { name = "tile",     symbol = "[]=", split = "VERTICAL", master = "TOP_TO_BOTTOM", stack = "TOP_TO_BOTTOM" },
+  { name = "monocle",  symbol = "[M]", split = "NO_SPLIT", master = "MONOCLE",       stack = "MONOCLE" },
+  { name = "floating", symbol = "><>" },
+)
+```
+
 ## Functions
 
 Here is a list of functions relating to the layout.
