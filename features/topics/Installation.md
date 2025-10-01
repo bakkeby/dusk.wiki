@@ -30,7 +30,7 @@ location for future reference as you may need to recompile them to apply configu
 - fribidi
 
 ```sh
-sudo pacman -S base-devel extra/git extra/libx11 extra/libxcb extra/libxinerama extra/libxft extra/imlib2 extra/yajl
+sudo pacman -S base-devel libconfig core/dbus extra/git extra/libx11 extra/libxcb extra/libxinerama extra/libxft extra/imlib2 extra/yajl
 ```
 
 If you find yourself missing a library then this can usually be found by searching for the file name
