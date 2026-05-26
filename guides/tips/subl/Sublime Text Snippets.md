@@ -6,7 +6,7 @@ I have two collections of snippets in this context.
 
 # Jira
 
-Jira comes with its own special markup for text formatting and this has some resemblance to markdown.
+Jira (API v2) comes with its own special markup for text formatting and this has some resemblance to markdown.
 
 No editor that I know of support syntax highlighting for this specific markup notation, let alone having keybindings to make text bold or to add code blocks.
 
@@ -23,7 +23,7 @@ You can get the syntax highlighting and snippets from here:
 
 # Markdown
 
-Additionally I have some snippets for markdown.
+Additionally I have some snippets for markdown which can be used for Jira (API v3) where ADF format is used for text fields.
 
 This is mostly to have the same keybindings to add text formatting or code blocks when writing markdown text.
 
