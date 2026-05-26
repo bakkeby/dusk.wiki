@@ -6,7 +6,8 @@ The idea is pretty simple:
 
 What to store in this clipboard and how to use it depends very much on what you do on a day to day basis with your computer.
 
-The main limitation here is that multi-line text can't be stored.
+~The main limitation here is that multi-line text can't be stored.~
+<br>&nbsp;&nbsp;&nbsp;&nbsp;^ _May 2026: support for multi-line text added_
 
 An example demonstration launching the script.
 
